@@ -1,128 +1,126 @@
-@font-face{font-family:Fell;src:url(fonts/im-fell-double-pica-latin-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Alegreya Sans;font-weight:400;src:url(fonts/alegreya-sans-latin-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Alegreya Sans;font-weight:700;src:url(fonts/alegreya-sans-latin-700-normal.woff2) format("woff2");font-display:swap}
-:root{--tinta:#1c2624;--gris:#52605c;--full:#f5f7f5;--ratlla:#c6cfca;--mini:#c4321c;--pig:#174640;--clar:#dce6df;--terra:#a9bfb0}
-.verd{--pig:#174640;--clar:#e3ebe5;--terra:#a3bcac}
-.blau{--pig:#22386b;--clar:#e1e7f1;--terra:#a3b3d1}
-.carmi{--pig:#6d1f38;--clar:#efe3e5;--terra:#c3a0a9}
-.ocre{--pig:#5b4312;--clar:#ece8db;--terra:#c5b383}
+/* Estètica d'«El diari de Colom»: cel de pergamí, mar blau petroli, rovell i paper blanc */
+@font-face{font-family:Lora;font-weight:700;src:url(fonts/lora-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Lora;font-style:italic;src:url(fonts/lora-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Source Sans;font-weight:400;src:url(fonts/source-sans-3-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Source Sans;font-weight:700;src:url(fonts/source-sans-3-700-normal.woff2) format("woff2");font-display:swap}
+:root{--tinta:#222;--gris:#666;--petroli:#1f4e5f;--mar:#2b5865;--rovell:#a8571a;--rovell2:#8a4412;--sorra:#e0c9a1;--clar:#e7eff2;--ratlla:#dcdcd6}
 *{box-sizing:border-box}
-body{margin:0;background:var(--full);color:var(--tinta);font:400 19px/1.5 "Alegreya Sans",sans-serif}
-.num,.tema h3 span{font-family:"Alegreya Sans",sans-serif;font-variant-numeric:lining-nums}
-h1,h2,h3,strong{font-family:Fell,serif;font-weight:400;text-wrap:balance}
+body{margin:0;background:#fff;color:var(--tinta);font:400 19px/1.5 "Source Sans",sans-serif}
+h1,h2,h3{font-family:Lora,serif;font-weight:700;color:var(--petroli);text-wrap:balance}
 h1,h2,h3,p,figure,ol,ul{margin:0;padding:0}
 ol{list-style:none}
 a{color:inherit}
-a:focus-visible,input:focus-visible{outline:3px solid var(--mini);outline-offset:4px}
+a:focus-visible,input:focus-visible{outline:3px solid var(--rovell);outline-offset:4px}
 svg{display:block;width:100%;height:100%}
 .ocult{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
-/* làmines */
-.mar{fill:var(--clar)}.fons{fill:var(--pig)}
-.terra{fill:var(--terra);stroke:var(--pig);stroke-width:1;stroke-linejoin:round}
-.ret{fill:none;stroke:var(--pig);stroke-width:.7;opacity:.28}
-.marc{fill:none;stroke:var(--clar);stroke-width:1.5}
-.ruta{fill:none;stroke:var(--mini);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+/* mapes */
+.mar,.fons{fill:var(--mar)}
+.terra{fill:#e2cda6;stroke:#1a3f4c;stroke-width:1;stroke-linejoin:round}
+.ret{fill:none;stroke:#fff;stroke-width:.7;opacity:.16}
+.front{fill:none;stroke:#8f6c3f;stroke-width:.9}
+.ruta{fill:none;stroke:#ffd27a;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
 .torna{stroke-dasharray:9 8}
-.punt{fill:var(--mini);stroke:#fff;stroke-width:1.5}
-.front{fill:none;stroke:var(--clar);stroke-width:1}
-.nit{fill:#0d1836;opacity:.68}
-.lamina text{font:700 19px "Alegreya Sans",sans-serif;fill:var(--tinta);paint-order:stroke;stroke:var(--clar);stroke-width:4px;stroke-linejoin:round}
-.fosc text{fill:#fff;stroke:#1c2848}.fosc .punt{fill:#8f9cbd}
-.lloc:not(.fosc) .punt{fill:#f2b91d;stroke:var(--pig)}
-.gespa{fill:var(--terra)}.cami{fill:none;stroke:var(--clar);stroke-width:4}.placa{fill:var(--clar)}
-.aigua{fill:#5d7f96}.palau{fill:var(--pig)}.brodat{fill:none;stroke:var(--pig);stroke-width:1.5}
-.arbres{stroke:var(--pig);stroke-width:8;stroke-linecap:round;opacity:.55}.avinguda{stroke:var(--terra);stroke-width:24}
+.punt{fill:#fff;stroke:var(--rovell2);stroke-width:2.5}
+.lamina text,.planisferi text{font:700 18px "Source Sans",sans-serif;fill:#fff;paint-order:stroke;stroke:#1a3f4c;stroke-width:4.5px;stroke-linejoin:round}
+.nit{fill:#0c2029;opacity:.66}
+.lloc:not(.fosc) .punt{fill:#ffc94d}.fosc .punt{fill:#8ba3ab;stroke:#0c2029}
+
+/* capçaleres */
+.obertura,.tema header{background:var(--sorra) url(imatges/pergami.jpg) center/cover}
+.titol p{font-family:Lora,serif;font-style:italic;color:var(--rovell2)}
 
 /* portada */
-.obertura{background:var(--pig);color:#fff}
-.obertura .titol{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 32px;padding:clamp(20px,2.4vw,32px) clamp(20px,5vw,80px)}
-.obertura h1{font-size:clamp(52px,6vw,88px);line-height:1}
-.obertura .titol p{font-size:23px}
-.planisferi{background:var(--clar);overflow-x:auto}
-.planisferi:focus-visible{outline:3px solid var(--mini);outline-offset:-3px}
+.obertura .titol{padding:clamp(26px,3.4vw,48px) clamp(20px,5vw,80px) clamp(20px,2.4vw,34px)}
+.obertura h1{font-size:clamp(46px,6vw,84px);line-height:1.08}
+.obertura .titol p{font-size:clamp(21px,2vw,27px);margin-top:4px}
+.planisferi{background:var(--mar);overflow-x:auto}
+.planisferi:focus-visible{outline:3px solid #ffd27a;outline-offset:-3px}
 .planisferi svg{max-width:1700px;height:auto;margin:0 auto}
-.planisferi .terra{stroke:none;fill:#b4c6ba}
-.costa{fill:none;stroke:var(--pig);stroke-width:.8;stroke-linejoin:round}
-.imperi{fill:#dba12b}
-.p0{fill:#efd596}.p1{fill:#c98f1c}.lusa{fill:url(#r)}.vora{stroke:var(--pig);stroke-width:1}
-.colom{--r:#c4321c}.volta{--r:#1d4f91}.flota{--r:#7b2c83}.manila{--r:#0d0d0d}
-.via path{fill:none;stroke:var(--r);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
-.vaixell{fill:var(--r);stroke:#fff;stroke-width:2}
-.via.apagada{opacity:.13}
-.llocs circle{fill:var(--tinta);stroke:#fff;stroke-width:1.2}
-.planisferi text{font:700 16px "Alegreya Sans",sans-serif;fill:var(--tinta);paint-order:stroke;stroke:#eef3ef;stroke-width:4px;stroke-linejoin:round}
-.versalles path{fill:#8a1538;stroke:#fff;stroke-width:1.5}
-.planisferi .versalles text{font:400 25px Fell,serif;fill:#6d1f38}
-.llegenda{padding:16px clamp(20px,5vw,80px) 24px;font-size:17px}
+.planisferi .terra{stroke:none}
+.costa{fill:none;stroke:#1a3f4c;stroke-width:.9;stroke-linejoin:round}
+.imperi{fill:#b9601d}
+.p0{fill:#ecd9b4}.p1{fill:#b9601d}.lusa{fill:url(#r)}.vora{stroke:#1a3f4c;stroke-width:1}
+.colom{--r:#ffd05c}.volta{--r:#fff}.flota{--r:#ff9c84}.manila{--r:#8fe0d6}
+.via path{fill:none;stroke:var(--r);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.vaixell{fill:var(--r);stroke:#1a3f4c;stroke-width:2}
+.via.apagada{opacity:.14}
+.llocs circle{fill:#fff;stroke:#1a3f4c;stroke-width:1.5}
+.planisferi text{font-size:16px}
+.versalles path{fill:#fff;stroke:#1a3f4c;stroke-width:1.8}
+.planisferi .versalles text{font:700 23px Lora,serif}
+.llegenda{background:var(--mar);color:#fff;padding:14px clamp(20px,5vw,80px) 24px;font-size:17px}
 .rutes{display:flex;flex-wrap:wrap;gap:10px}
-.rutes button{font:inherit;color:var(--tinta);background:var(--full);border:2px solid var(--full);padding:7px 12px;cursor:pointer;display:flex;align-items:center;gap:9px}
-.rutes button i{width:22px;height:4px;background:var(--r)}
-.rutes button[aria-pressed=true]{background:#f3cf7c;border-color:#f3cf7c}
-.rutes #pausa{background:none;color:#fff;border-color:#8fb0a3;margin-left:auto}
-.rutes button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.rutes button{font:700 17px/1.3 "Source Sans",sans-serif;color:var(--petroli);background:#fff;border:0;border-radius:24px;padding:10px 18px;cursor:pointer;display:flex;align-items:center;gap:10px;text-align:left}
+.rutes button i{width:24px;height:8px;border-radius:4px;background:var(--r);border:1.5px solid #1a3f4c;flex:none}
+.rutes button[aria-pressed=true]{background:#ffd27a}
+.rutes #pausa{background:none;color:#fff;box-shadow:inset 0 0 0 2px #a9c0c6;margin-left:auto}
+.rutes button:focus-visible{outline:3px solid #ffd27a;outline-offset:3px}
 .llegenda p{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:14px}
 .llegenda p span{display:flex;align-items:center;gap:9px}
-.q{width:20px;height:14px;flex:none}.q.imperi{background:#dba12b}
-.q.lusa{background:repeating-linear-gradient(45deg,#c98f1c 0 2.5px,#efd596 2.5px 5px)}
-.q.estel{width:14px;background:#e0607f;transform:rotate(45deg)}
+.q{width:20px;height:14px;flex:none;border:1px solid #1a3f4c}.q.imperi{background:#b9601d}
+.q.lusa{background:repeating-linear-gradient(45deg,#b9601d 0 2.5px,#ecd9b4 2.5px 5px)}
+.q.estel{width:13px;height:13px;background:#fff;transform:rotate(45deg)}
+.llegenda .nota{margin-top:8px;font-size:16px;color:#d5e1e4}
 .llegenda .llisca{display:none}
-.llegenda .nota{margin-top:8px;font-size:16px;color:#cfdcd5}
-.portada main{max-width:1180px;margin:0 auto;padding:clamp(12px,2vw,24px) clamp(20px,4vw,40px) 56px}
-.temes li+li{border-top:1px solid var(--ratlla)}
-.temes a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:clamp(24px,4vw,52px);align-items:center;padding:clamp(24px,3vw,36px) 0;text-decoration:none}
-.temes img{display:block;width:100%;height:auto;border:5px solid var(--pig)}
-.temes .text{display:grid;grid-template-columns:auto 1fr;gap:0 20px}
-.num{font-size:52px;line-height:1;color:var(--pig)}
-.temes strong{font-size:clamp(28px,3.1vw,40px);line-height:1.1;color:var(--pig)}
-.temes .intro{grid-column:2;margin-top:10px;color:var(--gris)}
-.temes a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
-footer{border-top:1px solid var(--ratlla);padding:24px;text-align:center;color:var(--gris);font-size:17px}
+.portada main{max-width:1180px;margin:0 auto;padding:clamp(20px,3vw,40px) clamp(20px,4vw,40px) 48px}
+.temes a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:clamp(24px,4vw,52px);align-items:center;padding:clamp(18px,2.2vw,28px) 0;text-decoration:none}
+.temes img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+.temes .text{display:grid;grid-template-columns:auto 1fr;gap:0 16px;align-items:baseline}
+.num{font-weight:700;font-size:24px;color:var(--rovell)}
+.temes strong{font:700 clamp(27px,2.9vw,37px)/1.2 Lora,serif;color:var(--petroli);text-wrap:balance}
+.temes .intro{grid-column:2;margin-top:12px;border-left:3px solid var(--rovell);padding-left:14px}
+.temes a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+footer{padding:24px clamp(20px,5vw,80px);text-align:center;color:var(--gris);font-size:16px}
 
 /* pàgina de tema */
-.barra{background:var(--pig);color:#fff;display:flex;justify-content:space-between;gap:20px;padding:16px clamp(20px,5vw,80px)}
+.barra{background:var(--petroli);color:#fff;display:flex;justify-content:space-between;gap:20px;padding:13px clamp(20px,5vw,80px)}
 .barra a{text-underline-offset:4px;text-decoration-thickness:1px}
-.barra a:first-child{font:400 22px/1.3 Fell,serif;text-decoration:none}
-.tema header{background:var(--pig);color:#fff}
-.cap{display:grid;grid-template-columns:1fr minmax(0,588px);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(20px,3vw,40px) clamp(20px,5vw,80px) clamp(32px,4vw,56px)}
-.gravat img{display:block;width:100%;height:auto;border:5px solid var(--clar)}
-.tema h1{font-size:clamp(40px,5vw,72px);line-height:1.1;margin:4px 0 18px;max-width:18ch}
-.titol .intro{font-size:22px;line-height:1.4;max-width:56ch}
-.mapa .lamina{height:clamp(250px,40vw,520px);overflow:hidden}
-.gravat figcaption{margin-top:10px;font-size:16px;color:var(--clar)}
-.mapa figcaption{background:var(--full);color:var(--gris);font-size:16px;padding:12px clamp(20px,5vw,80px)}
-.rellotge{display:grid;grid-template-columns:auto minmax(160px,420px) 1fr;gap:4px 24px;align-items:center}
+.barra a:first-child{font:700 20px/1.4 Lora,serif;text-decoration:none}
+.cap{position:relative;min-height:clamp(300px,27vw,390px);display:flex;align-items:center;overflow:hidden}
+.cap .titol{position:relative;z-index:1;width:min(48%,680px);padding:30px 0 30px clamp(20px,5vw,80px)}
+.cap .titol p:first-child{font:700 20px/1.4 "Source Sans",sans-serif;color:var(--rovell2)}
+.tema h1{font-size:clamp(36px,4.3vw,60px);line-height:1.14;margin:2px 0 12px}
+.titol .intro{font-size:22px;line-height:1.4}
+.gravat{position:absolute;right:0;top:0;bottom:0;width:58%}
+.gravat img{display:block;width:100%;height:100%;object-fit:cover;object-position:60% 60%;-webkit-mask:linear-gradient(90deg,transparent 2%,#000 42%);mask:linear-gradient(90deg,transparent 2%,#000 42%)}
+.tema main{max-width:1140px;margin:0 auto;padding:clamp(24px,3.4vw,44px) clamp(20px,4vw,40px) 32px}
+.mapa{margin-bottom:44px}
+.mapa .lamina{aspect-ratio:1200/520}
+.mapa figcaption{color:var(--gris);font-size:16.5px;padding-top:10px}
+.rellotge{display:grid;grid-template-columns:auto minmax(160px,360px) 1fr;gap:4px 24px;align-items:center}
 .rellotge label,.rellotge span{font-size:19px;color:var(--tinta)}
-.rellotge output{display:inline-block;min-width:3.2em;font-weight:700}
-.rellotge input{width:100%;height:32px;accent-color:var(--pig)}
-.rellotge small{grid-column:1/-1;font-size:16px}
-.tema main{max-width:1180px;margin:0 auto;padding:40px clamp(20px,4vw,40px) 48px}
-.tema h2{font-size:24px;color:var(--gris);margin-bottom:8px}
-.apartats>li{display:grid;grid-template-columns:5fr 6fr;gap:8px 48px;padding:26px 0;border-top:1px solid var(--ratlla);scroll-margin-top:20px}
-.tema h3{font-size:30px;line-height:1.15;color:var(--pig);display:grid;grid-template-columns:56px 1fr}
-.apartats p{max-width:56ch}
-.apartats ul{margin-top:10px;padding-left:20px}
-.apartats li li::marker{color:var(--pig)}
-.avis{border-top:1px solid var(--ratlla);padding-top:22px;color:var(--gris)}
-.veins{background:var(--clar);display:flex;justify-content:space-between;gap:32px;padding:28px clamp(20px,5vw,80px)}
-.veins a{font:400 24px/1.2 Fell,serif;color:var(--pig);text-underline-offset:5px;text-decoration-thickness:1px}
-.veins a span{display:block;font:400 17px/1.5 "Alegreya Sans",sans-serif;color:var(--gris)}
+.rellotge output{display:inline-block;min-width:3.2em;font-weight:700;color:var(--rovell)}
+.rellotge input{width:100%;height:32px;accent-color:var(--rovell)}
+.rellotge small{grid-column:1/-1;font-size:16.5px}
+.tema h2{font-size:34px;line-height:1.2;margin-bottom:22px}
+.apartats{display:grid;grid-template-columns:1fr 1fr;gap:34px 56px}
+.apartats>li{scroll-margin-top:20px}
+.tema h3{font-size:25px;line-height:1.25;margin-bottom:8px}
+.tema h3 span{display:block;font:700 18px/1.4 "Source Sans",sans-serif;color:var(--rovell)}
+.apartats ul{list-style:none;margin-top:12px;border-left:3px solid var(--rovell);padding:2px 0 2px 14px;font-weight:700}
+.avis{background:var(--clar);border-radius:10px;padding:18px 22px;margin-top:44px}
+.avis strong{color:var(--petroli)}
+.tema footer{text-align:left;max-width:1140px;margin:0 auto;padding:0 clamp(20px,4vw,40px) 32px}
+.veins{background:var(--petroli);color:#fff;display:flex;justify-content:space-between;gap:32px;padding:26px clamp(20px,5vw,80px)}
+.veins a{font:700 21px/1.3 Lora,serif;text-underline-offset:5px;text-decoration-thickness:1px}
+.veins a span{display:block;font:400 17px/1.5 "Source Sans",sans-serif;color:#d5e1e4}
 .seg{text-align:right}
 
 @media(max-width:860px){
  .planisferi svg{width:max(100%,860px)}
- .planisferi text{font-size:21px}.planisferi .versalles text{font-size:34px}
+ .planisferi text{font-size:21px}.planisferi .versalles text{font-size:31px}
  .rutes #pausa{margin-left:0}
  .llegenda .llisca{display:inline}
- .cap{grid-template-columns:1fr}
- .apartats>li{grid-template-columns:1fr}
- .apartats>li>div{padding-left:56px}
  .rellotge{grid-template-columns:1fr}
- .mapa .lamina{height:auto;aspect-ratio:1200/520}
- .lamina text{font-size:32px;stroke-width:6px}
+ .lamina text{font-size:30px;stroke-width:7px}
  .lamina .punt{r:9px}
 }
 @media(max-width:700px){
- .temes a{grid-template-columns:1fr;gap:16px}
- .num{font-size:42px}
+ .temes a{grid-template-columns:1fr;gap:14px}
+ .apartats{grid-template-columns:1fr}
+ .cap{display:block}
+ .cap .titol{width:auto;padding:24px 20px 8px}
+ .gravat{position:static;width:auto}
+ .gravat img{height:auto;aspect-ratio:2/1;-webkit-mask:linear-gradient(transparent,#000 30%);mask:linear-gradient(transparent,#000 30%)}
 }
