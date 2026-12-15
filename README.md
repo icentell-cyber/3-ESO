@@ -1,6 +1,8 @@
-# Ciències Socials · 3r ESO
+# El món modern
 
-Materials de Ciències Socials de 3r d'ESO, amb una carpeta per a cada tema.
+Ciències Socials de 3r d'ESO, amb una carpeta i una pàgina per a cada tema.
+
+**Web:** https://icentell-cyber.github.io/3-ESO/
 
 ## Temes
 
