@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciències Socials · 3r ESO</title>
+<meta name="description" content="Presentacions, fitxes, activitats i documents de Ciències Socials de 3r d'ESO.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root{
+  --ink:#1E2140; --ink-2:#4A4E6B; --paper:#FBF6EC; --card:#FFFFFF; --line:#E6DDCB;
+  --pres:#1F5FD0; --fitxa:#E8532B; --web:#14A38B; --doc:#8A5CD0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 Nunito,system-ui,sans-serif}
+a{color:inherit}
+.hero{position:relative;background:#0E3B4A;background-image:radial-gradient(circle at 82% 40%,rgba(25,181,174,.55) 0,rgba(25,181,174,0) 38%),radial-gradient(circle at 95% 95%,rgba(255,122,89,.5) 0,rgba(255,122,89,0) 30%),repeating-radial-gradient(circle at 82% 40%,rgba(255,255,255,.07) 0 2px,transparent 2px 46px);min-height:300px;display:flex;align-items:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,30,40,.75) 0%,rgba(8,30,40,.35) 45%,rgba(8,30,40,0) 70%)}
+.hero-in{position:relative;max-width:1120px;width:100%;margin:0 auto;padding:56px 24px 44px;color:#fff}
+.kicker{display:inline-block;font:600 13px/1 Fredoka,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:#F9C93A;color:var(--ink);padding:7px 12px;border-radius:999px;transform:rotate(-2deg)}
+h1{font:700 clamp(36px,6vw,60px)/1.02 Fredoka,sans-serif;margin:14px 0 10px;max-width:14ch}
+.hero p{margin:0;max-width:36ch;font-size:18px;opacity:.95}
+nav.toc{position:sticky;top:0;z-index:5;background:rgba(251,246,236,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:10px 24px;max-width:1120px;display:flex;gap:8px;overflow-x:auto}
+nav.toc a{display:block;white-space:nowrap;text-decoration:none;font:600 15px/1 Fredoka,sans-serif;padding:9px 14px;border-radius:999px;background:#fff;border:1.5px solid var(--line)}
+nav.toc a:hover{border-color:var(--ink)}
+main{max-width:1120px;margin:0 auto;padding:12px 24px 64px}
+.unit{padding-top:44px;scroll-margin-top:64px}
+.unit-head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+.unit-num{font:700 15px/1 Fredoka,sans-serif;color:#fff;background:var(--ink);border-radius:10px;padding:8px 11px}
+h2{font:700 30px/1.1 Fredoka,sans-serif;margin:0}
+.unit > p{margin:4px 0 20px;color:var(--ink-2);max-width:62ch}
+h3{font:600 15px/1 Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:22px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;gap:8px;background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px 18px 16px;text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.card:focus-visible{outline:3px solid #F9C93A;outline-offset:3px}
+.tag{align-self:flex-start;font:600 12px/1 Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;padding:6px 10px;border-radius:999px}
+.t-pres{background:var(--pres)}.t-fitxa{background:var(--fitxa)}.t-web{background:var(--web)}.t-doc{background:var(--doc)}
+.card strong{font:600 21px/1.2 Fredoka,sans-serif}
+.card span.desc{color:var(--ink-2);font-size:15.5px}
+.card .meta{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--ink-2);display:flex;justify-content:space-between}
+.card .meta b{color:var(--ink)}
+footer{border-top:1px solid var(--line);text-align:center;padding:28px 24px;color:var(--ink-2);font-size:14px}
+
+.switch{position:absolute;top:16px;right:20px;z-index:2;display:flex;gap:8px}.switch a{font:600 13px/1 Fredoka,sans-serif;color:#fff;text-decoration:none;background:rgba(0,0,0,.35);padding:8px 12px;border-radius:999px}.switch a.on{background:#F9C93A;color:#1E2140}
+.t-doc2{background:#5E6B7A}
+.apartat,.apartat:hover{transform:none;box-shadow:5px 5px 0 var(--ink)}
+.sub{margin:0;padding-left:20px;color:var(--ink-2);font-size:15.5px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav class="switch" aria-label="Cursos"><a href="https://icentell-cyber.github.io/1ESO/">1r ESO</a><a href="https://icentell-cyber.github.io/2-ESO/">2n ESO</a><a class="on" href="./">3r ESO</a></nav>
+  <div class="hero-in">
+    <span class="kicker">Curs 2026–2027</span>
+    <h1>Ciències Socials · 3r ESO</h1>
+    <p>Tots els temes i materials del curs, en un sol lloc.</p>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Temes">
+  <ul>
+    <li><a href="#renaixement">El (re)naixement del món modern</a></li>
+    <li><a href="#imperi">L’imperi on no es pon mai el sol</a></li>
+    <li><a href="#versalles">Europa del segle XVIII: Versalles</a></li>
+    <li><a href="#geografia">Geografia física i política</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section class="unit" id="renaixement">
+  <div class="unit-head"><span class="unit-num">1</span><h2>El (re)naixement del món modern</h2></div>
+  <p>De l’Humanisme i el Renaixement als grans viatges d’exploració.</p>
+  <div class="grid">
+    <div class="card apartat">
+      <strong>1.1. Humanisme i Renaixement</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>1.2. La ruptura de la cristiandat</strong>
+      <ul class="sub"><li>Reforma protestant</li><li>Contrareforma</li></ul>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>1.3. Els Reis Catòlics: Ferran i Isabel</strong>
+      <ul class="sub"><li>Organització política</li><li>Orientació econòmica</li></ul>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>1.4. Els viatges de Colom, Magallanes i Elcano</strong>
+      <ul class="sub"><li>Les cultures precolombines</li></ul>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="unit" id="imperi">
+  <div class="unit-head"><span class="unit-num">2</span><h2>L’imperi on no es pon mai el sol</h2></div>
+  <p>Els Àustries: de Joana I i Carles I a Felip II i Felip III.</p>
+  <div class="grid">
+    <div class="card apartat">
+      <strong>2.1. Els Àustries arriben al tron</strong>
+      <ul class="sub"><li>Joana I de Castella</li><li>Carles I</li></ul>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>2.2. L’Imperi de Carles I</strong>
+      <ul class="sub"><li>Un imperi europeu i americà</li><li>Conflictes interns i externs</li></ul>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>2.3. Felip II</strong>
+      <ul class="sub"><li>La monarquia hispànica</li><li>L’expansió territorial</li><li>La defensa del catolicisme</li></ul>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>2.4. Felip III i l’expulsió dels moriscos</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>2.5. Pirates i corsaris</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="unit" id="versalles">
+  <div class="unit-head"><span class="unit-num">3</span><h2>Europa del segle XVIII: Versalles</h2></div>
+  <p>De l’Antic Règim i la Il·lustració a la Revolució Francesa.</p>
+  <div class="grid">
+    <div class="card apartat">
+      <strong>3.1. L’Antic Règim</strong>
+      <ul class="sub"><li>Societat estamental</li><li>Economia</li><li>Monarquia absoluta</li></ul>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>3.2. Versalles: el poder del rei</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>3.3. La Il·lustració</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>3.4. El despotisme il·lustrat</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>3.5. La crisi de l’Antic Règim</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>3.6. La Revolució Francesa</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="unit" id="geografia">
+  <div class="unit-head"><span class="unit-num">4</span><h2>Geografia física i política</h2></div>
+  <p>Com s’organitzen políticament i econòmicament les societats.</p>
+  <div class="grid">
+    <div class="card apartat">
+      <strong>4.1. Organització política de les societats</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+    <div class="card apartat">
+      <strong>4.2. Organització econòmica de les societats</strong>
+      <span class="meta"><span>Materials properament</span></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>Ciències Socials · 3r ESO</footer>
+</body>
+</html>
