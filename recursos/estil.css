@@ -41,14 +41,14 @@ svg{display:block;width:100%;height:100%}
 .obertura figcaption{margin-top:14px;text-align:center;font-size:16px;color:#cfdcd5}
 .obertura .ruta{stroke-width:4;stroke-dasharray:1;animation:navega 3.5s ease-in-out both}
 @keyframes navega{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-.portada main{max-width:1180px;margin:0 auto;padding:clamp(24px,4vw,48px) clamp(20px,4vw,40px) 56px}
-.temes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.6vw,32px)}
-.temes a{display:flex;flex-direction:column;height:100%;min-height:0;aspect-ratio:1;background:var(--pig);color:#fff;text-decoration:none;border:6px solid var(--pig)}
-.temes img{display:block;width:100%;height:auto}
-.temes .text{flex:1;display:grid;grid-template-columns:auto 1fr;gap:0 20px;align-content:start;padding:clamp(20px,3.4vw,44px) clamp(16px,2vw,28px) 24px}
-.num{font-size:52px;line-height:1}
-.temes strong{font-size:clamp(28px,3.1vw,40px);line-height:1.1}
-.temes .intro{grid-column:2;margin-top:10px;color:var(--clar)}
+.portada main{max-width:1180px;margin:0 auto;padding:clamp(12px,2vw,24px) clamp(20px,4vw,40px) 56px}
+.temes li+li{border-top:1px solid var(--ratlla)}
+.temes a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:clamp(24px,4vw,52px);align-items:center;padding:clamp(24px,3vw,36px) 0;text-decoration:none}
+.temes img{display:block;width:100%;height:auto;border:5px solid var(--pig)}
+.temes .text{display:grid;grid-template-columns:auto 1fr;gap:0 20px}
+.num{font-size:52px;line-height:1;color:var(--pig)}
+.temes strong{font-size:clamp(28px,3.1vw,40px);line-height:1.1;color:var(--pig)}
+.temes .intro{grid-column:2;margin-top:10px;color:var(--gris)}
 .temes a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 footer{border-top:1px solid var(--ratlla);padding:24px;text-align:center;color:var(--gris);font-size:17px}
 
@@ -92,9 +92,8 @@ footer{border-top:1px solid var(--ratlla);padding:24px;text-align:center;color:v
  .lamina text{font-size:32px;stroke-width:6px}
  .lamina .punt{r:9px}
 }
-@media(max-width:1000px){.temes a{aspect-ratio:auto}}
 @media(max-width:700px){
- .temes{grid-template-columns:1fr}
+ .temes a{grid-template-columns:1fr;gap:16px}
  .num{font-size:42px}
 }
 @media(prefers-reduced-motion:reduce){.obertura .ruta{animation:none}}
