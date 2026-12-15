@@ -35,12 +35,39 @@ svg{display:block;width:100%;height:100%}
 .arbres{stroke:var(--pig);stroke-width:8;stroke-linecap:round;opacity:.55}.avinguda{stroke:var(--terra);stroke-width:24}
 
 /* portada */
-.obertura{background:var(--pig);color:#fff;display:grid;grid-template-columns:minmax(300px,5fr) 9fr;gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(32px,5vw,72px) clamp(20px,5vw,80px)}
-.obertura h1{font-size:clamp(56px,7.4vw,116px);line-height:1}
-.obertura .titol p{margin-top:20px;font-size:23px}
-.obertura figcaption{margin-top:14px;text-align:center;font-size:16px;color:#cfdcd5}
-.obertura .ruta{stroke-width:4;stroke-dasharray:1;animation:navega 3.5s ease-in-out both}
-@keyframes navega{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.obertura{background:var(--pig);color:#fff}
+.obertura .titol{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 32px;padding:clamp(20px,2.4vw,32px) clamp(20px,5vw,80px)}
+.obertura h1{font-size:clamp(52px,6vw,88px);line-height:1}
+.obertura .titol p{font-size:23px}
+.planisferi{background:var(--clar);overflow-x:auto}
+.planisferi:focus-visible{outline:3px solid var(--mini);outline-offset:-3px}
+.planisferi svg{max-width:1700px;height:auto;margin:0 auto}
+.planisferi .terra{stroke:none;fill:#b4c6ba}
+.costa{fill:none;stroke:var(--pig);stroke-width:.8;stroke-linejoin:round}
+.imperi{fill:#dba12b}
+.p0{fill:#efd596}.p1{fill:#c98f1c}.lusa{fill:url(#r)}.vora{stroke:var(--pig);stroke-width:1}
+.colom{--r:#c4321c}.volta{--r:#1d4f91}.flota{--r:#7b2c83}.manila{--r:#0d0d0d}
+.via path{fill:none;stroke:var(--r);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.vaixell{fill:var(--r);stroke:#fff;stroke-width:2}
+.via.apagada{opacity:.13}
+.llocs circle{fill:var(--tinta);stroke:#fff;stroke-width:1.2}
+.planisferi text{font:700 16px "Alegreya Sans",sans-serif;fill:var(--tinta);paint-order:stroke;stroke:#eef3ef;stroke-width:4px;stroke-linejoin:round}
+.versalles path{fill:#8a1538;stroke:#fff;stroke-width:1.5}
+.planisferi .versalles text{font:400 25px Fell,serif;fill:#6d1f38}
+.llegenda{padding:16px clamp(20px,5vw,80px) 24px;font-size:17px}
+.rutes{display:flex;flex-wrap:wrap;gap:10px}
+.rutes button{font:inherit;color:var(--tinta);background:var(--full);border:2px solid var(--full);padding:7px 12px;cursor:pointer;display:flex;align-items:center;gap:9px}
+.rutes button i{width:22px;height:4px;background:var(--r)}
+.rutes button[aria-pressed=true]{background:#f3cf7c;border-color:#f3cf7c}
+.rutes #pausa{background:none;color:#fff;border-color:#8fb0a3;margin-left:auto}
+.rutes button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.llegenda p{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:14px}
+.llegenda p span{display:flex;align-items:center;gap:9px}
+.q{width:20px;height:14px;flex:none}.q.imperi{background:#dba12b}
+.q.lusa{background:repeating-linear-gradient(45deg,#c98f1c 0 2.5px,#efd596 2.5px 5px)}
+.q.estel{width:14px;background:#e0607f;transform:rotate(45deg)}
+.llegenda .llisca{display:none}
+.llegenda .nota{margin-top:8px;font-size:16px;color:#cfdcd5}
 .portada main{max-width:1180px;margin:0 auto;padding:clamp(12px,2vw,24px) clamp(20px,4vw,40px) 56px}
 .temes li+li{border-top:1px solid var(--ratlla)}
 .temes a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:clamp(24px,4vw,52px);align-items:center;padding:clamp(24px,3vw,36px) 0;text-decoration:none}
@@ -83,7 +110,10 @@ footer{border-top:1px solid var(--ratlla);padding:24px;text-align:center;color:v
 .seg{text-align:right}
 
 @media(max-width:860px){
- .obertura{grid-template-columns:1fr}
+ .planisferi svg{width:max(100%,860px)}
+ .planisferi text{font-size:21px}.planisferi .versalles text{font-size:34px}
+ .rutes #pausa{margin-left:0}
+ .llegenda .llisca{display:inline}
  .cap{grid-template-columns:1fr}
  .apartats>li{grid-template-columns:1fr}
  .apartats>li>div{padding-left:56px}
@@ -96,4 +126,3 @@ footer{border-top:1px solid var(--ratlla);padding:24px;text-align:center;color:v
  .temes a{grid-template-columns:1fr;gap:16px}
  .num{font-size:42px}
 }
-@media(prefers-reduced-motion:reduce){.obertura .ruta{animation:none}}
