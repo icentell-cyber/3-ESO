@@ -13,8 +13,13 @@ a{color:inherit;text-decoration:none}
 a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:7px}
 .ocult{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .sala{display:block;color:var(--suau);font:400 17px/1.5 Jost,sans-serif}
-.marc{display:block;border:8px solid var(--or);outline:1px solid var(--or2);box-shadow:0 12px 24px #2b061066}
+/* el marc és una imatge amb el centre transparent; el farciment deixa lloc per a la pintura */
+.marc{display:block;position:relative;padding:calc(140/1680*100%);box-shadow:0 3px 5px #24040c80,0 22px 34px -4px #1c0309b3}
+.marc::after{content:"";position:absolute;inset:0;background:url(imatges/marc.webp) center/100% 100%;pointer-events:none}
 .marc img,.marc svg{display:block;width:100%;height:auto}
+.marc img{aspect-ratio:2/1;object-fit:cover}
+.mapa{padding:calc(110/2020*100%)}
+.mapa::after{background-image:url(imatges/marc-mapa.webp)}
 footer{padding:0 var(--marge) 28px;color:var(--suau);font-size:16px}
 
 /* portada */
@@ -25,8 +30,7 @@ footer{padding:0 var(--marge) 28px;color:var(--suau);font-size:16px}
 .portada main{padding:clamp(48px,8vh,88px) var(--marge) 56px 0}
 .portada footer{align-self:end;grid-column:1/-1}
 .quadres{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,4vw,60px) clamp(30px,3.6vw,56px);max-width:1180px}
-.quadres img{aspect-ratio:2/1;object-fit:cover}
-.quadres .sala{margin-top:18px}
+.quadres .sala{margin-top:22px}
 .quadres strong{display:block;font-size:clamp(22px,1.9vw,27px);line-height:1.25}
 .quadres a:hover strong,.veins a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 
@@ -76,6 +80,5 @@ figcaption{margin-top:18px;color:var(--suau);font-size:17px}
 }
 @media(max-width:600px){
  .quadres{grid-template-columns:1fr}
- .marc{border-width:6px}
  .veins{font-size:20px}
 }
