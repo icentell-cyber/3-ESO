@@ -44,7 +44,8 @@ svg{display:block;width:100%;height:100%}
 .portada main{max-width:1180px;margin:0 auto;padding:24px clamp(20px,4vw,40px) 56px}
 .temes li+li{border-top:1px solid var(--ratlla)}
 .temes a{display:grid;grid-template-columns:240px 56px 1fr;gap:28px;align-items:center;padding:28px 0;text-decoration:none}
-.temes .lamina{display:block;aspect-ratio:3/2;overflow:hidden;border:5px solid var(--pig)}
+.temes .lamina{display:block;border:5px solid var(--pig)}
+.temes img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .num{font-size:52px;line-height:1;color:var(--pig);text-align:center}
 .temes strong{display:block;font-size:clamp(28px,3.4vw,42px);line-height:1.1;color:var(--pig)}
 .temes .text>span{display:block;margin-top:8px;max-width:58ch;color:var(--gris)}
@@ -56,11 +57,13 @@ footer{border-top:1px solid var(--ratlla);padding:24px;text-align:center;color:v
 .barra a{text-underline-offset:4px;text-decoration-thickness:1px}
 .barra a:first-child{font:400 22px/1.3 Fell,serif;text-decoration:none}
 .tema header{background:var(--pig);color:#fff}
-.tema .titol{padding:clamp(24px,4vw,52px) clamp(20px,5vw,80px) clamp(28px,4vw,48px)}
-.tema h1{font-size:clamp(40px,6vw,84px);line-height:1.1;margin:4px 0 18px;max-width:18ch}
+.cap{display:grid;grid-template-columns:1fr minmax(0,588px);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(20px,3vw,40px) clamp(20px,5vw,80px) clamp(32px,4vw,56px)}
+.gravat img{display:block;width:100%;height:auto;border:5px solid var(--clar)}
+.tema h1{font-size:clamp(40px,5vw,72px);line-height:1.1;margin:4px 0 18px;max-width:18ch}
 .titol .intro{font-size:22px;line-height:1.4;max-width:56ch}
-.tema figure .lamina{height:clamp(250px,40vw,520px);overflow:hidden}
-.tema figcaption{background:var(--full);color:var(--gris);font-size:16px;padding:12px clamp(20px,5vw,80px)}
+.mapa .lamina{height:clamp(250px,40vw,520px);overflow:hidden}
+.gravat figcaption{margin-top:10px;font-size:16px;color:var(--clar)}
+.mapa figcaption{background:var(--full);color:var(--gris);font-size:16px;padding:12px clamp(20px,5vw,80px)}
 .rellotge{display:grid;grid-template-columns:auto minmax(160px,420px) 1fr;gap:4px 24px;align-items:center}
 .rellotge label,.rellotge span{font-size:19px;color:var(--tinta)}
 .rellotge output{display:inline-block;min-width:3.2em;font-weight:700}
@@ -82,12 +85,14 @@ footer{border-top:1px solid var(--ratlla);padding:24px;text-align:center;color:v
 @media(max-width:860px){
  .obertura{grid-template-columns:1fr}
  .temes a{grid-template-columns:36px 1fr;gap:14px 14px;align-items:start}
- .temes .lamina{grid-column:1/-1;aspect-ratio:5/2}
+ .temes .lamina{grid-column:1/-1}
+ .temes img{aspect-ratio:2/1}
+ .cap{grid-template-columns:1fr}
  .num{font-size:42px}
  .apartats>li{grid-template-columns:1fr}
  .apartats>li>div{padding-left:56px}
  .rellotge{grid-template-columns:1fr}
- .tema figure .lamina{height:auto;aspect-ratio:1200/520}
+ .mapa .lamina{height:auto;aspect-ratio:1200/520}
  .lamina text{font-size:32px;stroke-width:6px}
  .lamina .punt{r:9px}
 }
