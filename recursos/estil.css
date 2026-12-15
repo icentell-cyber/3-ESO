@@ -1,18 +1,17 @@
 /* Una sala de museu: paret granat llisa, marcs fins i prou */
-@font-face{font-family:Playfair;font-weight:500;src:url(fonts/playfair-display-500-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Jost;font-weight:400;src:url(fonts/jost-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Jost;font-weight:600;src:url(fonts/jost-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Instrument;font-weight:400;src:url(fonts/instrument-sans-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Instrument;font-weight:500;src:url(fonts/instrument-sans-500-normal.woff2) format("woff2");font-display:swap}
 :root{--paret:#611829;--or:#c79a4b;--or2:#8d6526;--suau:#e6c3b5;--marge:clamp(22px,5.5vw,88px)}
 *{box-sizing:border-box}
 html{background:var(--paret)}
-body{margin:0;background:var(--paret);color:#fff;font:400 19px/1.5 Jost,sans-serif}
-h1,h2,h3,strong,.veins a{font-family:Playfair,serif;font-weight:500;text-wrap:balance}
+body{margin:0;word-spacing:.04em;background:var(--paret);color:#fff;font:400 18px/1.5 Instrument,sans-serif}
+h1,h2,h3,strong,.veins a{font-family:Instrument,sans-serif;font-weight:500;letter-spacing:0;word-spacing:.06em;text-wrap:balance}
 h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
 ol,ul{list-style:none}
 a{color:inherit;text-decoration:none}
 a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:7px}
 .ocult{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.sala{display:block;color:var(--suau);font:400 17px/1.5 Jost,sans-serif}
+.sala{display:block;color:var(--suau);font:400 17px/1.5 Instrument,sans-serif}
 /* el marc és una imatge amb el centre transparent; el farciment deixa lloc per a la pintura */
 .marc{display:block;position:relative;padding:calc(140/1680*100%);box-shadow:0 3px 5px #24040c80,0 22px 34px -4px #1c0309b3}
 .marc::after{content:"";position:absolute;inset:0;background:url(imatges/marc.webp) center/100% 100%;pointer-events:none}
@@ -20,39 +19,37 @@ a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:7px}
 .marc img{aspect-ratio:2/1;object-fit:cover}
 .mapa{padding:calc(110/2020*100%)}
 .mapa::after{background-image:url(imatges/marc-mapa.webp)}
-footer{padding:0 var(--marge) 28px;color:var(--suau);font-size:16px}
 
 /* portada */
-.portada{min-height:100vh;display:grid;grid-template:1fr auto/minmax(250px,3fr) 8fr;column-gap:clamp(32px,5vw,80px)}
+.portada{min-height:100vh;display:grid;grid-template:1fr/minmax(250px,3fr) 8fr;column-gap:clamp(32px,5vw,80px)}
 .portada header{grid-row:1;padding:clamp(48px,8vh,88px) 0 0 var(--marge)}
-.portada h1{font-size:clamp(50px,5.6vw,84px);line-height:1}
+.portada h1{font-size:clamp(48px,5.2vw,78px);line-height:1;letter-spacing:-.022em}
 .portada header p{margin-top:20px;color:var(--suau);font-size:20px}
 .portada main{padding:clamp(48px,8vh,88px) var(--marge) 56px 0}
-.portada footer{align-self:end;grid-column:1/-1}
 .quadres{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,4vw,60px) clamp(30px,3.6vw,56px);max-width:1180px}
 .quadres .sala{margin-top:22px}
-.quadres strong{display:block;font-size:clamp(22px,1.9vw,27px);line-height:1.25}
+.quadres strong{display:block;font-size:clamp(20px,1.7vw,24px);line-height:1.3}
 .quadres a:hover strong,.veins a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 
 /* sala */
-.dalt{padding:24px var(--marge);font:500 20px/1.4 Playfair,serif}
+.dalt{padding:24px var(--marge);font:500 20px/1.4 Instrument,sans-serif}
 .dalt a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 .interior header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,620px);gap:clamp(32px,5vw,80px);align-items:center;padding:clamp(20px,4vh,48px) var(--marge) clamp(48px,8vh,88px)}
-.interior h1{font-size:clamp(40px,4.4vw,66px);line-height:1.06;margin:6px 0 20px}
+.interior h1{font-size:clamp(38px,4.1vw,60px);line-height:1.06;letter-spacing:-.02em;margin:6px 0 20px}
 .intro{max-width:36ch;font-size:20px;color:var(--suau)}
 .interior main{padding:0 var(--marge)}
 .apartats>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,620px);gap:6px clamp(32px,5vw,80px);padding:30px 0;border-top:1px solid #ffffff2e;scroll-margin-top:16px}
-h3{font-size:27px;line-height:1.22;display:grid;grid-template-columns:54px 1fr;align-items:baseline}
-h3 span{font:400 17px Jost,sans-serif;color:var(--suau)}
+h3{font-size:24px;line-height:1.22;display:grid;grid-template-columns:54px 1fr;align-items:baseline}
+h3 span{font:400 17px Instrument,sans-serif;color:var(--suau)}
 .apartats ul{margin-top:8px;color:var(--suau)}
 .interior figure{padding:clamp(40px,7vh,72px) 0 0}
 figcaption{margin-top:18px;color:var(--suau);font-size:17px}
 .rellotge{display:grid;grid-template-columns:auto minmax(160px,340px) 1fr;gap:4px 24px;align-items:center}
 .rellotge label,.rellotge>span{color:#fff;font-size:19px}
-.rellotge output{display:inline-block;min-width:3.1em;font-weight:600}
+.rellotge output{display:inline-block;min-width:3.1em;font-weight:500}
 .rellotge input{width:100%;height:32px;accent-color:var(--or)}
 .rellotge small{grid-column:1/-1;font-size:17px}
-.veins{display:flex;justify-content:space-between;gap:32px;padding:clamp(48px,8vh,80px) var(--marge) 44px;font-size:23px;line-height:1.3}
+.veins{display:flex;justify-content:space-between;gap:32px;padding:clamp(48px,8vh,80px) var(--marge) 56px;font-size:21px;line-height:1.3}
 .seg{text-align:right}
 
 /* mapes, com un gravat dins el marc */
@@ -63,7 +60,7 @@ figcaption{margin-top:18px;color:var(--suau);font-size:17px}
 .ruta{fill:none;stroke:var(--paret);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .torna{stroke-dasharray:9 8}
 .punt{fill:var(--paret);stroke:#fff;stroke-width:1.5}
-.mapa text{font:600 18px Jost,sans-serif;fill:#2a0a12;paint-order:stroke;stroke:#f3ebe3;stroke-width:4px;stroke-linejoin:round}
+.mapa text{font:500 17px Instrument,sans-serif;fill:#2a0a12;paint-order:stroke;stroke:#f3ebe3;stroke-width:4px;stroke-linejoin:round}
 .nit{fill:#33101b;opacity:.74}
 .lloc:not(.fosc) .punt{fill:#e0a53a;stroke:#5a1526}
 .fosc .punt{fill:#b98f96;stroke:#33101b}.fosc text{fill:#fff;stroke:#33101b}
@@ -80,5 +77,5 @@ figcaption{margin-top:18px;color:var(--suau);font-size:17px}
 }
 @media(max-width:600px){
  .quadres{grid-template-columns:1fr}
- .veins{font-size:20px}
+ .veins{font-size:18px}
 }
