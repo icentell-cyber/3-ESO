@@ -56,15 +56,16 @@ h3 span{font:400 17px Instrument,sans-serif;color:var(--suau)}
 .dins ul{line-height:1.7}
 .dins ul+.materials{margin-top:16px}
 .dins .materials{line-height:1.5;display:grid;gap:10px}
-/* presentació: requadre fi amb una pantalla; activitat: full de paper amb la punta doblegada i un llapis */
-.materials a{display:grid;grid-template-columns:26px 1fr;gap:16px;align-items:center;padding:13px 18px;border:1px solid var(--or);font-weight:500}
-.materials svg{color:var(--or)}
-.materials .txt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px}
-.materials small{font-weight:400;font-size:16px;color:var(--suau)}
-.materials .presentacio:hover{background:var(--or);color:#2a0a12}.materials .presentacio:hover :is(svg,small){color:inherit}
-.materials .activitat{--paper:#f6ead2;padding:19px 30px 19px 19px;border:0;color:#2a0a12;background:linear-gradient(to top right,#cda765 50%,var(--paret) 50%) top right/24px 24px no-repeat,linear-gradient(var(--paper),var(--paper)) 0 24px/100% 100% no-repeat,linear-gradient(var(--paper),var(--paper)) 0 0/calc(100% - 24px) 24px no-repeat}
-.materials .activitat :is(svg,small){color:#7a2236}
-.materials .activitat:hover{--paper:#fff}
+/* presentació: rosa amb el bust; activitat: groc amb la mà que dibuixa */
+.dins .materials{gap:20px;padding-top:10px}
+.materials a{position:relative;display:flex;align-items:center;min-height:76px;padding:12px 22px 12px 104px;border-radius:14px;background:#ffb4c2;color:#2a0a12;font-weight:500;transition:background .15s}
+.materials .activitat{background:#ffd046}
+.materials img{position:absolute;left:52px;top:50%;height:90px;width:auto;transform:translate(-50%,-52%) rotate(-5deg);transition:transform .2s}
+.materials li:nth-child(even) img{transform:translate(-50%,-52%) rotate(5deg)}
+.materials small{display:block;font-weight:400;font-size:16px;color:#5c1526}
+.materials a:hover{background:#ffd3db}.materials .activitat:hover{background:#ffe18a}
+.materials a:hover img{transform:translate(-50%,-56%) rotate(0) scale(1.1)}
+@media(prefers-reduced-motion:reduce){.materials a,.materials img{transition:none}}
 .interior figure{padding:clamp(40px,7vh,72px) 0 0}
 figcaption{margin-top:18px;color:var(--suau);font-size:17px}
 .veins{display:flex;justify-content:space-between;gap:32px;padding:clamp(48px,8vh,80px) var(--marge) 56px;font-size:21px;line-height:1.3}
@@ -83,3 +84,4 @@ figcaption{margin-top:18px;color:var(--suau);font-size:17px}
  .portada{grid-template-columns:1fr}
  .veins{font-size:18px}
 }
+@media(max-width:600px){.dins .materials{margin-left:-54px}.materials a{padding-right:16px;padding-left:96px}.materials img{left:48px}}
