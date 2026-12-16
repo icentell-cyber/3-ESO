@@ -21,9 +21,13 @@ a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:7px}
 .marc-venus img{aspect-ratio:1300/813}
 .marc-balaca::after{background-image:url(imatges/marc-balaca.webp)}
 .marc-balaca img{aspect-ratio:738/525}
+.marc-carles{padding:calc(140/1280*100%)}
+.marc-carles::after{background-image:url(imatges/marc-carles.webp)}
+.marc-carles img{aspect-ratio:828/986}
 .marc-lluis{padding:calc(140/1280*100%)}
 .marc-lluis::after{background-image:url(imatges/marc-lluis.webp)}
 .marc-lluis img{aspect-ratio:551/785}
+.carles{width:min(100%,500px);justify-self:end}
 .lluis{width:min(100%,440px);justify-self:end}
 .interior .obra{padding:0}
 .obra figcaption{margin-top:26px;font-size:16px}
@@ -61,7 +65,7 @@ figcaption{margin-top:18px;color:var(--suau);font-size:17px}
 .seg{text-align:right}
 
 @media(max-width:980px){
- .lluis{justify-self:start}
+ .lluis,.carles{justify-self:start}
  .portada{grid-template-columns:1fr 1fr}
  .interior header{grid-template-columns:1fr}
  .apartats>li{grid-template-columns:1fr}
