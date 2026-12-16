@@ -2,6 +2,8 @@
 
 [← Tema 1. El (re)naixement del món modern](../)
 
+De la caiguda de Roma a la impremta: el que cal recordar abans de començar.
+
 ## Materials
 
-- [Presentació: Repàs, l’Edat Mitjana](presentacio-repas-edat-mitjana.pdf)
+- [Presentació: Repàs: l’Edat Mitjana](presentacio-repas-edat-mitjana.pdf)

@@ -2,6 +2,8 @@
 
 [← Tema 1. El (re)naixement del món modern](../)
 
+El 1517 Martí Luter critica la venda d’indulgències. El cristianisme occidental acabarà dividit.
+
 ## Continguts
 
 1. Reforma protestant
