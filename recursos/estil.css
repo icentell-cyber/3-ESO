@@ -49,8 +49,10 @@ a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:7px}
 .apartats>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,620px);gap:6px clamp(32px,5vw,80px);padding:30px 0;border-top:1px solid #ffffff2e;scroll-margin-top:16px}
 h3{font-size:24px;line-height:1.22;display:grid;grid-template-columns:54px 1fr;align-items:baseline}
 h3 span{font:400 17px Instrument,sans-serif;color:var(--suau)}
-.apartats ul{margin-top:8px;color:var(--suau)}
-.apartats .materials{margin-top:16px;color:#fff;display:grid;gap:10px}
+.tema p{margin:8px 0 0 54px;max-width:44ch;color:var(--suau)}
+.dins ul{line-height:1.7}
+.dins ul+.materials{margin-top:16px}
+.dins .materials{line-height:1.5;display:grid;gap:10px}
 .materials a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px;padding:13px 18px;border:1px solid var(--or);font-weight:500}
 .materials a span{font-weight:400;font-size:16px;color:var(--suau)}
 .materials a:hover{background:var(--or);color:#2a0a12}.materials a:hover span{color:inherit}
@@ -84,7 +86,9 @@ figcaption{margin-top:18px;color:var(--suau);font-size:17px}
  .portada main{padding:0 var(--marge) 52px}
  .interior header{grid-template-columns:1fr}
  .apartats>li{grid-template-columns:1fr}
- .apartats>li>div{padding-left:54px}
+ .dins{padding-left:54px}
+ .dins:empty{display:none}
+ .dins ul{margin-top:8px}
  .rellotge{grid-template-columns:1fr}
  .mapa text{font-size:27px;stroke-width:6px}.mapa .punt{r:9px}
 }
