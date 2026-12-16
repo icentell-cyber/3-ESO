@@ -56,11 +56,11 @@ h3 span{font:400 17px Instrument,sans-serif;color:var(--suau)}
 .dins ul{line-height:1.7}
 .dins ul+.materials{margin-top:16px}
 .dins .materials{line-height:1.5;display:grid;gap:10px}
-/* presentació: rosa amb el bust; activitat: groc amb la mà que dibuixa */
+/* presentació: rosa amb el navegant; activitat: groc amb la mà i la ploma */
 .dins .materials{gap:20px;padding-top:10px}
-.materials a{position:relative;display:flex;align-items:center;min-height:76px;padding:12px 22px 12px 104px;border-radius:14px;background:#ffb4c2;color:#2a0a12;font-weight:500;transition:background .15s}
+.materials a{position:relative;display:flex;align-items:center;min-height:76px;padding:12px 22px 12px 122px;border-radius:14px;background:#ffb4c2;color:#2a0a12;font-weight:500;transition:background .15s}
 .materials .activitat{background:#ffd046}
-.materials img{position:absolute;left:52px;top:50%;height:90px;width:auto;transform:translate(-50%,-52%) rotate(-5deg);transition:transform .2s}
+.materials img{position:absolute;left:62px;top:50%;height:92px;width:auto;transform:translate(-50%,-52%) rotate(-5deg);transition:transform .2s}
 .materials li:nth-child(even) img{transform:translate(-50%,-52%) rotate(5deg)}
 .materials small{display:block;font-weight:400;font-size:16px;color:#5c1526}
 .materials a:hover{background:#ffd3db}.materials .activitat:hover{background:#ffe18a}
@@ -84,4 +84,4 @@ figcaption{margin-top:18px;color:var(--suau);font-size:17px}
  .portada{grid-template-columns:1fr}
  .veins{font-size:18px}
 }
-@media(max-width:600px){.dins .materials{margin-left:-54px}.materials a{padding-right:16px;padding-left:96px}.materials img{left:48px}}
+@media(max-width:600px){.dins .materials{margin-left:-54px}.materials a{padding-right:16px;padding-left:110px}.materials img{left:56px;height:84px}}
