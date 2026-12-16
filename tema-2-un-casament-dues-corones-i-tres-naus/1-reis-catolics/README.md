@@ -4,11 +4,6 @@
 
 Un matrimoni uneix dues corones, Aragó i Castella, que conserven lleis i institucions pròpies.
 
-## Continguts
-
-1. Organització política
-2. Orientació econòmica
-
 ## Materials
 
 - [Presentació: Repàs: orígens de les corones de Castella i Aragó](presentacio-origens-castella-arago.pdf)

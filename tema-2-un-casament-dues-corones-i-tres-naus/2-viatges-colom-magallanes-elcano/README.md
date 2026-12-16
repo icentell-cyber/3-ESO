@@ -4,10 +4,6 @@
 
 De l’arribada a Amèrica el 1492 a la primera volta al món, acabada el 1522.
 
-## Continguts
-
-1. Les cultures precolombines
-
 ## Materials
 
 - [Presentació: Les expedicions portugueses](presentacio-expedicions-portugueses.pdf)

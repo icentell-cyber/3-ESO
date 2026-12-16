@@ -17,10 +17,7 @@ Ciències Socials de 3r d'ESO, amb una carpeta i una pàgina per a cada tema.
 ### [2. Un casament, dues corones i tres naus](tema-2-un-casament-dues-corones-i-tres-naus/)
 
 1. [Els Reis Catòlics: Ferran i Isabel](tema-2-un-casament-dues-corones-i-tres-naus/1-reis-catolics/)
-   1. Organització política
-   2. Orientació econòmica
 2. [Els viatges de Colom, Magallanes i Elcano](tema-2-un-casament-dues-corones-i-tres-naus/2-viatges-colom-magallanes-elcano/)
-   1. Les cultures precolombines
 
 ### [3. L’imperi on no es pon mai el sol](tema-3-imperi-on-no-es-pon-el-sol/)
 
