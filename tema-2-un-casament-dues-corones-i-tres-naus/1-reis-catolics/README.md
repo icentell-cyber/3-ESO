@@ -15,3 +15,5 @@ Un matrimoni uneix dues corones, Aragó i Castella, que conserven lleis i instit
 - [Presentació: La unió dinàstica](presentacio-unio-dinastica.pdf)
 - [Presentació: Organització política i econòmica](presentacio-organitzacio-politica-economica.pdf)
 - [Presentació: Repàs final: Castella, Aragó i els Reis Catòlics](presentacio-repas-castella-arago-reis-catolics.pdf)
+- [Activitat: Una corona, dues reines. Fase 1: la fitxa de seguiment](activitat-una-corona-dues-reines-fase-1.docx)
+- [Activitat: Una corona, dues reines. Fase 2: el treball escrit](activitat-una-corona-dues-reines-fase-2.docx)
