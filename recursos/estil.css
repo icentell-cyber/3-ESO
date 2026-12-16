@@ -17,6 +17,10 @@ a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:7px}
 .marc::after{content:"";position:absolute;inset:0;background:url(imatges/marc.webp) center/100% 100%;pointer-events:none}
 .marc img,.marc svg{display:block;width:100%;height:auto}
 .marc img{aspect-ratio:2/1;object-fit:cover}
+.marc-venus::after{background-image:url(imatges/marc-venus.webp)}
+.marc-venus img{aspect-ratio:1300/813}
+.interior .obra{padding:0}
+.obra figcaption{margin-top:26px;font-size:16px}
 .mapa{padding:calc(110/2020*100%)}
 .mapa::after{background-image:url(imatges/marc-mapa.webp)}
 
