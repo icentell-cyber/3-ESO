@@ -56,9 +56,15 @@ h3 span{font:400 17px Instrument,sans-serif;color:var(--suau)}
 .dins ul{line-height:1.7}
 .dins ul+.materials{margin-top:16px}
 .dins .materials{line-height:1.5;display:grid;gap:10px}
-.materials a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px;padding:13px 18px;border:1px solid var(--or);font-weight:500}
-.materials a span{font-weight:400;font-size:16px;color:var(--suau)}
-.materials a:hover{background:var(--or);color:#2a0a12}.materials a:hover span{color:inherit}
+/* presentació: requadre fi amb una pantalla; activitat: full de paper amb la punta doblegada i un llapis */
+.materials a{display:grid;grid-template-columns:26px 1fr;gap:16px;align-items:center;padding:13px 18px;border:1px solid var(--or);font-weight:500}
+.materials svg{color:var(--or)}
+.materials .txt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px}
+.materials small{font-weight:400;font-size:16px;color:var(--suau)}
+.materials .presentacio:hover{background:var(--or);color:#2a0a12}.materials .presentacio:hover :is(svg,small){color:inherit}
+.materials .activitat{--paper:#f6ead2;padding:19px 30px 19px 19px;border:0;color:#2a0a12;background:linear-gradient(to top right,#cda765 50%,var(--paret) 50%) top right/24px 24px no-repeat,linear-gradient(var(--paper),var(--paper)) 0 24px/100% 100% no-repeat,linear-gradient(var(--paper),var(--paper)) 0 0/calc(100% - 24px) 24px no-repeat}
+.materials .activitat :is(svg,small){color:#7a2236}
+.materials .activitat:hover{--paper:#fff}
 .interior figure{padding:clamp(40px,7vh,72px) 0 0}
 figcaption{margin-top:18px;color:var(--suau);font-size:17px}
 .veins{display:flex;justify-content:space-between;gap:32px;padding:clamp(48px,8vh,80px) var(--marge) 56px;font-size:21px;line-height:1.3}
