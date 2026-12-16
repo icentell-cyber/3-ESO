@@ -13,3 +13,4 @@ El 1517 Martí Luter critica la venda d’indulgències. El cristianisme occiden
 
 - [Presentació: Reforma protestant](presentacio-reforma-protestant.pdf)
 - [Presentació: Contrareforma](presentacio-contrareforma.pdf)
+- [Activitat: Reforma i Contrareforma](activitat-reforma-i-contrareforma.pdf)
