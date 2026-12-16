@@ -6,3 +6,8 @@
 
 1. Reforma protestant
 2. Contrareforma
+
+## Materials
+
+- [Presentació: Reforma protestant](presentacio-reforma-protestant.pdf)
+- [Presentació: Contrareforma](presentacio-contrareforma.pdf)

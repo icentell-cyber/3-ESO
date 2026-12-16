@@ -8,6 +8,7 @@ Ciències Socials de 3r d'ESO, amb una carpeta i una pàgina per a cada tema.
 
 ### [1. El (re)naixement del món modern](tema-1-renaixement-mon-modern/)
 
+0. [Repàs: l’Edat Mitjana](tema-1-renaixement-mon-modern/0-repas-edat-mitjana/)
 1. [Humanisme i Renaixement](tema-1-renaixement-mon-modern/1-humanisme-i-renaixement/)
 2. [La ruptura de la cristiandat](tema-1-renaixement-mon-modern/2-ruptura-de-la-cristiandat/)
    1. Reforma protestant

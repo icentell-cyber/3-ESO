@@ -42,6 +42,10 @@ a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:7px}
 h3{font-size:24px;line-height:1.22;display:grid;grid-template-columns:54px 1fr;align-items:baseline}
 h3 span{font:400 17px Instrument,sans-serif;color:var(--suau)}
 .apartats ul{margin-top:8px;color:var(--suau)}
+.apartats .materials{margin-top:16px;color:#fff;display:grid;gap:10px}
+.materials a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px;padding:13px 18px;border:1px solid var(--or);font-weight:500}
+.materials a span{font-weight:400;font-size:16px;color:var(--suau)}
+.materials a:hover{background:var(--or);color:#2a0a12}.materials a:hover span{color:inherit}
 .interior figure{padding:clamp(40px,7vh,72px) 0 0}
 figcaption{margin-top:18px;color:var(--suau);font-size:17px}
 .rellotge{display:grid;grid-template-columns:auto minmax(160px,340px) 1fr;gap:4px 24px;align-items:center}
