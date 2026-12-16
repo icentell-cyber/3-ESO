@@ -1,6 +1,7 @@
-# El món modern
+# Idees, imperis i fronteres
 
-Ciències Socials de 3r d'ESO, amb una carpeta i una pàgina per a cada tema.
+Vuit sales per comprendre el present  
+Geografia i Història · 3r d'ESO
 
 **Web:** https://icentell-cyber.github.io/3-ESO/
 
