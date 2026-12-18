@@ -60,3 +60,8 @@ Geografia i Història · 3r d'ESO
 - [Un litoral en transformació](sala-8-mon-que-heretarem/#apartat-3)
 - [Coma-ruga 2050](sala-8-mon-que-heretarem/#apartat-4)
 
+### [Avaluacions. Posa’t a prova](avaluacions/)
+
+### [Pas a pas. Al teu ritme](al-teu-ritme/)
+
+### [El taller. Eines per investigar](taller/)
