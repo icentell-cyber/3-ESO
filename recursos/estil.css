@@ -103,5 +103,5 @@ h3 span{color:#f0cc8a}
 @media(max-width:600px){.materials .ritme{padding-left:132px;font-size:21px}.materials .ritme img{left:66px;height:116px}}
 /* la brúixola marca el quadre «Al teu ritme» */
 .marc .segell{position:absolute;z-index:2;right:-3%;bottom:-13%;width:34%;height:auto;aspect-ratio:auto;object-fit:contain;filter:drop-shadow(0 5px 7px #1c030999)}
-.obra .marc .segell{right:-5%;bottom:-4%;width:32%}
+.obra .marc .segell{right:-3%;bottom:-8%;width:24%}
 .passos{margin:0;padding:0 0 0 1.4em;list-style:decimal;display:grid;gap:8px;line-height:1.5}.passos li::marker{color:#f0cc8a;font-weight:600}
