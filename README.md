@@ -21,6 +21,7 @@ Geografia i Història · 3r d'ESO
 
 - [Els viatges de Colom, Magallanes i Elcano](sala-3-mes-enlla-de-l-horitzo/#2-viatges-colom-magallanes-elcano)
 - [Les cultures precolombines](sala-3-mes-enlla-de-l-horitzo/#apartat-2)
+- [Al teu ritme](sala-3-mes-enlla-de-l-horitzo/#al-teu-ritme)
 
 ### [4. L’imperi on no es pon mai el sol](tema-3-imperi-on-no-es-pon-el-sol/)
 
