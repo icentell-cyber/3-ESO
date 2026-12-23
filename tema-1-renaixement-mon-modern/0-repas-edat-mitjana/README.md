@@ -7,3 +7,4 @@ De la caiguda de Roma a la impremta: el que cal recordar abans de començar.
 ## Materials
 
 - [Presentació: Repàs: l’Edat Mitjana](presentacio-repas-edat-mitjana.pdf)
+- [PowerPoint editable](presentacio-repas-edat-mitjana.pptx)
