@@ -22,7 +22,7 @@ section .screenhint{margin-top:20px;font-size:14px;color:#754631}
 #wall .portes .sala{display:none}#wall .portes strong{margin-top:22px}
 #wall .porta-ritme{background:#12606b;border-radius:10px;padding:14px 14px 20px;margin:-14px}
 #wall .porta-ritme strong{font-size:clamp(23px,1.95vw,30px);margin:22px auto 6px}
-#wall .porta-ritme .note{color:#fff}.porta-ritme .note b{display:table;margin:14px auto 0;background:#fff;color:#0b444c;font-size:20px;font-weight:500;padding:7px 24px;border-radius:8px}
+.note .que-fas{display:block;margin-top:10px;color:#fff;font-weight:500}#wall .porta-ritme .note{color:#fff}.porta-ritme .note b{display:table;margin:14px auto 0;background:#fff;color:#0b444c;font-size:20px;font-weight:500;padding:7px 24px;border-radius:8px}
 #wall .porta-ritme:hover{background:#177683}
 html:has(.es-ritme),.es-ritme{background:#12606b}
 .es-ritme #bar a{background:#fff;color:#0b444c;font-size:19px;font-weight:500;padding:11px 20px;border-radius:8px}
@@ -95,8 +95,8 @@ start()
 const rooms={
 top:['Sala 1','Qui fa circular les idees?','Qui té poder per decidir què es pinta, què s’imprimeix i què acabem creient?',[
 ['crims',11,'&nbsp;','Crims del Renaixement','<i>La flagel·lació de Crist</i>, Piero della Francesca. Tres homes parlen mentre, al fons, assoten Crist.','center'],
-['pamflets',6,'&nbsp;','La guerra dels pamflets','Crea un pamflet sobre les indulgències i defensa els teus arguments.','center'],
-['taller',5,'&nbsp;','Taller de repàs','Practica amb imatges, consulta les ajudes o posa’t a prova.','center'],
+['pamflets',6,'&nbsp;','La guerra dels pamflets','<i>Passional de Crist i de l’Anticrist</i>, Lucas Cranach. Un pamflet que compara Jesús amb el papa.<span class="que-fas">Crea un pamflet sobre les indulgències i defensa els teus arguments.</span>','center'],
+['taller',5,'&nbsp;','Taller de repàs','<i>L’escola d’Atenes</i>, Rafael. Els grans savis de l’antiguitat, reunits.<span class="que-fas">Practica amb imatges, consulta les ajudes o posa’t a prova.</span>','center'],
 ['ritme',12,'&nbsp;','Al teu ritme','<i>Ala de corraca blava</i>, Albrecht Dürer. L’ala d’un ocell, pintada ploma a ploma.<b>Entra →</b>','center']]],
 ritme:['Sala 1','Al teu ritme','',[]],
 crims:['Sala 1 · Primer encàrrec','Crims del Renaixement','',[]],
