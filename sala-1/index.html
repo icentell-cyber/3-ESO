@@ -16,17 +16,28 @@
 section{margin:6px auto 26px}section h1,section h2,section h3{font-weight:bold;display:block;text-wrap:wrap;word-spacing:normal;letter-spacing:normal}section h3{font-size:13pt}section{word-spacing:normal}section .line{height:16px}
 section .screenhint{margin-top:20px;font-size:14px;color:#754631}
 @media(max-width:760px){#wall .frames{grid-template-columns:1fr;max-width:370px;margin:30px auto;gap:36px}#bar{font-size:14px}#wall .label{margin-top:5px}.portraits a{width:80%;margin:auto}section{margin:0 12px 18px;padding:20px}section h1{font-size:27px}section h2{font-size:21px}}
-/* quadre de capçalera amb la fitxa */
-#wall .obra-sala{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,60px);align-items:center;text-align:left;margin:clamp(28px,5vh,48px) 0 clamp(44px,7vh,72px)}
-.obra-sala .marc img{aspect-ratio:1304/912}
-#wall .obra-sala figcaption{margin:0;color:#f6e2d3}
-.obra-sala h2{font:600 clamp(26px,2.5vw,38px)/1.15 Playfair,Georgia,serif;color:#fff3dd}
-#wall .obra-sala p{margin:14px 0 0;max-width:none;font-size:18px;line-height:1.48;text-wrap:pretty}
-#wall .obra-sala .fitxa{margin-top:8px;font-size:16px;color:#f0cc8a}.obra-sala b{font-weight:500;color:#fff}
-@media(max-width:1000px){#wall .obra-sala{grid-template-columns:1fr}}
+/* «Al teu ritme»: turquesa i brúixola, igual que a la web de 2n */
+#wall .portes{grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 3vw}
+#wall .portes strong{font-size:clamp(20px,1.65vw,26px)}
+.porta-ritme .marc img{object-fit:contain!important;background:#62dbe6;padding:3%}
+#wall .porta-ritme{background:#62dbe6;border-radius:20px;padding:14px 14px 20px;margin:-14px;box-shadow:0 0 0 5px #fff}
+.porta-ritme .sala{display:none!important}
+#wall .porta-ritme strong{color:#06343a;font-weight:700;font-size:clamp(26px,2.2vw,34px);margin:22px auto 12px}
+.porta-ritme .note{display:inline-block;background:#06343a;color:#fff;font-size:22px;font-weight:500;padding:8px 26px;border-radius:99px}
+#wall .porta-ritme:hover{background:#9aebf2}
+html:has(.es-ritme),.es-ritme{background:#62dbe6}.es-ritme #bar{color:#06343a}
+.es-ritme #bar a{background:#06343a;color:#fff;font-size:20px;font-weight:500;padding:12px 22px;border-radius:99px}
+.es-ritme #wall .label{display:none}.es-ritme #wall h1{color:#06343a;font-weight:700}
+.benvinguda img{height:clamp(170px,30vh,280px);filter:drop-shadow(0 6px 8px #06343a55)}
+.meus{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,340px));justify-content:center;gap:32px;margin-top:36px}
+.meu{background:#fff;color:#06343a;border-radius:20px;overflow:hidden;font-size:28px;font-weight:700;line-height:1.2;box-shadow:0 6px 0 #06343a}
+.meu img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.meu span{display:block;padding:18px}
+#wall .aviat{grid-column:1/-1;color:#06343a;font-size:26px;font-weight:500}
+@media(max-width:1000px){#wall .portes{grid-template-columns:1fr 1fr;gap:52px 44px}}
+@media(max-width:760px){#wall .portes{grid-template-columns:1fr}.porta-ritme{order:-1}}
 /* temes com un llibre digital: coberta, botó de la presentació i activitats */
 #wall .tema-llibre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:start;text-align:left;padding:clamp(36px,5vh,56px) 0;border-top:1px solid #ffffff2e}
-#wall .intro+.tema-llibre{margin-top:clamp(28px,5vh,52px)}
+#wall h1+.tema-llibre{margin-top:clamp(28px,5vh,52px)}
 .tema-llibre .marc img{aspect-ratio:16/9}.coberta .marc{transition:transform .2s}.coberta:hover .marc{transform:translateY(-5px)}
 .tema-llibre h2{font:600 clamp(26px,2.5vw,38px)/1.15 Playfair,Georgia,serif;color:#fff3dd}
 .tema-llibre .num{display:block;font:600 18px/1.4 Cinzel,serif;letter-spacing:.11em;color:#f0cc8a;margin-bottom:4px}
@@ -40,8 +51,13 @@ section .screenhint{margin-top:20px;font-size:14px;color:#754631}
 @media(max-width:1000px){#wall .tema-llibre{grid-template-columns:1fr}.coberta{max-width:460px}}
 @media(max-width:600px){.tema-llibre .materials{grid-template-columns:1fr;gap:20px}}
 @media print{#bar,#wall,#end,.screenhint{display:none!important}section{margin:0;padding:13mm 16mm 15mm;break-after:auto}body,html{background:white}section .line{height:26px}}
-</style></head><body><div id="bar"></div><div id="wall"></div><template id="tpl-crims">
-<figure class="obra-sala"><span class="marc marc-venus"><img src="pic11.jpg" alt="A l’esquerra, dins d’un edifici de columnes, uns homes assoten Crist davant d’un home assegut. A la dreta, tres homes parlen drets en primer pla."></span><figcaption><h2>La flagel·lació de Crist</h2><p class="fitxa">Piero della Francesca · cap a 1455-1470<br>Pintura sobre fusta · Galleria Nazionale delle Marche, Urbino</p><p><b>Què hi veus.</b> Al fons, uns homes assoten Crist davant de Ponç Pilat. En primer pla, tres homes parlen sense mirar-s’ho.</p><p><b>Qui el va pintar.</b> Piero della Francesca, pintor i matemàtic. Fixa’t en el terra i el sostre: la perspectiva està calculada al mil·límetre.</p><p><b>L’enigma.</b> Encara es discuteix qui són els tres homes. Una tradició d’Urbino diu que el jove de vermell és Oddantonio da Montefeltro, senyor de la ciutat, assassinat el 1444 amb dos consellers.</p></figcaption></figure>
+</style></head><body><div id="bar"></div><div id="wall"></div><template id="tpl-ritme">
+<!-- PER PENJAR UN MATERIAL: puja el PDF a sala-1/ritme/, copia la línia <a …> d'exemple dins de <div class="meus"> i esborra el <p class="aviat">.
+<a class="meu" href="ritme/NOM-DEL-FITXER.pdf" target="_blank" rel="noopener"><img src="ritme/DIBUIX.jpg" alt=""><span>TÍTOL CURT</span></a> -->
+<div class="benvinguda"><img src="../recursos/imatges/bruixola.svg" alt="Brúixola"></div>
+<div class="meus"><p class="aviat">Aquí hi haurà els teus materials.</p></div>
+</template>
+<template id="tpl-crims">
 <!-- Per afegir un tema, copia un bloc <article> sencer i canvia-hi el títol i els noms dels fitxers. Els PDF van a la carpeta sala-1/crims/ -->
 <article class="tema-llibre"><a class="coberta" href="crims/00-presentacio-repas-edat-mitjana.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="marc"><img src="crims/portada-00.jpg" alt=""></span></a><div><h2><span class="num">00</span>Repàs: l’edat mitjana</h2><p class="de-que">Abans de començar, recorda què va passar entre la caiguda de Roma i el Renaixement.</p><a class="obre" href="crims/00-presentacio-repas-edat-mitjana.pdf" target="_blank" rel="noopener"><span>Obre la presentació<small>PDF · 23 diapositives</small></span><b aria-hidden="true">→</b></a></div></article>
 <article class="tema-llibre"><a class="coberta" href="crims/01-presentacio-naixement-nova-epoca.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="marc"><img src="crims/portada-01.jpg" alt=""></span></a><div><h2><span class="num">01</span>El naixement d’una nova època</h2><p class="de-que">La Itàlia del Renaixement: banquers, mercenaris, papes i mecenes.</p><a class="obre" href="crims/01-presentacio-naixement-nova-epoca.pdf" target="_blank" rel="noopener"><span>Obre la presentació<small>PDF · 31 diapositives</small></span><b aria-hidden="true">→</b></a><h3>Activitats per a la llibreta</h3><ul class="materials"><li><a class="activitat" href="crims/01-activitat-1-mapa-italia.pdf" target="_blank" rel="noopener"><img src="../recursos/imatges/ploma.svg" alt=""><span>El mapa d’Itàlia<small>Activitat 1</small></span></a></li><li><a class="activitat" href="crims/01-activitat-2-eix-cronologic.pdf" target="_blank" rel="noopener"><img src="../recursos/imatges/ploma.svg" alt=""><span>L’eix cronològic<small>Activitat 2</small></span></a></li><li><a class="activitat" href="crims/01-activitat-3-cinc-potencies.pdf" target="_blank" rel="noopener"><img src="../recursos/imatges/ploma.svg" alt=""><span>Les cinc potències<small>Activitat 3</small></span></a></li><li><a class="activitat" href="crims/01-activitat-4-preguntes.pdf" target="_blank" rel="noopener"><img src="../recursos/imatges/ploma.svg" alt=""><span>Comprova que ho has entès<small>Activitat 4</small></span></a></li></ul></div></article>
@@ -79,9 +95,11 @@ start()
 </script><div id="end"></div><script>
 const rooms={
 top:['Sala 1','Qui fa circular les idees?','Qui té poder per decidir què es pinta, què s’imprimeix i què acabem creient?',[
-['crims',11,'I · Sessions 1–8','Crims del Renaixement','Obre aquí les presentacions i les activitats de cada tema.','center'],
+['crims',11,'&nbsp;','Crims del Renaixement','<i>La flagel·lació de Crist</i>, Piero della Francesca. Tres homes parlen mentre, al fons, assoten Crist.','center'],
 ['pamflets',6,'II · Sessions 9–13','La guerra dels pamflets','Crea un pamflet sobre les indulgències i defensa els teus arguments.','center'],
-['taller',5,'Recursos de la sala','Taller de repàs','Practica amb imatges, consulta les ajudes o posa’t a prova.','center']]],
+['taller',5,'Recursos de la sala','Taller de repàs','Practica amb imatges, consulta les ajudes o posa’t a prova.','center'],
+['ritme','bruixola','&nbsp;','Al teu ritme','Entra →','center']]],
+ritme:['Sala 1','Al teu ritme','',[]],
 crims:['Sala 1 · Primer encàrrec','Crims del Renaixement','',[]],
 pamflets:['Sala 1 · Segon encàrrec','La guerra dels pamflets','Ara canvia la feina. Has vist com un retrat presenta una persona al públic. Com faries servir la imatge i la paraula per convèncer algú en un debat religiós del segle XVI?',[
 ['reforma',2,'01 · Sessions 9–11','La Reforma','Compara què defensaven Luter i el concili de Trento.','50% 30%'],
@@ -99,11 +117,12 @@ let id=location.hash.slice(1);if(!Object.hasOwn(titles,id))id='top'
 const parent=parents[id],r=rooms[id],wall=el('wall'),end=el('end')
 document.title=(id==='top'?rooms.top[1]:titles[id])+' · Sala 1'
 document.querySelectorAll('section').forEach(x=>x.hidden=x.id!==id)
+document.body.classList.toggle('es-ritme',id==='ritme')
 wall.hidden=!r;end.hidden=!!r
 const back=id==='top'?'<a href="../">Torna al museu</a>':'<a href="#'+parent+'">Torna a '+(parent==='top'?'la sala 1':titles[parent])+'</a>'
 el('bar').innerHTML=back+(id==='top'?'<span>Idees, imperis i fronteres</span>':parent!=='top'?'<a href="#top">Sala 1</a>':'<a href="../">Museu</a>')
 if(r){
-wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(r[2]?'<p class="intro">'+r[2]+'</p>':'')+'<div class="frames '+(id==='casos'?'portraits':'')+'">'+r[3].map(([key,img,num,title,note,pos])=>'<a href="#'+key+'"><span class="marc marc-'+(id==='casos'?'carles':'venus')+'"><img alt="" style="object-position:'+(pos||'center')+'" src="pic'+img+(img===11?'.jpg':'.png')+'"></span><span class="sala">'+num+'</span><strong>'+title+'</strong><span class="note">'+note+'</span></a>').join('')+'</div>'
+wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(r[2]?'<p class="intro">'+r[2]+'</p>':'')+'<div class="frames '+(id==='casos'?'portraits':id==='top'?'portes':'')+'">'+r[3].map(([key,img,num,title,note,pos])=>'<a href="#'+key+'"'+(key==='ritme'?' class="porta-ritme"':'')+'><span class="marc marc-'+(id==='casos'?'carles':'venus')+'"><img alt="" style="object-position:'+(pos||'center')+'" src="'+(key==='ritme'?'../recursos/imatges/bruixola.svg':'pic'+img+(img===11?'.jpg':'.png'))+'"></span><span class="sala">'+num+'</span><strong>'+title+'</strong><span class="note">'+note+'</span></a>').join('')+'</div>'
 const tpl=el('tpl-'+id);if(tpl)wall.querySelector('.frames').replaceWith(tpl.content.cloneNode(true))
 }else{
 end.innerHTML=back+(forward[id]?'<a href="#'+forward[id]+'">Continua · '+titles[forward[id]]+'</a>':'')
