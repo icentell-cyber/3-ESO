@@ -6,7 +6,7 @@
 const CIUTATS = [
   { id: 'florencia', nom: 'Florència', 
     casos: [
-      { num: '01', titol: 'Mort sota la cúpula', foto: 'imatges/exp-01.jpg', alt: 'Cúpula de Santa Maria del Fiore', pagina: 'casos/exp-01/', disponible: false },
+      { num: '01', titol: 'Mort sota la cúpula', foto: 'imatges/exp-01.jpg', alt: 'Cúpula de Santa Maria del Fiore', pagina: 'casos/exp-01/', disponible: true },
       { num: '02', titol: 'Els comptes del banquer', foto: 'imatges/exp-02.jpg', alt: 'Façana del Palau Medici Riccardi', pagina: 'casos/exp-02/', disponible: false },
       { num: '03', titol: 'El secret de Venus', foto: 'imatges/exp-03.jpg', alt: 'Detall d’El naixement de Venus, de Botticelli', pagina: 'casos/exp-03/', disponible: false }
     ] },
