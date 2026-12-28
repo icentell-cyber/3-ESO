@@ -30,7 +30,7 @@ document.querySelectorAll('dialog').forEach(d => {
 })
 
 // Llista de comprovació de la llibreta: les marques es guarden només en aquest navegador
-const CLAU = 'crims-renaixement-llibreta'
+const CLAU = 'crims-renaixement-llibreta-2'
 const caselles = [...document.querySelectorAll('#llista input')]
 const recompte = document.getElementById('recompte')
 const pinta = () => { recompte.textContent = caselles.filter(c => c.checked).length + ' de ' + caselles.length }
