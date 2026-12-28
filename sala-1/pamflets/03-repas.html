@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repàs digital: la Contrareforma i els conflictes religiosos</title>
+<style>
+@font-face{font-family:Playfair;font-weight:600;src:url(../../recursos/fonts/playfair-display-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Instrument;font-weight:400;src:url(../../recursos/fonts/instrument-sans-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Instrument;font-weight:500;src:url(../../recursos/fonts/instrument-sans-500-normal.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+html{background:#611829}
+body{margin:0;min-height:100vh;background:#611829;color:#fff;font:400 20px/1.45 Instrument,Arial,sans-serif;display:flex;flex-direction:column}
+.dalt{display:flex;justify-content:space-between;gap:16px;align-items:center;max-width:860px;width:100%;margin:0 auto;padding:22px 22px 10px;color:#e6c3b5;font-size:17px}
+.dalt a{color:inherit}
+main{flex:1;max-width:860px;width:100%;margin:0 auto;padding:10px 22px 56px}
+h1,h2{font-family:Playfair,Georgia,serif;font-weight:600;color:#fff3dd;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,7vw,56px)}h2{font-size:clamp(26px,5vw,38px)}
+h1:focus,h2:focus,.resp:focus{outline:none}
+p{margin:12px 0}
+.pas{color:#f0cc8a;font-weight:500;margin:18px 0 6px}
+.barra{height:12px;border-radius:6px;background:#3f0d19;overflow:hidden;margin:6px 0 22px}
+.barra i{display:block;height:100%;background:#ffd046;transition:width .3s}
+.targeta{background:#fff6e6;color:#2a0a12;border-radius:16px;padding:26px 24px;margin:18px 0;font-size:clamp(22px,3.6vw,28px);line-height:1.32;font-weight:500}
+.opcions{display:grid;gap:12px;margin:18px 0}
+.dos{grid-template-columns:1fr 1fr}
+button{font:500 20px/1.3 Instrument,Arial,sans-serif;color:#2a0a12;background:#ffd046;border:0;border-radius:14px;padding:16px 20px;min-height:60px;cursor:pointer;text-align:left}
+button small{display:block;font-weight:400;font-size:16px}
+.dos button{text-align:center}
+button:hover:not(:disabled){background:#ffe18a}
+button:focus-visible,a:focus-visible{outline:4px solid #fff;outline-offset:3px}
+button:disabled{cursor:default;opacity:1}
+button.apagat{background:#8a4a58;color:#fff}
+button.be{background:#bff0cf}button.malament{background:#ffb4c2}
+.gran{background:#ffb4c2;font-size:22px;padding:18px 30px;margin-top:20px}.gran:hover{background:#ffd3db!important}
+.resp{background:#fff6e6;color:#2a0a12;border-radius:14px;padding:16px 20px;border-left:10px solid #ffb4c2}
+.resp.ok{border-color:#3fae6d}.resp p{margin:4px 0}
+.ordre{list-style:none;padding:0;margin:18px 0;display:grid;gap:8px;counter-reset:o}
+.ordre li{counter-increment:o;background:#7a2a3d;border-radius:10px;padding:10px 14px}.ordre li::before{content:counter(o) ". ";color:#ffd046;font-weight:500}
+.punts{font:600 clamp(64px,16vw,120px)/1 Playfair,Georgia,serif;color:#ffd046;margin:16px 0}
+.reptes{padding-left:1.2em}.reptes li{margin:8px 0}
+@media(max-width:520px){.dos{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.barra i{transition:none}}
+</style></head><body>
+<div class="dalt"><a href="../#pamflets">Torna a La guerra dels pamflets</a><span id="marcador"></span></div>
+<main id="joc"></main>
+<noscript><p style="padding:22px">Aquesta activitat necessita JavaScript per funcionar.</p></noscript>
+<script>
+const MESURES=[
+["Hi ha set sagraments.","c","És doctrina: diu què s’ha de creure. Luter només n’acceptava dos."],
+["Cada diòcesi ha d’obrir un seminari.","f","És disciplina: serveix per formar millor els capellans."],
+["Els bisbes han de viure a la seva diòcesi.","f","És disciplina: obliga els bisbes a fer bé la seva feina."],
+["Et salves amb la fe i també amb les obres.","c","És doctrina: respon a Luter, que deia «només la fe»."],
+["No es pot fer negoci amb les indulgències.","f","És disciplina: corregeix un abús. La doctrina de les indulgències es manté."],
+["La tradició de l’Església val, a més de la Bíblia.","c","És doctrina: explica d’on surten les veritats de la fe."],
+["Els capellans no es poden casar i han de fer una vida exemplar.","f","És disciplina: és una norma de comportament del clergat."],
+["Es poden venerar els sants i la Mare de Déu.","c","És doctrina: els protestants ho rebutjaven."]];
+const FETS=[["1540","El papa aprova la Companyia de Jesús"],["1545","Comença el concili de Trento"],["1555","Pau d’Augsburg"],["1572","Nit de Sant Bartomeu"],["1598","Edicte de Nantes"],["1618","Comença la guerra dels Trenta Anys"]];
+const PREGUNTES=[
+["Quina diferència hi ha entre Reforma catòlica i Contrareforma?",["La primera renova l’Església per dins; la segona lluita contra el protestantisme","La primera és de Luter; la segona és de Calví","La primera és a Espanya; la segona és a Alemanya"],"Passen alhora, però tenen objectius diferents."],
+["Quin papa convoca el concili de Trento i aprova els jesuïtes?",["Pau III","Lleó X","Climent VII"],"Lleó X és el de Luter i Climent VII, el d’Enric VIII."],
+["Què era Ignasi de Loiola abans de fundar els jesuïtes?",["Soldat","Impressor","Bisbe"],"Una bala de canó el va ferir a Pamplona el 1521."],
+["Quin vot especial fan els jesuïtes?",["Obeir el papa i anar on els enviï","No llegir mai llibres impresos","No sortir mai del convent"],"Per això els trobem a l’Índia, al Japó o al Brasil."],
+["Què és una heretgia?",["Una creença contrària a la doctrina oficial de l’Església","Una multa que es paga a la Inquisició","Un llibre escrit en llatí"],"Aleshores es considerava un delicte."],
+["Què és un acte de fe?",["Una cerimònia pública on es llegien les sentències de la Inquisició","Una pregària que feien els hugonots","Una reunió de bisbes"],"Es feia a la plaça, davant de tothom."],
+["Com resol Veronese el problema amb la Inquisició?",["Canvia el títol del quadre","Crema el quadre","Esborra tots els personatges"],"El Sant Sopar va passar a dir-se «El convit a casa de Leví»."],
+["Què permet l’Edicte de Nantes?",["Que els hugonots practiquin la seva fe, amb límits","Que cada francès triï el rei","Que la Inquisició entri a França"],"El va signar Enric IV el 1598. Lluís XIV el va anul·lar el 1685."]];
+const TOTAL=MESURES.length+FETS.length+PREGUNTES.length;
+const joc=document.getElementById("joc"),marc=document.getElementById("marcador");
+let punts=0,fets=0,r=[0,0,0];
+const mescla=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+function net(pas,titol){joc.replaceChildren();if(pas){joc.append(el("p","pas",pas));const b=el("div","barra"),i=el("i");i.style.width=fets/TOTAL*100+"%";b.append(i);joc.append(b)}
+ const h=el(pas?"h2":"h1","",titol);h.tabIndex=-1;joc.append(h);marca();scrollTo(0,0);h.focus({preventScroll:true})}
+function marca(){marc.textContent=fets?punts+(punts===1?" punt":" punts"):"";const i=joc.querySelector(".barra i");if(i)i.style.width=fets/TOTAL*100+"%"}
+function boto(t,f,c){const b=el("button",c||"",t);b.type="button";b.onclick=f;return b}
+function resposta(ok,text,seg,etiqueta){const d=el("div","resp"+(ok?" ok":""));d.tabIndex=-1;const p=el("p"),s=el("strong","",ok?"Correcte! ":"No és això. ");p.append(s,text);d.append(p);const b=boto(etiqueta,seg,"gran");joc.append(d,b);b.scrollIntoView({block:"nearest"});d.focus({preventScroll:true})}
+function inici(){punts=0;fets=0;r=[0,0,0];net("","Repàs digital: et rendeixes?");
+ joc.append(el("p","","La Contrareforma i els conflictes religiosos, en tres reptes. Dura uns deu minuts."));
+ const u=el("ul","reptes");["Classifica vuit mesures de Trento","Ordena sis fets","Respon vuit preguntes"].forEach(x=>u.append(el("li","",x)));joc.append(u);
+ joc.append(el("p","","Són "+TOTAL+" punts. No compta per a nota i no es guarda res: pots equivocar-te tant com vulguis."),boto("Comença",()=>classifica(mescla(MESURES),0),"gran"))}
+function classifica(l,n){if(n===l.length)return ordena();
+ net("Repte 1 de 3 · Mesura "+(n+1)+" de "+l.length,"Doctrina o disciplina?");const[t,k,ex]=l[n];
+ joc.append(el("p","targeta",t));const o=el("div","opcions dos");
+ [["Doctrina","què cal creure","c"],["Disciplina","com cal comportar-se","f"]].forEach(([a,s,v])=>{const b=boto(a,()=>{const ok=v===k;fets++;if(ok){punts++;r[0]++}
+  o.querySelectorAll("button").forEach(x=>{x.disabled=true;x.classList.add(x.dataset.v===k?"be":x===b?"malament":"apagat")});marca();resposta(ok,ex,()=>classifica(l,n+1),n+1<l.length?"Següent":"Al repte 2")});b.dataset.v=v;b.append(el("small","",s));o.append(b)});joc.append(o)}
+function ordena(){net("Repte 2 de 3 · La línia del temps","Què va passar primer?");
+ joc.append(el("p","","Toca els fets per ordre, del més antic al més recent. Guanyes un punt per cada fet que encertis a la primera."));
+ const fet=el("ol","ordre"),o=el("div","opcions"),av=el("p");av.setAttribute("role","status");let n=0,falla=false;
+ joc.append(fet,av,o);
+ mescla(FETS).forEach(f=>{const b=boto(f[1],()=>{if(f===FETS[n]){fets++;if(!falla){punts++;r[1]++}falla=false;n++;fet.append(el("li","",f[0]+" · "+f[1]));b.remove();av.textContent=n<FETS.length?"Bé! Quin ve ara?":"";marca();
+   if(n===FETS.length){resposta(true,"Ja tens la línia del temps completa. Fixa-t’hi: Trento comença abans de la Pau d’Augsburg.",()=>pregunta(mescla(PREGUNTES),0),"Al repte 3")}else o.querySelector("button").focus({preventScroll:true})}
+  else{falla=true;b.classList.add("malament");av.textContent="«"+f[1]+"» va després. Torna-ho a provar.";setTimeout(()=>b.classList.remove("malament"),900)}});o.append(b)})}
+function pregunta(l,n){if(n===l.length)return final();net("Repte 3 de 3 · Pregunta "+(n+1)+" de "+l.length,l[n][0]);const[,ops,ex]=l[n],o=el("div","opcions");
+ mescla(ops).forEach(t=>{const b=boto(t,()=>{const ok=t===ops[0];fets++;if(ok){punts++;r[2]++}
+  o.querySelectorAll("button").forEach(x=>{x.disabled=true;x.classList.add(x.textContent===ops[0]?"be":x===b?"malament":"apagat")});marca();resposta(ok,ex,()=>pregunta(l,n+1),n+1<l.length?"Següent":"Veure el resultat")});o.append(b)});joc.append(o)}
+function final(){net("Repàs acabat",punts===TOTAL?"Ni la Inquisició et pot dir res!":punts>=16?"Molt bona feina!":punts>=10?"Vas per bon camí":"Encara no, però ja hi arribaràs");
+ joc.append(el("p","punts",punts+" / "+TOTAL));const u=el("ul","reptes");[["Classificar",MESURES],["Ordenar",FETS],["Respondre",PREGUNTES]].forEach(([t,a],i)=>u.append(el("li","",t+": "+r[i]+" de "+a.length)));joc.append(u);
+ const m=[0,1,2].filter(i=>r[i]<[MESURES,FETS,PREGUNTES][i].length).sort((a,b)=>r[a]/[8,6,8][a]-r[b]/[8,6,8][b])[0];
+ if(m!=null)joc.append(el("p","",["Torna a mirar les dues diapositives de les mesures de Trento.","Torna a mirar la diapositiva «Quan la fe agafa les armes».","Torna a llegir la síntesi final de la presentació."][m]));
+ joc.append(boto("Torna-hi",inici,"gran"))}
+inici();
+</script></body></html>
