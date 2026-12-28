@@ -1,17 +1,11 @@
 // Expedients (les dades són a casos.js)
-document.getElementById('ciutats').innerHTML = CIUTATS.map(c => `
-<section class="ciutat ${c.id}" aria-labelledby="c-${c.id}">
-  <header class="cap-ciutat"><img src="${c.gravat}" alt="${c.altGravat}" width="900" height="375" loading="lazy"><h3 id="c-${c.id}">${c.nom}</h3><p>${c.govern}</p></header>
-  <ul>${c.casos.map(k => {
-    const dins = `<span class="lateral" aria-hidden="true">${c.nom}</span><span class="cartro">
-      <span class="foto"><img src="${k.foto}" alt="${k.alt}" width="640" height="480" loading="lazy"></span>
-      <img class="clip" src="imatges/clip.svg" alt=""><span class="segell" aria-hidden="true">Confidencial</span>
-      <span class="num">EXP. ${k.num}</span><span class="titol">${k.titol}</span></span>`
-    return '<li>' + (k.disponible
-      ? `<a class="expedient" href="${k.pagina}">${dins}</a>`
-      : `<button class="expedient" type="button" data-obre="custodia" data-cas="EXP. ${k.num} — ${k.titol}">${dins}</button>`) + '</li>'
-  }).join('')}</ul>
-</section>`).join('')
+document.getElementById('expedients').innerHTML = CIUTATS.flatMap(c => c.casos.map(k => {
+  const dins = `<span class="foto"><img src="${k.foto}" alt="${k.alt}" width="640" height="480" loading="lazy"><span class="segell" aria-hidden="true">Confidencial</span></span>
+    <span class="num"><b>EXP. ${k.num}</b> ${c.nom}</span><span class="titol">${k.titol}</span>`
+  return '<li>' + (k.disponible
+    ? `<a class="expedient" href="${k.pagina}">${dins}</a>`
+    : `<button class="expedient" type="button" data-obre="custodia" data-cas="EXP. ${k.num} — ${k.titol}">${dins}</button>`) + '</li>'
+})).join('')
 
 // Finestres: s'obren amb data-obre="id" i es tanquen amb la creu, clicant fora o amb Esc
 document.addEventListener('click', e => {
