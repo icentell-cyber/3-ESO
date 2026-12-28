@@ -213,7 +213,7 @@ document.querySelectorAll('section figure').forEach(figure=>{
  etiqueta.textContent='Amplia ↗';
  button.append(etiqueta);
  button.addEventListener('click',()=>{
-  gran.src=img.currentSrc||img.src;
+  gran.src=img.src.replace('-portada.jpg','.jpg');
   gran.alt=nom;
   titol.textContent=figure.querySelector('figcaption').textContent.replace(' (detall)','');
   visor.showModal();
