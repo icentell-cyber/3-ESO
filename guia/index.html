@@ -6,69 +6,118 @@
 <title>Guia del visitant · Idees, imperis i fronteres</title>
 <link rel="stylesheet" href="../recursos/estil.css?v=sales3">
 <style>
-body{max-width:1060px;margin:auto;padding:28px var(--marge) 64px}
-a{color:#f7d99d;text-decoration:underline;text-underline-offset:5px}
-header{margin:42px auto 36px;text-align:center}
-h1{font-size:clamp(34px,6vw,68px);line-height:1.12;margin:12px 0 20px}
-header p{max-width:610px;margin:auto;color:#fae3c9}
-details{border-top:1px solid #d5ad7066}
-details:last-of-type{border-bottom:1px solid #d5ad7066}
-summary{display:flex;align-items:center;gap:clamp(12px,3vw,30px);cursor:pointer;padding:20px 2px;color:#fff3dd;font:600 clamp(20px,3vw,27px)/1.25 Playfair,Georgia,serif;list-style:none}
+body{max-width:1220px;margin:auto;padding:20px clamp(14px,4vw,55px) 40px}
+nav,footer,.folio,.item{display:flex;align-items:center;justify-content:space-between}
+nav{color:#ffe7bd;font-size:16px;margin:0 0 20px;gap:12px}
+nav span{font:italic 500 18px Playfair,Georgia,serif;text-align:right}
+main{--wine:#701e2e;--gold:#926728;display:grid;grid-template-columns:45% 55%;color:#36251e;background:#3a0d16;border:7px solid #400f1b;border-radius:10px;box-shadow:0 0 0 1px #bc8e50,0 24px 40px #26040e88,0 5px #ad9166,0 7px #f7ebcd,0 10px #44111e}
+aside,article{min-width:0;padding:clamp(25px,3.3vw,48px);background-color:#fbf4df;background-image:linear-gradient(90deg,#c59e581a,transparent 30%,transparent 87%,#80512922 97%,#4a2d1944),repeating-linear-gradient(15deg,transparent 0 3px,#956c3306 3px 4px);border-radius:4px 12px 0 4px}
+aside{text-align:center;background-color:#f5e9ca}
+article{display:flex;flex-direction:column;background-image:linear-gradient(90deg,#4a2d1944,#80512917 4%,transparent 12%,transparent 94%,#c59e5817),repeating-linear-gradient(-15deg,transparent 0 3px,#956c3306 3px 4px);border-radius:12px 4px 4px 0;perspective:1200px}
+h1,h2{color:var(--wine);font:600 clamp(32px,3.7vw,50px)/1.1 Playfair,Georgia,serif;letter-spacing:-.025em}
+h1{margin:12px 0 18px}
+h2{font-size:clamp(28px,2.7vw,38px);margin:23px 0 20px}
+.kicker,.folio,summary{font:600 14px/1.5 Cinzel,Georgia,serif;letter-spacing:.11em;color:#77501c;text-transform:uppercase}
+.folio{border-bottom:1px solid #b79659;padding-bottom:12px}
+.folio b{color:#976521;font-size:19px}
+.intro{font:italic 18px/1.48 Georgia,serif;text-align:left}
+details{margin-top:24px}
+summary{cursor:pointer;list-style:none;padding:9px 0;border-block:1px solid #b79659}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";margin-left:auto;color:#f0cc8a;font:28px Georgia}
-details[open] summary::after{content:"−"}
-summary:hover{color:#f0cc8a}
-summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
-section{padding:0 6% 25px;color:#ffefdf}
-section p+p,table+p{margin-top:14px}
-strong{font-weight:bold;color:white}
-table{width:100%;border-collapse:collapse;margin:15px 0;font-variant-numeric:tabular-nums}
-th{text-align:left;font-weight:400}
-td{text-align:right;color:#f7d99d}
-th,td{padding:6px 0;border-bottom:1px solid #d5ad7040}
-footer{margin-top:32px;text-align:center}
-@media(max-width:600px){section{padding-inline:0}header{margin-top:28px}}
+summary:after{content:" ＋"}details[open] summary:after{content:" −"}
+ol{margin-top:10px}
+.item{font-size:17px;text-align:left;gap:8px;min-height:42px;padding:7px 4px;line-height:1.3}
+.item i{flex:1;border-bottom:1px dotted #997547;align-self:flex-end;margin-bottom:6px}
+.item b{font:600 15px Cinzel,Georgia,serif}
+.item[aria-current],.item:hover{color:var(--wine);font-weight:bold;background:#a7752820}
+.item[aria-current]::before{content:"◆";font-size:11px}
+section{flex:1;transform-origin:left center}
+section[hidden]{display:none}
+section p+p,table+p{margin-top:13px}
+section a{color:var(--wine);text-decoration:underline;text-underline-offset:3px}
+section strong{font-weight:bold;color:#502429}
+figure{margin-top:25px}
+figure img{display:block;width:100%;height:clamp(110px,11vw,154px);object-fit:cover;border:1px solid #997547;padding:3px}
+figcaption{color:#654a34;font:15px/1.4 Georgia,serif;margin:8px 0 0}
+table{width:100%;border-collapse:collapse;font-size:16px;margin-top:12px}
+td,th{border-bottom:1px solid #c9b895;text-align:left;padding:5px 0;font-weight:400}
+td{text-align:right}thead{color:var(--wine)}
+footer{margin-top:22px;border-top:1px solid #b79659;padding-top:16px;font-size:16px;color:var(--wine);gap:6px}
+footer a{padding:9px 0;font-weight:bold}
+footer span{font:italic 16px Georgia,serif}
+main a:focus-visible,summary:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+h2:focus{outline:none}
+@media(prefers-reduced-motion:no-preference){section.turn{animation:leaf .4s ease-out}@keyframes leaf{from{transform:rotateY(-32deg);opacity:.25}to{transform:rotateY(0);opacity:1}}}
+@media(max-width:800px){
+body{max-width:650px;padding-top:14px;font-size:17px}
+nav span{font-size:15px}nav a{white-space:nowrap}
+main{display:block;border-width:4px}
+aside,article{padding:22px 19px;background-image:linear-gradient(90deg,#b9893914,transparent 12%,transparent 90%,#b9893914);border-radius:0}
+aside{border-bottom:1px solid #af8c54}
+.intro{font-size:16px}details{margin-top:14px}
+h1{margin:7px 0 12px}h2{margin:14px 0}
+.kicker,.folio,summary{font-size:12px}
+footer{font-size:15px}
+}
 </style>
 </head>
 <body>
-<nav><a href="../">← Torna al museu</a></nav>
-<header>
-<p class="sala">Geografia i Història · 3r d’ESO</p>
-<h1>Guia del visitant</h1>
-<p>Soc la Indira Centellas, la vostra professora de Ciències Socials. Aquí trobareu tot el que us cal per començar el curs. Si teniu dubtes, em podeu escriure pel Classroom o preguntar-m’ho a classe.</p>
-</header>
+<nav><a href="../">← Torna al museu</a><span>Idees, imperis i fronteres</span></nav>
 <main>
-<details open>
-<summary><span class="sala">01</span>Com funciona el museu?</summary>
-<section>
+<aside>
+<p class="kicker">Geografia i Història · 3r d’ESO</p>
+<h1>Guia del visitant</h1>
+<p class="intro">Soc la Indira Centellas, la vostra professora de Ciències Socials. Aquí trobareu tot el que us cal per començar el curs. Si teniu dubtes, em podeu escriure pel Classroom o preguntar-m’ho a classe.</p>
+<details open><summary>Índex</summary><ol>
+<li><a class="item" href="#p1">El museu virtual<i></i><b>01</b></a></li>
+<li><a class="item" href="#p2">El recorregut del curs<i></i><b>02</b></a></li>
+<li><a class="item" href="#p3">El material<i></i><b>03</b></a></li>
+<li><a class="item" href="#p4">El treball a classe<i></i><b>04</b></a></li>
+<li><a class="item" href="#p5">La llibreta<i></i><b>05</b></a></li>
+<li><a class="item" href="#p6">L’avaluació<i></i><b>06</b></a></li>
+<li><a class="item" href="#p7">La intel·ligència artificial<i></i><b>07</b></a></li>
+<li><a class="item" href="#p8">La convivència<i></i><b>08</b></a></li>
+</ol></details>
+</aside>
+<article>
+<div class="folio"><span>Guia del visitant</span><b aria-hidden="true">❦</b><span id="number">01</span></div>
+<section id="p1">
+<h2 tabindex="-1">Com funciona el museu?</h2>
 <p>El museu és el nostre llibre de text digital. Cada quadre de la portada correspon a una de les vuit sales del curs. Tria una sala i clica el quadre del tema que treballem.</p>
 <p>Per exemple, entra a la <a href="../sala-1/">sala 1</a> i tria <a href="../sala-1/#crims">Crims del Renaixement</a>. Busca <em>El naixement d’una nova època</em>. El botó rosa obre la presentació i els botons grocs obren les activitats que has de fer a la llibreta.</p>
 <p>Per practicar, entra al <strong>Taller de repàs</strong>. Si a classe t’he indicat que treballis amb <strong>Al teu ritme</strong>, busca el quadre blau.</p>
+<figure><img src="../recursos/imatges/venus-portada.jpg" style="object-position:50% 36%" alt="Detall de l’obra El naixement de Venus">
+<figcaption>Sandro Botticelli · <em>El naixement de Venus</em> (detall)</figcaption></figure>
 </section>
-</details>
-<details>
-<summary><span class="sala">02</span>Què estudiarem?</summary>
-<section>
+<section id="p2">
+<h2 tabindex="-1">Què estudiarem?</h2>
 <p>Qui decideix què sabem del món? Al llarg de les vuit sales ens preguntarem qui va crear les imatges, els textos i els mapes que estudiem i què hi va deixar fora.</p>
 <p>Començarem amb el Renaixement i l’humanisme, la Reforma i la Contrareforma. Estudiarem els Reis Catòlics, les exploracions geogràfiques, la conquesta i la colonització d’Amèrica, la monarquia hispànica i l’absolutisme.</p>
 <p>Amb la geografia física, humana i econòmica investigarem per què vivim on vivim i com organitzem el territori.</p>
+<figure><img src="../recursos/imatges/balaca-portada.jpg" style="object-position:50% 45%" alt="Detall de l’obra Els Reis Catòlics reben Colom a Barcelona">
+<figcaption>Ricardo Balaca · <em>Els Reis Catòlics reben Colom a Barcelona</em> (detall)</figcaption></figure>
 </section>
-</details>
-<details>
-<summary><span class="sala">03</span>Què he de portar a classe?</summary>
-<section><p>Porta l’ordinador carregat, la llibreta de Ciències Socials, bolígrafs, llapis, goma, regle i colors o retoladors. Quan calgui, també et demanaré que portis auriculars.</p><p>Trobaràs els materials al web. No cal imprimir res.</p></section>
-</details>
-<details>
-<summary><span class="sala">04</span>Com treballarem?</summary>
-<section><p>Durant les explicacions, pren apunts i fes esquemes. Després treballaràs amb documents, mapes i imatges per posar en pràctica el que has après.</p><p>Farem activitats digitals, investigacions individuals i en parella i exposicions orals. A <em>Crims del Renaixement</em>, per exemple, faràs servir el que saps sobre la Itàlia del Renaixement per investigar un cas i defensar la teva conclusió amb proves.</p><p>Les activitats de llibreta es fan a mà. Les tasques digitals es lliuren pel Classroom quan s’indiqui.</p></section>
-</details>
-<details>
-<summary><span class="sala">05</span>Com preparo la llibreta?</summary>
-<section><p>Fes una portada de l’assignatura. Escriu el títol de cada tema i la data de cada classe. Ordena els apunts i els esquemes, numera les activitats i escriu amb lletra llegible.</p><p>Fes les correccions amb un altre color perquè puguis veure què has après. Si faltes a classe, consulta la presentació i recupera els apunts i les activitats per tenir la llibreta al dia.</p></section>
-</details>
-<details>
-<summary><span class="sala">06</span>Com se m’avaluarà?</summary>
-<section><p>La qualificació és individual, també quan treballes en parella. Hauràs de demostrar que entens el que lliures i que saps aplicar el que has après.</p>
+<section id="p3">
+<h2 tabindex="-1">Què he de portar a classe?</h2>
+<p>Porta l’ordinador carregat, la llibreta de Ciències Socials, bolígrafs, llapis, goma, regle i colors o retoladors. Quan calgui, també et demanaré que portis auriculars.</p><p>Trobaràs els materials al web. No cal imprimir res.</p>
+<figure><img src="../recursos/imatges/boudin.jpg" style="object-position:50% 69%" alt="Detall de l’obra El moll de Trouville">
+<figcaption>Eugène Boudin · <em>El moll de Trouville</em> (detall)</figcaption></figure>
+</section>
+<section id="p4">
+<h2 tabindex="-1">Com treballarem?</h2>
+<p>Durant les explicacions, pren apunts i fes esquemes. Després treballaràs amb documents, mapes i imatges per posar en pràctica el que has après.</p><p>Farem activitats digitals, investigacions individuals i en parella i exposicions orals. A <em>Crims del Renaixement</em>, per exemple, faràs servir el que saps sobre la Itàlia del Renaixement per investigar un cas i defensar la teva conclusió amb proves.</p><p>Les activitats de llibreta es fan a mà. Les tasques digitals es lliuren pel Classroom quan s’indiqui.</p>
+<figure><img src="../recursos/imatges/pradilla.jpg" style="object-position:50% 48%" alt="Detall de l’obra La rendició de Granada">
+<figcaption>Francisco Pradilla · <em>La rendició de Granada</em> (detall)</figcaption></figure>
+</section>
+<section id="p5">
+<h2 tabindex="-1">Com preparo la llibreta?</h2>
+<p>Fes una portada de l’assignatura. Escriu el títol de cada tema i la data de cada classe. Ordena els apunts i els esquemes, numera les activitats i escriu amb lletra llegible.</p><p>Fes les correccions amb un altre color perquè puguis veure què has après. Si faltes a classe, consulta la presentació i recupera els apunts i les activitats per tenir la llibreta al dia.</p>
+<figure><img src="../recursos/imatges/lluis-xiv-portada.jpg" style="object-position:50% 25%" alt="Detall de l’obra Retrat de Lluís XIV">
+<figcaption>Hyacinthe Rigaud · <em>Retrat de Lluís XIV</em> (detall)</figcaption></figure>
+</section>
+<section id="p6">
+<h2 tabindex="-1">Com se m’avaluarà?</h2>
+<p>La qualificació és individual, també quan treballes en parella. Hauràs de demostrar que entens el que lliures i que saps aplicar el que has après.</p>
 <table aria-label="Pes orientatiu de cada instrument d’avaluació">
 <thead><tr><th scope="col">Què es valora?</th><td>Pes orientatiu</td></tr></thead>
 <tbody><tr><th scope="row">Treballs i projectes</th><td>35 %</td></tr>
@@ -77,17 +126,55 @@ footer{margin-top:32px;text-align:center}
 <tr><th scope="row">Llibreta</th><td>10 %</td></tr>
 <tr><th scope="row">Activitats digitals de repàs</th><td>5 %</td></tr></tbody>
 </table>
-<p>Tindràs oportunitats de revisar i millorar la feina. Quan estudiïs, prova d’explicar amb paraules teves com has arribat a cada resposta.</p></section>
-</details>
-<details>
-<summary><span class="sala">07</span>Puc fer servir la intel·ligència artificial?</summary>
-<section><p>Pots consultar el significat d’una paraula, demanar una explicació més senzilla o practicar per a un examen. Pots revisar l’ortografia quan l’activitat ho permeti.</p><p>No pots presentar com a propi un treball generat per IA, copiar respostes que no entens, inventar fonts ni utilitzar la IA en una prova sense autorització.</p></section>
-</details>
-<details>
-<summary><span class="sala">08</span>Quines normes seguim a l’aula?</summary>
-<section><p>Respectem els companys i el professorat. Escoltem qui parla i respectem els torns de paraula. <strong>No tolerem comentaris racistes, homòfobs, masclistes ni cap altra forma de discriminació.</strong></p><p>Portem el material, en tenim cura i respectem el dels altres i el del centre. Utilitzem l’ordinador només per a les activitats indicades i complim els terminis de lliurament.</p></section>
-</details>
+<p>Tindràs oportunitats de revisar i millorar la feina. Quan estudiïs, prova d’explicar amb paraules teves com has arribat a cada resposta.</p>
+<figure><img src="../recursos/imatges/carles-v-portada.jpg" style="object-position:50% 39%" alt="Detall de l’obra Carles V a la batalla de Mühlberg">
+<figcaption>Ticià · <em>Carles V a la batalla de Mühlberg</em> (detall)</figcaption></figure>
+</section>
+<section id="p7">
+<h2 tabindex="-1">Puc fer servir la intel·ligència artificial?</h2>
+<p>Pots consultar el significat d’una paraula, demanar una explicació més senzilla o practicar per a un examen. Pots revisar l’ortografia quan l’activitat ho permeti.</p><p>No pots presentar com a propi un treball generat per IA, copiar respostes que no entens, inventar fonts ni utilitzar la IA en una prova sense autorització.</p>
+<figure><img src="../recursos/imatges/rivera.jpg" style="object-position:50% 84%" alt="Detall de l’obra Detroit Industry · Mur nord">
+<figcaption>Diego Rivera · <em>Detroit Industry · Mur nord</em> (detall) · Detroit Institute of Arts. Fotografia de Cactus.man.</figcaption></figure>
+</section>
+<section id="p8">
+<h2 tabindex="-1">Quines normes seguim a l’aula?</h2>
+<p>Respectem els companys i el professorat. Escoltem qui parla i respectem els torns de paraula. <strong>No tolerem comentaris racistes, homòfobs, masclistes ni cap altra forma de discriminació.</strong></p><p>Portem el material, en tenim cura i respectem el dels altres i el del centre. Utilitzem l’ordinador només per a les activitats indicades i complim els terminis de lliurament.</p>
+<figure><img src="../recursos/imatges/hayter.jpg" style="object-position:50% 60%" alt="Detall de l’obra La Cambra dels Comuns">
+<figcaption>George Hayter · <em>La Cambra dels Comuns</em> (detall)</figcaption></figure>
+</section>
+<footer hidden><a id="prev" href="../">← Museu</a><span aria-live="polite"></span><a id="next" href="#p2">Següent →</a></footer>
+</article>
 </main>
-<footer><a href="../">Torna a les vuit sales →</a></footer>
-</body>
-</html>
+<script>
+const pages=[...document.querySelectorAll('section')], items=[...document.querySelectorAll('.item')];
+const small=matchMedia('(max-width:800px)'), index=document.querySelector('details'), foot=document.querySelector('footer');
+const prev=document.querySelector('#prev'), next=document.querySelector('#next');
+index.open=!small.matches;
+small.addEventListener('change',()=>index.open=!small.matches);
+function show(jump){
+ const i=Math.max(0,pages.findIndex(p=>'#'+p.id===location.hash));
+ pages.forEach((p,k)=>{
+   p.hidden=i!==k;
+   p.classList.toggle('turn',jump&&i===k);
+   if(i===k)items[k].setAttribute('aria-current','page');
+   else items[k].removeAttribute('aria-current');
+ });
+ document.querySelector('#number').textContent=String(i+1).padStart(2,'0');
+ foot.hidden=false;
+ foot.querySelector('span').textContent=(i+1)+' / '+pages.length;
+ prev.href=i?'#p'+i:'../';
+ prev.textContent=i?'← Anterior':'← Museu';
+ next.href=i<pages.length-1?'#p'+(i+2):'../';
+ next.textContent=i<pages.length-1?'Següent →':'Museu →';
+ if(jump){
+   if(small.matches)index.open=false;
+   pages[i].querySelector('h2').focus({preventScroll:true});
+   const target=document.querySelector(small.matches?'article':'main');
+   if(small.matches||target.getBoundingClientRect().top<0)target.scrollIntoView();
+ }
+}
+window.addEventListener('hashchange',()=>show(true));
+items.forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash)show(true)}));
+show(!!location.hash);
+</script>
+</body></html>
