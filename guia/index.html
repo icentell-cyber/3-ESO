@@ -59,6 +59,21 @@ h1{margin:7px 0 12px}h2{margin:14px 0}
 .kicker,.folio,summary{font-size:12px}
 footer{font-size:15px}
 }
+
+.amplia{display:block;width:100%;position:relative;padding:0;border:0;background:transparent;cursor:zoom-in}
+.amplia:focus-visible{outline:3px solid #701e2e;outline-offset:3px}
+.amplia span{position:absolute;right:9px;bottom:9px;background:#3e101af2;color:#fff4d9;border:1px solid #e8c788;border-radius:3px;padding:5px 10px;font:500 15px/1.35 Instrument,sans-serif}
+.amplia:hover span{background:#751e30}
+html:has(#visor[open]){overflow:hidden}
+#visor{margin:auto;padding:0;border:1px solid #bd9757;background:#241315;color:#fff3dd;width:min(95vw,1500px);max-width:96vw;max-height:96vh;max-height:96dvh;box-shadow:0 12px 64px #0009;border-radius:4px}
+#visor::backdrop{background:#100707df}
+#visor[open]{display:flex;flex-direction:column}
+#visor img{display:block;min-height:0;width:100%;height:80vh;height:80dvh;object-fit:contain;background:#160e0e}
+#visor .fitxa{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;overflow:auto;flex-shrink:0;max-height:38vh}
+#visor p{font:17px/1.4 Georgia,serif}
+#visor button{border:1px solid #c6a066;color:#ffe4ae;cursor:pointer;background:transparent;min-height:44px;padding:6px 12px;font:16px Instrument,sans-serif;white-space:nowrap}
+#visor button:hover,#visor button:focus-visible{background:#ffe4ae;color:#391218}
+@media(max-width:600px){#visor p{font-size:15px}#visor .fitxa{padding:8px}#visor img{height:auto;max-height:72dvh}}
 </style>
 </head>
 <body>
@@ -145,6 +160,10 @@ footer{font-size:15px}
 <footer hidden><a id="prev" href="../">← Museu</a><span aria-live="polite"></span><a id="next" href="#p2">Següent →</a></footer>
 </article>
 </main>
+<dialog id="visor" aria-labelledby="obra">
+<div class="fitxa"><p id="obra"></p><button type="button" autofocus>Tanca ×</button></div>
+<img alt="">
+</dialog>
 <script>
 const pages=[...document.querySelectorAll('section')], items=[...document.querySelectorAll('.item')];
 const small=matchMedia('(max-width:800px)'), index=document.querySelector('details'), foot=document.querySelector('footer');
@@ -176,5 +195,36 @@ function show(jump){
 window.addEventListener('hashchange',()=>show(true));
 items.forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash)show(true)}));
 show(!!location.hash);
+
+const visor=document.querySelector('#visor');
+const gran=visor.querySelector('img');
+const titol=visor.querySelector('#obra');
+document.querySelectorAll('section figure').forEach(figure=>{
+ const img=figure.querySelector('img');
+ const nom=figure.querySelector('em').textContent;
+ const button=document.createElement('button');
+ button.type='button';
+ button.className='amplia';
+ button.setAttribute('aria-haspopup','dialog');
+ button.setAttribute('aria-label','Amplia l’obra «'+nom+'»');
+ img.replaceWith(button);
+ button.append(img);
+ const etiqueta=document.createElement('span');
+ etiqueta.textContent='Amplia ↗';
+ button.append(etiqueta);
+ button.addEventListener('click',()=>{
+  gran.src=img.currentSrc||img.src;
+  gran.alt=nom;
+  titol.textContent=figure.querySelector('figcaption').textContent.replace(' (detall)','');
+  visor.showModal();
+ });
+});
+visor.querySelector('button').addEventListener('click',()=>visor.close());
+visor.addEventListener('click',event=>{
+ if(event.target!==visor)return;
+ const rect=visor.getBoundingClientRect();
+ if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)visor.close();
+});
+window.addEventListener('hashchange',()=>{if(visor.open)visor.close()});
 </script>
 </body></html>
