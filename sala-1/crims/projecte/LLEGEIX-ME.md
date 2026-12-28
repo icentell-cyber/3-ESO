@@ -11,4 +11,4 @@
 
 Mentre no estigui disponible, en clicar-lo surt l'avís «Expedient sota custòdia».
 
-Tipografies: Cinzel, Cormorant Garamond, Special Elite, Libre Baskerville i Caveat (llicències a `fonts/`).
+Tipografies: Londrina Solid, Libre Franklin, Special Elite i Caveat (llicències a `fonts/`).
