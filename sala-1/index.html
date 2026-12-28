@@ -50,28 +50,25 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 @media(max-width:1000px){#wall .tema-llibre{grid-template-columns:1fr}.coberta{max-width:460px}}
 @media(max-width:600px){.tema-llibre .materials{grid-template-columns:1fr;gap:20px}}
 /* projecte final: notícia d'un diari esquinçat que tanca la sala */
-@font-face{font-family:Diari;src:url(crims/projecte/fonts/old-standard-tt-latin-400-normal.woff2);font-weight:400;font-display:swap}
-@font-face{font-family:Diari;src:url(crims/projecte/fonts/old-standard-tt-latin-700-normal.woff2);font-weight:700;font-display:swap}
-@font-face{font-family:Diari;src:url(crims/projecte/fonts/old-standard-tt-latin-400-italic.woff2);font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:Maquina;src:url(crims/projecte/fonts/special-elite-latin-400-normal.woff2);font-display:swap}
 body:has(.cas){overflow-x:clip}#wall:has(.cas){padding-bottom:0}
 #wall .cas{position:relative;isolation:isolate;display:block;border:0;margin:50px calc(50% - 50vw) 0;padding:142px 0 0;color:#161616;filter:drop-shadow(0 -7px 9px #0009)}
-#wall .cas::before,#wall .cas::after{content:"";position:absolute;inset:0;z-index:-1;background:url(crims/projecte/imatges/diari.jpg) 50% -108px/2200px 1500px,url(crims/projecte/imatges/paper.jpg),#dddbd6;background-blend-mode:multiply;-webkit-mask:url(crims/projecte/imatges/vora-1.png) 0 0/2400px 110px repeat-x,linear-gradient(#000,#000) 0 109px/100% 100% no-repeat;mask:url(crims/projecte/imatges/vora-1.png) 0 0/2400px 110px repeat-x,linear-gradient(#000,#000) 0 109px/100% 100% no-repeat}
+#wall .cas::before,#wall .cas::after{content:"";position:absolute;inset:0;z-index:-1;background:url(crims/projecte/imatges/diari.jpg?v=2) 50% -108px/2200px 1500px,url(crims/projecte/imatges/paper.jpg),#dddbd6;background-blend-mode:multiply;-webkit-mask:url(crims/projecte/imatges/vora-1.png) 0 0/2400px 110px repeat-x,linear-gradient(#000,#000) 0 109px/100% 100% no-repeat;mask:url(crims/projecte/imatges/vora-1.png) 0 0/2400px 110px repeat-x,linear-gradient(#000,#000) 0 109px/100% 100% no-repeat}
 #wall .cas::before{background:#fbfaf8;top:-11px;left:-7px;z-index:-2}
 .cas .noticia{box-sizing:border-box;width:min(1000px,100%);margin:auto;padding:0 26px 26px;background:#dddbd6 url(crims/projecte/imatges/paper.jpg);background-blend-mode:multiply;border:solid #333;border-width:0 1.5px}
-#wall .cas h2{font:700 min(7vw,60px)/1 Diari,'Times New Roman',serif;color:#111;text-align:center;letter-spacing:-.01em;margin:0;white-space:nowrap}
-#wall .cas .num{display:block;font:700 18px/1 Diari,serif;text-transform:uppercase;letter-spacing:.13em;color:#111;margin:0 0 14px;padding:10px 0 8px;border:solid #111;border-width:6px 0 1.5px;box-shadow:0 3px 0 #dddbd6,0 4.5px 0 #111}
+#wall .cas h2{font:400 min(7vw,60px)/1 Maquina,'Courier New',monospace;color:#111;text-align:center;text-transform:uppercase;padding:.12em 0 0;margin:0;white-space:nowrap}
+#wall .cas .num{display:block;font:400 18px/1 Maquina,'Courier New',monospace;text-transform:uppercase;letter-spacing:.08em;color:#111;margin:0 0 14px;padding:13px 0 7px;border:solid #111;border-width:6px 0 1.5px;box-shadow:0 3px 0 #dddbd6,0 4.5px 0 #111}
 .cas .cos{display:grid;grid-template-columns:320px minmax(0,1fr);gap:0 44px;margin-top:10px;padding-top:18px;border-top:1.5px solid #111}
 .cas .cos>div{position:relative;display:flex;flex-direction:column}.cas .cos>div::before{content:"";position:absolute;left:-22px;top:0;bottom:0;border-left:1.5px solid #333}
 .dossier{position:relative;display:block;align-self:start}.dossier img{display:block;width:100%;aspect-ratio:1.28;object-fit:cover;filter:grayscale(.2) contrast(1.06) brightness(1.2);border:1.5px solid #111}
 .dossier span{position:absolute;left:-34px;bottom:16px;font:400 27px/1 Maquina,monospace;text-transform:uppercase;color:#a3161a;background:#eceae6;border:5px double;padding:11px 14px 5px;transform:rotate(-8deg);transition:transform .2s}.dossier:hover span{transform:rotate(-4deg) scale(1.04)}
-#wall .cas .de-que{font:400 19px/1.36 Diari,'Times New Roman',serif;color:#111;margin:0;max-width:none;text-align:left;text-wrap:pretty}#wall .cas .de-que+.de-que{text-indent:1.3em;margin-top:6px}
-.cas .de-que:first-child::first-letter{font-weight:700;font-size:72px;line-height:.74;float:left;padding:6px 8px 0 0}
+#wall .cas .de-que{font:400 18px/1.5 Maquina,'Courier New',monospace;color:#111;margin:0;max-width:none;text-align:left;text-wrap:pretty}#wall .cas .de-que+.de-que{text-indent:1.3em;margin-top:6px}
+.cas .de-que:first-child::first-letter{font-weight:400;font-size:96px;line-height:.66;float:left;padding:14px 10px 0 0}
 .cas .obre{background:#a3161a;color:#fff;border-radius:0;margin-top:auto;font:400 22px/1.2 Maquina,monospace;padding:16px 20px 11px}.cas .obre:hover{background:#111}.cas .de-que:last-of-type{padding-bottom:16px}
 .cas .taques{position:absolute;z-index:3;inset:0;overflow:hidden;pointer-events:none;mix-blend-mode:multiply}.cas .sang{position:absolute;background:url(crims/projecte/imatges/sang-1.png) center/contain no-repeat}
 .cas .s1{width:230px;height:230px;left:calc(50% + 385px);top:30px}.cas .s2{width:220px;height:220px;left:calc(50% - 670px);bottom:10px;background-image:url(crims/projecte/imatges/sang-2.png)}.cas .s3{display:none}.cas .s4{width:150px;height:150px;left:calc(50% - 350px);top:32px;background-image:url(crims/projecte/imatges/sang-2.png);transform:rotate(60deg)}
 @media(max-width:1000px){.cas .noticia{border:0}.dossier span{left:-12px}}
-@media(max-width:760px){#wall .cas{padding-top:120px}#wall .cas::after{background-position:50% -130px,0 0}.cas .noticia{padding:0 18px 28px}#wall .cas h2{font-size:8.7vw}.cas .cos{grid-template-columns:1fr;gap:20px}.cas .cos>div::before{display:none}.dossier img{aspect-ratio:1.9}.dossier span{left:-8px}.cas .obre{margin-top:4px;font-size:20px}.cas .s1{width:170px;height:170px;left:auto;right:-40px;top:10px}.cas .s2{display:none}.cas .s4{width:120px;height:120px;left:14px;top:34px}}
+@media(max-width:760px){#wall .cas{padding-top:120px}#wall .cas::after{background-position:50% -130px,0 0}.cas .noticia{padding:0 18px 28px}#wall .cas h2{font-size:11.6vw;white-space:normal}.cas .cos{grid-template-columns:1fr;gap:20px}.cas .cos>div::before{display:none}.dossier img{aspect-ratio:1.9}.dossier span{left:-8px}.cas .obre{margin-top:4px;font-size:20px}.cas .s1{width:170px;height:170px;left:auto;right:-40px;top:10px}.cas .s2{display:none}.cas .s4{width:120px;height:120px;left:14px;top:34px}}
 @media print{#bar,#wall,#end,.screenhint{display:none!important}section{margin:0;padding:13mm 16mm 15mm;break-after:auto}body,html{background:white}section .line{height:26px}}
 </style></head><body><div id="bar"></div><div id="wall"></div><template id="tpl-ritme">
 <!-- PER PENJAR UN MATERIAL: puja el PDF a sala-1/ritme/, copia la línia <a …> d'exemple dins de <div class="meus"> i esborra el <p class="aviat">.
