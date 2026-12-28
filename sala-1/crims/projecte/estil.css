@@ -8,41 +8,50 @@ html{background:var(--fons);-webkit-text-size-adjust:100%}html.finestra-oberta{o
 body{margin:0;color:var(--tinta);font:400 19px/1.6 Informe,'Courier New',monospace;background:var(--fons);font-variant-ligatures:none;font-feature-settings:'locl' 0,'liga' 0}
 a{color:inherit}h1,h2,h3,h4,p,ul,ol{margin:0;padding:0;font-weight:400}button{font:inherit;color:inherit}
 :focus-visible{outline:4px solid var(--vermell);outline-offset:6px}
-.torna{position:absolute;z-index:3;left:0;top:0;padding:18px max(32px,calc((100vw - 1180px)/2));color:#fff}
+.torna{max-width:1244px;margin:auto;padding:18px 32px 0}
 .torna a,footer>a{display:inline-block;padding:10px 0;font-size:18px;text-underline-offset:6px;text-decoration-thickness:1px}.torna a:hover,footer>a:hover{text-decoration-thickness:3px}
 
-/* Portada */
-.portada{display:flex;align-items:center;min-height:min(640px,86vh);padding:90px max(32px,calc((100vw - 1180px)/2)) 60px;color:#fff;background:linear-gradient(90deg,#0b0b0b 26%,#0b0b0b99 46%,#0b0b0b00 60%),url(imatges/escriptori.jpg) right 38%/cover #0b0b0b}
-.arxiu{font-size:18px;color:#d9d7d3}
-h1{font:400 clamp(35px,4.4vw,60px)/1 var(--maq);text-transform:uppercase;margin:26px 0 24px}h1 span{display:block;font-size:clamp(39px,6vw,82px);margin-top:4px}
-.lema{font:400 clamp(17px,1.5vw,20px)/1.5 var(--maq);text-transform:uppercase}.lema b{font-weight:400;color:#ef5a5e}
+/* Capçalera: document policial */
+.portada{padding:16px max(32px,calc((100% - 1180px)/2)) 0;overflow-x:clip}
+.informe{position:relative;border:2px solid var(--tinta);background:#eceae5 url(imatges/paper.jpg);background-blend-mode:multiply;outline:14px solid #eceae5;box-shadow:0 0 0 14px #eceae5,0 22px 44px 8px #00000045;margin:14px}
+.informe .cap-fitxa{padding-right:24px}
+.titular{position:relative;padding:44px 34px 26px}
+h1{font:400 clamp(36px,5.4vw,70px)/1 var(--maq);text-transform:uppercase}h1 span{display:block;font-size:clamp(42px,9vw,118px);margin-top:4px}
+.tampo{position:absolute;right:44px;top:38px;color:var(--vermell);border:6px double;font:400 clamp(24px,3vw,40px)/1 var(--maq);text-transform:uppercase;padding:16px 20px 8px;transform:rotate(-7deg);-webkit-mask:url(imatges/desgast.png) 12% 78%/640px;mask:url(imatges/desgast.png) 12% 78%/640px}
+.lema{display:grid;grid-template-columns:repeat(3,1fr);border:solid var(--tinta);border-width:2px 0}.lema span{font:400 clamp(18px,2vw,26px)/1.2 var(--maq);padding:18px 34px 12px;color:var(--vermell)}.lema span+span{border-left:2px solid var(--tinta)}
+.relat{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:52px;align-items:center;padding:40px 48px 40px 34px}
+.intro{font-size:20px}.intro p+p{margin-top:16px}.intro .epoca{font:400 28px/1.3 var(--maq)}
+.prova{position:relative}.prova .foto{transform:rotate(2.5deg)}
+.consigna{position:relative;z-index:2;font:400 clamp(20px,2.3vw,28px)/1.4 var(--maq);border-top:2px solid var(--tinta);padding:20px 34px 14px}
+.sang{position:absolute;pointer-events:none;mix-blend-mode:multiply;background:url(imatges/sang-1.png) center/contain no-repeat}
+.s1{width:390px;height:390px;right:-104px;bottom:-128px;transform:rotate(200deg)}.s2{width:270px;height:270px;right:27%;top:-24px;background-image:url(imatges/sang-2.png)}
 
-/* Presentació */
-.presentacio{max-width:800px;margin:auto;padding:88px 32px 0}
-.intro{font-size:20px}.intro p+p{margin-top:18px}.intro .epoca{font:400 28px/1.3 var(--maq)}
-.consigna{font:400 clamp(21px,2.1vw,25px)/1.5 var(--maq);color:var(--vermell);margin-top:34px}
-
-/* Tres carpetes */
-.carpetes{max-width:1244px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding:88px 32px 0}
-.carpeta{display:flex;flex-direction:column;align-items:stretch;border:0;padding:0;text-align:left;cursor:pointer;background:var(--full);transition:box-shadow .2s,transform .2s}
-.carpeta .numero{order:1;font-size:18px;color:#55534f;padding:26px 28px 0}
-.carpeta .foto img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-.etiqueta{order:2;flex:1;font:400 clamp(24px,2.1vw,29px)/1.2 var(--maq);padding:6px 28px 26px;text-wrap:balance}
-.obre{order:3;background:var(--vermell);color:#fff;font:400 20px/1.2 var(--maq);padding:20px 28px 15px;display:flex;justify-content:space-between;transition:background .15s}
-.carpeta:hover{transform:translateY(-5px);box-shadow:0 16px 34px #0000002b}.carpeta:hover .obre{background:var(--negre)}
+/* Carpetes de cartró amb foto i clip */
+.foto{display:block;background:#fbfaf8;padding:10px 10px 12px;box-shadow:1px 5px 13px #0008;transform:rotate(-1.3deg)}.foto img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.clip{position:absolute;z-index:3;top:-12px;right:54px;width:31px;transform:rotate(-5deg);filter:grayscale(1)}
+.carpeta,.cartro{background:#bdbbb5 url(imatges/paper.jpg);background-blend-mode:multiply;box-shadow:inset 0 0 50px #0000002b,3px 4px 0 #908e88,6px 8px 0 #6f6d68,12px 20px 28px #00000052}
+.carpetes{max-width:1244px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;padding:130px 32px 0}
+.carpeta{position:relative;display:flex;flex-direction:column;border:0;text-align:left;cursor:pointer;color:inherit;padding:32px 26px 28px;border-radius:0 8px 4px 4px;transition:transform .2s}
+.numero{position:absolute;left:0;top:-36px;height:37px;padding:11px 30px 0 26px;font:400 19px/1.2 var(--maq);background:#bdbbb5 url(imatges/paper.jpg);background-blend-mode:multiply;border-radius:8px 16px 0 0}
+.c2 .foto{transform:rotate(1.1deg)}
+.etiqueta{flex:1;font:400 clamp(24px,2.2vw,30px)/1.18 var(--maq);margin:30px 0 22px;text-wrap:balance}
+.obre{background:var(--vermell);color:#fff;font:400 20px/1.2 var(--maq);padding:17px 20px 12px;display:flex;justify-content:space-between;transition:background .15s}
+.carpeta:hover,.carpeta:focus-visible{transform:translateY(-9px) rotate(-.5deg)}.carpeta:hover .obre{background:var(--negre)}
 
 /* Arxiu de casos */
 .arxiu-casos{max-width:1244px;margin:auto;padding:120px 32px 0}
-.arxiu-casos>header{border-top:2px solid var(--tinta);padding-top:34px}
-.arxiu-casos h2{font:400 clamp(34px,4.6vw,58px)/1.1 var(--maq)}
-.arxiu-casos>header p{font-size:20px;color:var(--vermell);font-weight:700;margin-top:8px}
-#expedients{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:64px 40px;margin-top:52px}
-.expedient{display:block;width:100%;border:0;padding:0;background:none;text-align:left;text-decoration:none;cursor:pointer}
-.expedient .foto{position:relative;display:block;overflow:hidden;background:#000}.expedient .foto img{display:block;width:100%;height:auto;transition:transform .5s,opacity .2s}
-.expedient:hover .foto img{transform:scale(1.04);opacity:.86}
-.segell{position:absolute;right:14px;bottom:14px;background:#fff;color:var(--vermell);border:2px solid;font:400 16px/1 var(--maq);text-transform:uppercase;padding:9px 10px 5px}
-.num{display:block;font-size:18px;color:#55534f;margin-top:18px}.num b{color:var(--vermell);margin-right:10px}
-.titol{display:block;font:400 clamp(23px,2vw,27px)/1.22 var(--maq);margin-top:4px;text-wrap:balance}
+.arxiu-casos>header{border:2px solid var(--tinta);background:#eceae5}
+.arxiu-casos h2{font:400 clamp(26px,3.6vw,44px)/1 var(--maq);text-transform:uppercase;background:var(--tinta);color:#fff;padding:24px 28px 15px}
+.arxiu-casos>header p{font:400 clamp(19px,1.9vw,23px)/1.35 var(--maq);color:var(--vermell);padding:20px 28px 14px}
+#expedients{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 40px;margin-top:62px}
+.expedient{position:relative;display:block;width:100%;height:100%;border:0;padding:0 36px 0 0;background:none;text-align:left;text-decoration:none;cursor:pointer;color:inherit;transition:transform .2s}
+.expedient:hover,.expedient:focus-visible{transform:translateY(-8px) rotate(-.5deg)}
+.lateral{position:absolute;right:-3px;top:36px;width:44px;height:168px;display:grid;place-items:center;writing-mode:vertical-rl;background:#55534f;color:#fff;font:400 18px/1 var(--maq);border-radius:0 9px 9px 0;padding-left:8px}
+.cartro{position:relative;display:block;height:100%;padding:28px 24px 24px;border-radius:4px}
+li:nth-child(even) .foto{transform:rotate(1.2deg)}
+.segell{position:absolute;z-index:2;right:12px;top:47%;color:var(--vermell);background:#f3f2f0eb;border:4px double;font:400 clamp(17px,1.45vw,20px)/1 var(--maq);text-transform:uppercase;padding:11px 12px 6px;transform:rotate(-8deg)}
+li:nth-child(even) .segell{transform:rotate(6deg)}
+.num{display:block;font:400 23px/1 var(--maq);color:#8d1115;margin-top:28px}.titol{display:block;font:400 clamp(23px,1.95vw,27px)/1.2 var(--maq);margin-top:6px;text-wrap:balance}
 .expedient:hover .titol{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 
 /* Documents */
@@ -94,9 +103,10 @@ dialog[open]{animation:puja .22s ease-out}@keyframes puja{from{opacity:0;transfo
 .camp{padding:26px 30px 32px}.camp+.camp{border-top:2px solid var(--tinta)}
 
 footer{max-width:1244px;margin:auto;padding:110px 32px 60px;font-size:17px}footer details{margin-top:12px;max-width:940px}summary{cursor:pointer;padding:8px 0;width:fit-content}footer ul{list-style:none;margin:8px 0}footer li{margin:5px 0;line-height:1.5}
-@media(max-width:1020px){.dades{grid-template-columns:200px 1fr 1fr}.empremta{display:none}.carpetes{gap:22px}.etiqueta,.carpeta .numero,.obre{padding-left:18px;padding-right:18px}.etiqueta{font-size:22px}.obre{font-size:17px}#expedients{grid-template-columns:1fr 1fr;gap:50px 32px}
+@media(max-width:1020px){.dades{grid-template-columns:200px 1fr 1fr}.empremta{display:none}.carpetes{gap:20px;padding-inline:20px}.carpeta{padding:24px 16px 20px}.etiqueta{font-size:22px;margin:24px 0 18px}.obre{font-size:17px;padding-inline:13px}.numero{font-size:17px;padding-inline:16px 22px}.clip{right:26px}#expedients{grid-template-columns:1fr 1fr}.relat{gap:32px}.tampo{right:24px;top:24px;font-size:23px;padding:11px 13px 5px}h1 span{font-size:8.4vw}.s2{width:190px;height:190px;right:32%;top:-30px}.s1{width:290px;height:290px;right:-90px;bottom:-110px}
 .rubrica,.rubrica tbody,.rubrica tr,.rubrica td,.rubrica tbody th,.rubrica caption{display:block}.rubrica thead{display:none}.rubrica tbody th{margin-top:30px;font-size:21px;border-bottom:2px solid var(--tinta);padding-inline:0}.rubrica td{font-size:18px;padding-inline:0}.rubrica td::before{content:attr(data-nivell);display:block;font-weight:700;color:var(--vermell)}}
-@media(max-width:760px){body{font-size:18px}.torna{position:static;padding:10px 20px;background:#0b0b0b}.torna a{font-size:16px}.portada{display:block;min-height:0;padding:60vw 20px 44px;background:linear-gradient(#0b0b0b00 36vw,#0b0b0b 62vw),url(imatges/dossier.jpg) center top/100% auto no-repeat,#0b0b0b}h1{font-size:9vw;margin:16px 0}h1 span{font-size:12.2vw}.arxiu{font-size:16px}
-.presentacio{padding:52px 20px 0}.intro{font-size:18px}.carpetes{grid-template-columns:1fr;padding:56px 20px 0;gap:32px}.etiqueta{font-size:27px;padding-inline:24px}.carpeta .numero,.obre{padding-inline:24px}.obre{font-size:20px}.arxiu-casos{padding:80px 20px 0}#expedients{grid-template-columns:1fr;gap:46px}
-.dues,.diapos{grid-template-columns:1fr}.fases li{grid-template-columns:48px 1fr;gap:12px}.fases .n{font-size:25px}.full{padding:26px 20px 44px}.creu{right:10px;top:10px}@media(max-width:760px){.full{padding:8px}.creu{right:10px;top:10px;width:54px;height:54px}.cap-fitxa{padding:18px 70px 12px 16px}.dades{grid-template-columns:1fr 1fr}.retrat{grid-column:1/3;grid-row:auto;height:170px}.assumpte,.seccio{grid-column:1/3}.dades .casella.assumpte{border-top-width:2px}.dades .casella{border-left-width:0;padding-inline:16px}.camp{padding:22px 16px 28px}.camp h3,.jurat h3,.avis h3{margin:-22px -16px 20px!important;padding:14px 16px 9px!important}.nota,.avis,.jurat,.individual{padding:22px 16px 28px}.individual~p{padding-inline:16px}.sentencia{padding-inline:16px}}
+@media(max-width:760px){body{font-size:18px}.torna{padding:10px 20px 0}.torna a{font-size:16px}.portada{padding:8px 8px 0}.informe{margin:10px;outline-width:10px;box-shadow:0 0 0 10px #eceae5,0 16px 30px 4px #00000045}.informe .cap-fitxa{font-size:18px;padding:17px 16px 11px}.titular{padding:92px 16px 20px}h1{font-size:9.4vw}h1 span{font-size:11.6vw}.intro .epoca{font-size:23px}.tampo{right:auto;left:16px;top:22px;transform:rotate(-3deg);font-size:23px;padding:12px 14px 6px}.lema{grid-template-columns:1fr}.lema span{font-size:21px;padding:13px 16px 8px}.lema span+span{border-left:0;border-top:2px solid var(--tinta)}.relat{grid-template-columns:1fr;padding:26px 20px 34px 16px}.intro{font-size:18px}.consigna{padding:18px 16px 12px}.s1{width:200px;height:200px;right:-76px;bottom:-112px}.s2{width:190px;height:190px;right:-30px;top:10px}
+.carpetes{grid-template-columns:1fr;gap:76px;padding:120px 20px 0}.carpeta{padding:30px 24px 26px}.etiqueta{font-size:27px}.obre{font-size:20px}.numero{font-size:19px}.arxiu-casos{padding:90px 20px 0}#expedients{grid-template-columns:1fr;gap:46px}
+.dues,.diapos{grid-template-columns:1fr}.fases li{grid-template-columns:48px 1fr;gap:12px}.fases .n{font-size:25px}footer{padding:80px 20px 40px}}
+@media(max-width:760px){.full{padding:8px}.creu{right:10px;top:10px;width:54px;height:54px}.cap-fitxa{padding:18px 70px 12px 16px}.dades{grid-template-columns:1fr 1fr}.retrat{grid-column:1/3;grid-row:auto;height:170px}.assumpte,.seccio{grid-column:1/3}.dades .casella.assumpte{border-top-width:2px}.dades .casella{border-left-width:0;padding-inline:16px}.camp{padding:22px 16px 28px}.camp h3,.jurat h3,.avis h3{margin:-22px -16px 20px!important;padding:14px 16px 9px!important}.nota,.avis,.jurat,.individual{padding:22px 16px 28px}.individual~p{padding-inline:16px}.sentencia{padding-inline:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
