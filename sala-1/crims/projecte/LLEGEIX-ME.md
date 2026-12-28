@@ -11,4 +11,4 @@
 
 Mentre no estigui disponible, en clicar-lo surt l'avís «Expedient sota custòdia».
 
-Tipografies: Londrina Solid, Libre Franklin, Special Elite i Caveat (llicències a `fonts/`).
+Tipografies: Special Elite i Courier Prime (llicències a `fonts/`).
