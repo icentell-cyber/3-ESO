@@ -289,3 +289,4 @@ html{scroll-behavior:smooth}
 @media(min-width:1001px){.temes h3{margin-top:8px}.veus{margin-top:8px!important}.impremta .veus .literal{margin-top:.2em}}
 .impremta .nota-fonts{font-size:clamp(19px,1.5vw,25px);font-style:normal}.nota-fonts strong{color:var(--granat)}
 @media(min-width:1001px){.veus li{padding:4px 0}#fonts.triat{padding-top:14px;padding-bottom:16px}}
+.directe .portada{display:none}.platina.posada{visibility:visible;transform:none}

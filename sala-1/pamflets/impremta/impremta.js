@@ -14,6 +14,11 @@
     },560);
   });
 
+  // Qui ve de la Sala 1 ja ha triat entrar: ni portada ni segon clic, només la premsa que s'aixeca
+  if(location.hash&&d.documentElement.classList.contains('directe')&&!quiet.matches&&location.hash==='#taller'){
+    platina.classList.add('posada'); setTimeout(()=>platina.classList.replace('posada','puja'),260); setTimeout(()=>platina.classList.remove('puja'),1150);
+  }
+
   // Les armes de tinta i les fonts: una part cada vegada
   qa('.passa').forEach(passa=>{
     const parts=[...passa.closest('.full').querySelectorAll('.peca')];
@@ -25,7 +30,7 @@
   // Les fonts: el número de l'encàrrec només ensenya les veus que hi parlen
   const veus=q('.veus');
   qa('[data-fonts]').forEach(b=>b.addEventListener('click',()=>{
-    const k=b.dataset.fonts.split(' '); veus.hidden=q('.nota-fonts').hidden=false; q('#fonts').classList.add('triat');
+    const k=b.dataset.fonts.split(' '); veus.hidden=false; q('#fonts').classList.add('triat');
     qa('[data-tema]').forEach(t=>t.hidden=t.dataset.tema!==b.dataset.n);
     qa('[data-fonts]').forEach(x=>x.setAttribute('aria-pressed',x===b));
     veus.querySelectorAll('li').forEach(l=>l.hidden=!k.includes(l.dataset.v));
