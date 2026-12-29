@@ -110,16 +110,13 @@ const CAS = {
           "tipus": "llista",
           "paper": "inspector",
           "elements": [
-            "Per què creus que Matteo tenia un tros de rebut al costat de la mà?",
-            "Si l’assassí buscava diners, per què creus que els va deixar a terra?",
-            "Quina informació podia contenir el llibre desaparegut?",
-            "Què va veure exactament el vigilant?",
-            "El vigilant va comprovar que el magatzem estava buit després que en sortís l’última persona o només ho va suposar?",
-            "Què podia contenir el paquet que el vigilant va veure sortir del magatzem?"
+            "Què va veure el vigilant?",
+            "Què va suposar sense comprovar-ho?",
+            "Què et fa dubtar que busquessin diners?"
           ],
           "portada": "elements",
           "numerada": true,
-          "nota": "Torna a la fitxa del pas 1. Copia i respon aquestes preguntes una sola vegada, a l’apartat 03."
+          "nota": "No copiïs les preguntes. Escriu només les tres respostes breus a l’apartat 03."
         }
       ],
       "fitxa": [
@@ -162,13 +159,10 @@ const CAS = {
           ],
           [
             "Analitzo les pistes",
-            "Llegeix les «Anotacions de l’inspector» i torna a l’informe policial. Copia cada pregunta i respon-la a sota. Si no ho saps segur, digues què et fa pensar això.",
-            "1. Per què creus que Matteo tenia un tros de rebut al costat de la mà?",
-            "2. Si l’assassí buscava diners, per què creus que els va deixar a terra?",
-            "3. Quina informació podia contenir el llibre desaparegut?",
-            "4. Què va veure exactament el vigilant?",
-            "5. El vigilant va comprovar que el magatzem estava buit després que en sortís l’última persona o només ho va suposar?",
-            "6. Què podia contenir el paquet que el vigilant va veure sortir del magatzem?"
+            "Torna a l’informe i mira la taula del 02. Escriu només el número i les paraules que falten. No copiïs les frases.",
+            "1. El vigilant va veure …",
+            "2. Va suposar que …",
+            "3. Dubto que busquessin diners perquè …"
           ],
           [
             "Formulo la meva primera hipòtesi",
