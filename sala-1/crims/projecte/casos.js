@@ -30,7 +30,7 @@ const CIUTATS = [
         "foto": "imatges/indici-03.webp",
         "alt": "Una màscara i una carta segellada",
         "pagina": "casos/exp-03/",
-        "disponible": false
+        "disponible": true
       }
     ]
   },
@@ -44,7 +44,7 @@ const CIUTATS = [
         "foto": "imatges/indici-04.webp",
         "alt": "Un titella i un quadern",
         "pagina": "casos/exp-04/",
-        "disponible": false
+        "disponible": true
       },
       {
         "num": "05",
@@ -52,7 +52,7 @@ const CIUTATS = [
         "foto": "imatges/indici-05.webp",
         "alt": "Una bossa de monedes i un plat",
         "pagina": "casos/exp-05/",
-        "disponible": false
+        "disponible": true
       },
       {
         "num": "06",
@@ -60,7 +60,7 @@ const CIUTATS = [
         "foto": "imatges/indici-06.webp",
         "alt": "Un cisell trencat i un arc tallat en pedra",
         "pagina": "casos/exp-06/",
-        "disponible": false
+        "disponible": true
       }
     ]
   },
@@ -74,7 +74,7 @@ const CIUTATS = [
         "foto": "imatges/indici-07.webp",
         "alt": "Un dibuix d’una mà i pinzells",
         "pagina": "casos/exp-07/",
-        "disponible": false
+        "disponible": true
       },
       {
         "num": "08",
@@ -82,7 +82,7 @@ const CIUTATS = [
         "foto": "imatges/indici-08.webp",
         "alt": "Dos llibres i una ploma",
         "pagina": "casos/exp-08/",
-        "disponible": false
+        "disponible": true
       },
       {
         "num": "09",
@@ -90,7 +90,7 @@ const CIUTATS = [
         "foto": "imatges/indici-09.webp",
         "alt": "Un reliquiari i unes claus",
         "pagina": "casos/exp-09/",
-        "disponible": false
+        "disponible": true
       }
     ]
   }
