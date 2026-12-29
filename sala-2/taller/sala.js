@@ -18,7 +18,7 @@ Taller.sala({
   blocs: [
     { nom: 'Els Reis Catòlics', temes: [
       { id: 'dues-corones', nom: 'Dues corones, moltes intrigues' },
-      { id: 'matrimoni', nom: 'Un matrimoni d’Estat' },
+      { id: 'matrimoni', nom: 'Dos hereus inesperats' },
       { id: 'dues-dones', nom: 'Dues dones, una corona' },
       { id: 'poder', nom: 'Els Reis Catòlics i el poder' }
     ] }
