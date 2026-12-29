@@ -55,7 +55,7 @@ const CAS = {
           "tipus": "document",
           "paper": "mecanografiat",
           "portada": "instruccions",
-          "text": "<div class=\"acta\"><p>Roma · 4 de novembre de 1512</p><h2>Què ha passat?</h2><p>Fa tres dies que la volta de la capella s’ha ensenyat per Tots Sants. A fora es venen còpies i suposats originals. Orazio ha aparegut mort d’un cop, entre taulons apilats. Algú ha cridat «Ha caigut!».</p><h2>Què hi havia?</h2><p>Al costat del cos hi ha una escala tombada. La pols dels graons és intacta. Orazio encara estreny mig full amb el dibuix d’un canell.</p><h2>Què va veure el mosso?</h2><p>Era darrere d’uns taulons. Va veure el cop reflectit en un mirall pla. Una biga li tapava les cares. Va veure la coberta de la carpeta que l’agressor duia penjada a l’esquena.</p><h2>Què donem per segur?</h2><p>Al magatzem només hi havia els quatre citats, Orazio i el mosso. L’agressor va actuar sol.</p><span>Investigació oberta</span></div>"
+          "text": "<div class=\"acta\"><p>Roma · 4 de novembre de 1512</p><h2>Què ha passat?</h2><p>Fa tres dies que s’ha ensenyat la volta de la capella. A fora es venen còpies i suposats originals. Orazio ha aparegut mort d’un cop, entre taulons apilats. Algú ha cridat «Ha caigut!».</p><h2>Què hi havia?</h2><p>Al costat del cos hi ha una escala tombada. La pols dels graons és intacta. Orazio encara estreny mig full amb el dibuix d’un canell.</p><h2>Què va veure el mosso?</h2><p>Era darrere d’uns taulons. Va veure el cop reflectit en un mirall pla. Una biga li tapava les cares. Va veure la coberta de la carpeta que l’agressor duia penjada a l’esquena.</p><h2>Què donem per segur?</h2><p>Al magatzem només hi havia els quatre citats, Orazio i el mosso. L’agressor va actuar sol.</p><span>Investigació oberta</span></div>"
         },
         {
           "id": "victima",
@@ -90,7 +90,7 @@ const CAS = {
           ],
           "text": [
             "Un pèrit és un expert que diu si una obra és autèntica. Orazio havia citat quatre persones per examinar dos fulls.",
-            "Un col·leccionista oferia una fortuna per un estudi de la mà d’Adam, si era de Miquel Àngel. Al marge d’un full, Orazio va escriure «Comprovar el polze»."
+            "Un comprador oferia una fortuna per un dibuix de la mà d’Adam, si era de Miquel Àngel. Orazio havia escrit «Comprovar el polze»."
           ]
         },
         {
@@ -127,16 +127,15 @@ const CAS = {
         [
           [
             "Identifico el cas",
-            "Llegeix l’informe i la fitxa de la víctima. Si falta alguna dada, escriu «pendent de confirmar».",
+            "Llegeix l’informe i la fitxa de la víctima.",
             "Ciutat i data → …",
             "Lloc exacte → …",
-            "Nom i edat de la víctima → …",
-            "La seva feina era …",
+            "Nom, edat i feina de la víctima → …",
             "Va morir perquè …"
           ],
           [
             "Observo l’escena del crim",
-            "Amplia la reconstrucció. Copia la taula amb tres files. Escriu primer què veus i després què creus que vol dir.",
+            "Amplia la reconstrucció. La primera fila és un exemple. Completa les altres dues.",
             [
               [
                 "Número",
@@ -145,8 +144,8 @@ const CAS = {
               ],
               [
                 "1 · Escala",
-                "…",
-                "…"
+                "És a terra i té pols als graons",
+                "Fa dies que ningú no hi puja"
               ],
               [
                 "2 · Mig full",
@@ -162,7 +161,7 @@ const CAS = {
           ],
           [
             "Formulo la meva primera hipòtesi",
-            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista i completa les dues frases. Encara no cal acusar ningú. Guarda la teva explicació per al judici.",
+            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista. Encara no cal acusar ningú.",
             "Crec que …",
             "Ho penso perquè …"
           ]
@@ -221,7 +220,7 @@ const CAS = {
             {
               "pregunta": "Per què té el polze a l’altra banda?",
               "resposta": [
-                "Vaig treballar sobre el revers d’un calc. L’encàrrec era fer una parella de mans simètriques."
+                "Vaig dibuixar sobre el revers d’un calc. M’havien encarregat dues mans, una de dreta i una de girada."
               ]
             },
             {
@@ -269,7 +268,7 @@ const CAS = {
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">Al magatzem. Diu que es va girar cap a la porta i va sortir</span>"
+              "<span class=\"coartada\">Al magatzem. Diu que va sentir un crit i va sortir</span>"
             ]
           ],
           "interrogatori": [
@@ -288,7 +287,7 @@ const CAS = {
             {
               "pregunta": "Què vas fer en sentir el cop?",
               "resposta": [
-                "Em vaig girar cap a la porta. Vaig sentir un crit i vaig sortir sense esperar el dictamen. El dictamen és la decisió del pèrit."
+                "Vaig sentir un crit i vaig sortir sense esperar el dictamen. El dictamen és la decisió del pèrit."
               ]
             },
             {
@@ -427,7 +426,7 @@ const CAS = {
         [
           [
             "Comparo les declaracions",
-            "Obre els quatre retrats. Clica les quatre preguntes. Busca què va passar, on era i com es pot comprovar. El mòbil és el motiu. Deixa espai per afegir-hi pistes.",
+            "Obre els quatre retrats i clica les preguntes. La primera fila és un exemple. El mòbil és el motiu.",
             [
               [
                 "Nom",
@@ -437,9 +436,9 @@ const CAS = {
               ],
               [
                 "Nina",
-                "…",
-                "…",
-                "…"
+                "Copiava dibuixos sense permís",
+                "No ho diu",
+                "La mà que va copiar"
               ],
               [
                 "Taddeo",
@@ -499,7 +498,7 @@ const CAS = {
             ]
           ],
           "text": [
-            "És escultor, pintor i poeta. Va pintar la volta de la Capella Sixtina. Acaba d’acabar-la. Coneix cada figura. No ha venut ni ha firmat el full d’aquest cas."
+            "És escultor, pintor i poeta. Acaba d’acabar la volta de la Capella Sixtina. No ha venut ni ha firmat el full d’aquest cas."
           ],
           "interrogatori": [
             {
@@ -511,7 +510,7 @@ const CAS = {
             {
               "pregunta": "Què fa un mirall amb una pintura?",
               "resposta": [
-                "Canvia la dreta per l’esquerra. El que és a dalt continua a dalt. Si gireu el dibuix una vegada, el torneu a veure com era."
+                "Canvia la dreta per l’esquerra. El que és a dalt continua a dalt. Per saber com era el dibuix de veritat, només cal tornar a canviar els costats una vegada."
               ]
             },
             {
@@ -557,7 +556,7 @@ const CAS = {
             ]
           ],
           "text": [
-            "És el papa el 1512. Va encarregar a Miquel Àngel la pintura de la volta. També dona feina a Rafael i a altres artistes. No sap res del full que ven Taddeo."
+            "És el papa el 1512. Va encarregar a Miquel Àngel la pintura de la volta. No sap res del full que ven Taddeo."
           ],
           "interrogatori": [
             {
@@ -575,7 +574,7 @@ const CAS = {
             {
               "pregunta": "Si tu encarregues la volta, el full de Taddeo és autèntic?",
               "resposta": [
-                "No. L’encàrrec demostra qui va pintar el fresc. Un full solt s’ha d’estudiar a part. Cal saber d’on surt i qui el va fer."
+                "No. L’encàrrec demostra qui va pintar el fresc. Un full solt s’ha d’estudiar a part."
               ]
             }
           ],
@@ -644,10 +643,9 @@ const CAS = {
         [
           [
             "Investigo tres persones reals",
-            "Obre els tres retrats i consulta els apunts. Busca a les fonts l’època de cadascú. Fes una fitxa curta per persona.",
+            "Obre els tres retrats i consulta les fonts. Fes una fitxa curta per persona.",
             "Nom i època → …",
             "Ofici o funció → …",
-            "Obra o text → …",
             "Va aportar …",
             "M’ajuda a entendre …",
             "Ho he trobat a …"
@@ -696,7 +694,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Rebut signat per Nina i Taddeo.</p><p>«Dues còpies modernes de taller, una del dret i l’altra invertida, per a un mostrari. Preu de les dues, quatre ducats.»</p><p>En aquest document fictici, «modernes» vol dir acabades de fer el 1512. El ducat era una moneda.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Rebut signat per Nina i Taddeo.</p><p>«Dues còpies de taller, una del dret i l’altra invertida, per a un mostrari. Preu de les dues, quatre ducats.»</p><p>El ducat era una moneda.</p></details>"
         },
         {
           "id": "p3",
@@ -714,7 +712,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Un calc és una còpia feta resseguint un dibuix.</p><p>El mig full té una perforació doble al canell. En superposar-lo al calc de Nina coincideixen tots dos forats.</p><p>L’altra meitat, que encaixa fins i tot en una taca de tinta partida, era al sobre de l’encàrrec de P2.</p><p>El pèrit ja havia anotat «Rebut en dos trossos» abans de la reunió.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Un calc és una còpia feta resseguint un dibuix.</p><p>El mig full té dos forats al canell. El calc de Nina té els mateixos dos forats.</p><p>L’altra meitat del full era al sobre de l’encàrrec de P2. Els dos trossos encaixen.</p></details>"
         },
         {
           "id": "p4",
@@ -786,11 +784,11 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Les carpetes anaven fixades amb corretges segellades. Tots quatre segells continuaven intactes a la sortida.</p><p>El porter confirma que l’escala ja era a terra abans de la reunió.</p><p>Per comprovar P5, dividiu un full de la llibreta en tres columnes i dibuixeu-hi el fresc, el reflex descrit i la coberta tal com es veuria sense mirall. Marqueu només la posició d’Adam i la de la lona. Compareu la primera columna amb la tercera.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Les carpetes anaven fixades amb corretges segellades. Tots quatre segells continuaven intactes a la sortida.</p><p>El porter confirma que l’escala ja era a terra abans de la reunió.</p></details>"
         }
       ],
       "fitxa": [
-        "Tres investigacions",
+        "La investigació",
         [
           [
             "El calc",
@@ -805,14 +803,20 @@ const CAS = {
             "Si Orazio deia que era fals, … havia de tornar … ducats."
           ],
           [
-            "El reflex i els moviments",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>, <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a> i <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Fes dos esbossos. Canvia l’esquerra i la dreta una sola vegada. No canviïs dalt i baix. De qui era la carpeta?",
+            "El reflex",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>. Un mirall canvia l’esquerra i la dreta. A la primera fila tens un exemple inventat, una barca. Fes el mateix amb Adam i amb la lona. Per omplir l’última columna, mira <a class=\"enllac-intern\" href=\"#arxiu/diluvi\">F1 i F2</a>. Al final tria «com a la volta» o «invertida».",
             [
               [
-                "Escena",
-                "Ho veig al mirall",
-                "Ho veuria de cara",
-                "A la volta és …"
+                "Què busco?",
+                "Al mirall",
+                "De cara",
+                "Al fresc"
+              ],
+              [
+                "Una barca",
+                "Dreta",
+                "Esquerra",
+                "Esquerra"
               ],
               [
                 "Adam",
@@ -827,11 +831,20 @@ const CAS = {
                 "…"
               ]
             ],
-            "La carpeta era de … perquè …"
+            "Exemple. De cara i al fresc, la barca és a la mateixa banda. La carpeta la duu com a la volta.",
+            "Adam → La carpeta el duu …",
+            "La lona → La carpeta la duu …",
+            "Amb aquest resultat, busca la carpeta a <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>. Era de …"
+          ],
+          [
+            "L’escala i els segells",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Orazio havia caigut? Algú podia haver canviat de carpeta?",
+            "No va caure perquè …",
+            "Ningú no podia canviar de carpeta perquè …"
           ],
           [
             "La meva conclusió",
-            "Torna a la taula del pas 2. Afegeix-hi només el que ha canviat. Aquí escriu una sola frase.",
+            "Torna a la taula del pas 2 i afegeix-hi el que ha canviat. Aquí escriu una sola frase.",
             "Les proves P…, P… i P… juntes indiquen que …"
           ]
         ]
@@ -876,7 +889,7 @@ const CAS = {
           "autor": "Miquel Àngel",
           "tipus": "document",
           "paper": "antic",
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Nina?</h2><p>«Em van pagar com a copista. No vaig imitar cap firma.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/miquel-angel\">Miquel Àngel Buonarroti →</a></p><h2>Què hi pots mirar?</h2><p><em lang=\"it\">«e ’l pennel sopra ’l viso tuttavia / mel fa, gocciando, un ricco pavimento»</em><br>«I el pinzell, degotant-me contínuament damunt la cara, me la converteix en un paviment ben ric.»</p><p>Què exagera el poeta? Què explica sobre pintar una volta?</p><p>El poema és una font del segle XVI. Parla de la feina del pintor. No diu res del full de Nina.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://it.wikisource.org/wiki/Rime_%28Michelangelo%29/5._I%27_ho_gi%C3%A0_fatto_un_gozzo_in_questo_stento\" target=\"_blank\" rel=\"noopener noreferrer\">Miquel Àngel | Rime, poema 5 ↗</a><details><summary>Necessites ajuda?</summary><p><b>Pennel</b> vol dir pinzell, <b>viso</b> vol dir cara i <b>gocciando</b> vol dir degotant. Un paviment és un terra decorat amb moltes peces de colors.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/nina-orsini\">Torna a la declaració de Nina →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Nina?</h2><p>«Em van pagar com a copista. No vaig imitar cap firma.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/miquel-angel\">Miquel Àngel Buonarroti →</a></p><h2>Què hi pots mirar?</h2><p><em lang=\"it\">«e ’l pennel sopra ’l viso tuttavia / mel fa, gocciando, un ricco pavimento»</em><br>«I el pinzell, degotant-me contínuament damunt la cara, me la converteix en un paviment ben ric.»</p><p>Què exagera el poeta? Què explica sobre pintar una volta?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://it.wikisource.org/wiki/Rime_%28Michelangelo%29/5._I%27_ho_gi%C3%A0_fatto_un_gozzo_in_questo_stento\" target=\"_blank\" rel=\"noopener noreferrer\">Miquel Àngel | Rime, poema 5 ↗</a><details><summary>Necessites ajuda?</summary><p><b>Pennel</b> vol dir pinzell, <b>viso</b> vol dir cara i <b>gocciando</b> vol dir degotant. Un paviment és un terra decorat amb moltes peces de colors.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/nina-orsini\">Torna a la declaració de Nina →</a></p></div>"
         },
         {
           "id": "volta",
@@ -892,24 +905,16 @@ const CAS = {
               "alt": "La Creació d’Adam, de Miquel Àngel",
               "peu": "La Creació d’Adam · Vista general",
               "llest": false
-            },
-            {
-              "src": "imatges/f1-adam-detall.webp",
-              "fitxer": "f1-adam-detall.webp",
-              "proporcio": "4:3",
-              "alt": "Detall d’Adam",
-              "peu": "La Creació d’Adam · Detall",
-              "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Taddeo?</h2><p>«És la mà d’Adam, exactament com es veu a la volta.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/juli\">Juli II →</a><br><a class=\"enllac-intern\" href=\"#testimonis/miquel-angel\">Miquel Àngel Buonarroti →</a></p><h2>Què hi pots mirar?</h2><p>Busca qui va encarregar la volta i quan es va acabar. Què es podia veure el novembre del 1512?</p><p>Compara la frase de Taddeo amb el braç d’Adam. Després mira <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>.</p><p>Que el papa encarregués la volta no fa autèntic un full solt.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/volta.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | La volta ↗</a><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/es/collezioni/musei/cappella-sistina/volta/storie-centrali/creazione-di-adamo.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | La Creació d’Adam ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina és en italià. <b>Volta</b> vol dir volta, el sostre corbat. <b>Ognissanti</b> vol dir Tots Sants.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/taddeo-greco\">Torna a la declaració de Taddeo →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Taddeo?</h2><p>«És la mà d’Adam, exactament com es veu a la volta.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/juli\">Juli II →</a><br><a class=\"enllac-intern\" href=\"#testimonis/miquel-angel\">Miquel Àngel Buonarroti →</a></p><h2>Què hi pots mirar?</h2><p>Busca qui va encarregar la volta i quan es va acabar. Què es podia veure el novembre del 1512?</p><p>Compara la frase de Taddeo amb el braç d’Adam. Després mira <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/volta.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | La volta ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina és en italià. <b>Volta</b> vol dir volta, el sostre corbat. <b>Ognissanti</b> vol dir Tots Sants.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/taddeo-greco\">Torna a la declaració de Taddeo →</a></p></div>"
         },
         {
           "id": "capella",
           "nom": "Caterina Nelli · F4 Història de la Capella Sixtina",
           "tipus": "document",
           "paper": "antic",
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Caterina?</h2><p>«Deia que les parets són del temps de Sixt IV i la volta, del temps de Juli II.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/sixt\">Sixt IV →</a><br><a class=\"enllac-intern\" href=\"#testimonis/juli\">Juli II →</a></p><h2>Què hi pots mirar?</h2><p>Fes una línia del temps amb els dos papes. Escriu què es va pintar a cada època.</p><p>Quina part de la capella serveix per comprovar les carpetes, les parets o la volta?</p><p>Aquesta font només aporta context. Per saber si Orazio va caure, mira <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Història de la Capella Sixtina ↗</a><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/volta.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | La volta ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina és en anglès. <b>Walls</b> vol dir parets i <b>ceiling</b> vol dir sostre. <b>Last Judgment</b> és el Judici Final.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/caterina-nelli\">Torna a la declaració de Caterina →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Caterina?</h2><p>«Deia que les parets són del temps de Sixt IV i la volta, del temps de Juli II.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/sixt\">Sixt IV →</a><br><a class=\"enllac-intern\" href=\"#testimonis/juli\">Juli II →</a></p><h2>Què hi pots mirar?</h2><p>Fes una línia del temps amb els dos papes. Escriu què es va pintar a cada època.</p><p>Quina part de la capella serveix per comprovar les carpetes, les parets o la volta?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Història de la Capella Sixtina ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina és en anglès. <b>Walls</b> vol dir parets i <b>ceiling</b> vol dir sostre. <b>Last Judgment</b> és el Judici Final.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/caterina-nelli\">Torna a la declaració de Caterina →</a></p></div>"
         },
         {
           "id": "diluvi",
@@ -943,7 +948,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Silvio?</h2><p>«Els copistes necessitaven el mirall dret.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/miquel-angel\">Miquel Àngel Buonarroti →</a></p><h2>Què hi pots mirar?</h2><p>Busca Adam a la Creació. Busca al Diluvi la gran lona que tapa un grup de gent. Apunta a quin costat de cada pintura són.</p><p>Compara-ho amb el que veia el mosso al mirall a <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>. Gira cada escena una sola vegada.</p><p>Busca també al Diluvi un home que carrega algú. Compara’n els braços amb el d’Adam.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/volta/storie-centrali/diluvio-universale.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | El Diluvi universal ↗</a><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/es/collezioni/musei/cappella-sistina/volta/storie-centrali/creazione-di-adamo.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | La Creació d’Adam ↗</a><details><summary>Necessites ajuda?</summary><p>Dibuixa un rectangle i fes-hi un punt on és Adam. Mira el full en un mirall. El punt és al mateix costat?</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/silvio-fanti\">Torna a la declaració de Silvio →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Silvio?</h2><p>«Els copistes necessitaven el mirall dret.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/miquel-angel\">Miquel Àngel Buonarroti →</a></p><h2>Què hi pots mirar?</h2><p>Busca Adam a la Creació. Busca al Diluvi la gran lona que tapa un grup de gent. Apunta a quin costat de cada pintura són.</p><p>Compara-ho amb el que veia el mosso al mirall a <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>. Gira cada escena una sola vegada.</p><p>Fixa’t també en un home que carrega algú. En què s’assembla al cos d’Adam i en què no?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/volta/storie-centrali/diluvio-universale.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | El Diluvi universal ↗</a><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/es/collezioni/musei/cappella-sistina/volta/storie-centrali/creazione-di-adamo.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | La Creació d’Adam ↗</a><details><summary>Necessites ajuda?</summary><p>Dibuixa un rectangle i fes-hi un punt on és Adam. Mira el full en un mirall. El punt és al mateix costat?</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/silvio-fanti\">Torna a la declaració de Silvio →</a></p></div>"
         }
       ],
       "fitxa": [
@@ -951,7 +956,7 @@ const CAS = {
         [
           [
             "Comprovo les versions",
-            "Obre les entrades de cada sospitós. Al final tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Que un lloc existeixi no prova que la persona hi fos.",
+            "Obre les entrades de cada sospitós. Tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Hi ha una fila d’exemple.",
             [
               [
                 "Sospitós",
@@ -973,9 +978,9 @@ const CAS = {
               ],
               [
                 "Caterina",
-                "…",
-                "…",
-                "…"
+                "F4 · Història de la Capella Sixtina",
+                "Les parets són del temps de Sixt IV i la volta, del temps de Juli II",
+                "És possible. És cert el que diu de la capella, però no diu on era"
               ],
               [
                 "Silvio",
@@ -1007,7 +1012,7 @@ const CAS = {
             "<strong>Ensenyeu el lloc.</strong> Mostreu la Capella Sixtina. Què s’hi podia veure el novembre del 1512? Què inventa el joc?",
             "<strong>Presenteu tres persones reals.</strong> Miquel Àngel, Juli II i Sixt IV. Digueu qui ja era mort el 1512 i què va encarregar cada papa.",
             "<strong>Obra A · La Creació d’Adam.</strong> Parla un membre de la parella. Segueix el braç des de l’espatlla. Quina mà estén Adam? A quin costat de la imatge és?",
-            "<strong>Obra B · El Diluvi universal.</strong> Parla l’altre membre. Marca la lona i compara’n el lloc amb el que veia el mosso al mirall. Compareu també un cos en repòs i un en tensió.",
+            "<strong>Obra B · El Diluvi universal.</strong> Parla l’altre membre. Marca la lona i compara’n el lloc amb el que veia el mosso al mirall.",
             "<strong>Font escrita · Rime, poema 5.</strong> Llegiu els dos versos. Què explica el pintor sobre la seva feina? Què exagera?",
             "<strong>Comproveu una declaració.</strong> Què diu un sospitós? Contrasteu-ho amb un fresc. Què podeu confirmar i què és una deducció?",
             "<strong>Defenseu l’acusació.</strong> Separeu dues coses. Qui va enganyar el comprador? Qui va donar el cop? Per a la segona no feu servir cap rebut. Relacioneu mòbil, oportunitat i dues proves numerades. Descarteu una alternativa. Digueu en una frase quina prova us ha fet canviar o mantenir la primera hipòtesi.",
@@ -1021,7 +1026,7 @@ const CAS = {
         [
           [
             "Escric la meva acusació",
-            "Primer treballa individualment. Revisa les taules i les proves abans de parlar amb la parella.",
+            "Primer treballa individualment. Revisa les taules i les proves.",
             "Acuso … perquè …",
             "Va tenir l’oportunitat de fer-ho quan …",
             "La prova P… demostra …",
@@ -1030,13 +1035,13 @@ const CAS = {
           ],
           [
             "Reviso la meva primera hipòtesi",
-            "Rellegeix el pas 1, apartat 03. Compara’l amb la teva acusació sense esborrar la primera versió.",
+            "Rellegeix el pas 1, apartat 03, sense esborrar-lo.",
             "Al principi pensava que …",
             "Ara mantinc o canvio la meva explicació perquè la prova P… mostra que …"
           ],
           [
             "Preparo la meva intervenció",
-            "Ara compareu les conclusions i repartiu-vos les dues obres.",
+            "Compareu les conclusions i repartiu-vos les dues obres.",
             "Jo explicaré …",
             "A la imatge assenyalaré …",
             "Això ens ajuda a entendre el cas perquè …"

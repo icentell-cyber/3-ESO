@@ -55,7 +55,7 @@ const CAS = {
           "tipus": "document",
           "paper": "mecanografiat",
           "portada": "instruccions",
-          "text": "<div class=\"acta\"><p>Roma · 10 de desembre de 1512</p><h2>Què ha passat?</h2><p>Leone havia anunciat «Avui, abans que acabi la lectura, tornaré a una persona el nom que li han robat». Va fer portar quatre llibres al gabinet. Quan van obrir la porta al final del quart torn, era mort. Tenia un tall al pit.</p><h2>Què hi havia?</h2><p>Els quatre llibres eren al gabinet. Al manuscrit li faltava un full, el que duia el nom de qui havia traduït el text. Un manuscrit és un llibre escrit a mà.</p><h2>Com funcionaven les visites?</h2><p>El professor seia darrere d’una mampara, una paret prima que tapa la vista. Entrava una sola persona per torn amb un llibre, el deixava i sortia. Els noms s’apuntaven a la porta. Els títols, en un altre full.</p><h2>Què donem per segur?</h2><p>Els quatre torns van anar seguits i no hi havia cap altra entrada. La persona que era a dins quan es va produir el cop és l’autora del crim.</p><span>Investigació oberta</span></div>"
+          "text": "<div class=\"acta\"><p>Roma · 10 de desembre de 1512</p><h2>Què ha passat?</h2><p>Leone havia anunciat davant de tothom que, abans que acabés la lectura, tornaria a una persona el nom que li havien robat. Va fer portar quatre llibres al gabinet i va rebre quatre visitants, un per torn. Quan es va obrir la porta al final de l’últim torn, el van trobar mort amb un tall al pit.</p><h2>Què hi havia?</h2><p>Els quatre volums eren damunt la taula. Al manuscrit de la traducció li faltava un sol full, el que duia el nom de la persona que l’havia fet.</p><h2>Com funcionaven les visites?</h2><p>El professor seia darrere d’una mampara, de manera que els visitants el sentien però no el veien. Cadascú entrava sol, deixava un volum i sortia abans que entrés el següent. El porter recorda les persones, però no es va fixar en els llibres. El professor anotava els llibres, però no escrivia qui els duia.</p><h2>Què donem per segur?</h2><p>Els quatre torns van ser consecutius i no hi havia cap altra entrada. Qui era a dins en el moment del cop és l’autor o l’autora del crim.</p><span>Investigació oberta</span></div>"
         },
         {
           "id": "victima",
@@ -89,8 +89,8 @@ const CAS = {
             ]
           ],
           "text": [
-            "Els deixebles l’anomenaven el Filòsof. Podia recitar pàgines senceres en grec i oblidar on havia deixat les sabates. Un deixeble és algú que aprèn d’un mestre.",
-            "Aquell matí li van ensenyar una traducció. El seu autor havia de guanyar una plaça a la biblioteca. A la tercera pàgina, Leone va demanar una cadira. Reconeixia fins i tot els errors."
+            "Els deixebles l’anomenaven el Filòsof perquè podia recitar pàgines senceres en grec i, en canvi, oblidar on havia deixat les sabates. Feia anys que examinava els manuscrits que arribaven a la biblioteca i decidia quins eren autèntics.",
+            "Aquell matí li van ensenyar una traducció inèdita. El seu autor havia d’aconseguir, gràcies a aquell text, una plaça de bibliotecari. A la tercera pàgina, Leone va demanar una cadira perquè en reconeixia fins i tot els errors."
           ]
         },
         {
@@ -109,8 +109,8 @@ const CAS = {
             }
           ],
           "text": [
-            "Un corredor uneix la biblioteca amb el gabinet de lectura. Al gabinet hi ha una mampara, una cadira i una taula per deixar-hi els llibres.",
-            "El gabinet, el corredor i els quatre llibres són inventats. L’Estança de la Signatura i les pintures de Rafael són reals."
+            "Un corredor uneix la biblioteca amb el gabinet de lectura. A l’interior hi ha una mampara, una cadira i una taula on els visitants dipositaven els volums. Des del corredor es poden sentir les veus, encara que no sempre s’entenguin les paraules.",
+            "El gabinet, el corredor i els quatre llibres són una ficció. L’Estança de la Signatura i les pintures de Rafael són reals i es conserven als Museus Vaticans."
           ]
         },
         {
@@ -119,52 +119,53 @@ const CAS = {
           "tipus": "document",
           "paper": "inspector",
           "portada": "elements",
-          "text": "<p class=\"dia\">Roma, 10 de desembre de 1512</p><p>Leone havia reconegut fins i tot els errors de la traducció. Coneixia el text d’abans.</p><p>Al manuscrit li falta just el full amb el nom de qui la va fer.</p><p>He trobat un esborrany del professor. Diu «Per a qui porta el llibre de la mà estesa, no el del dit que mira al cel. Guarda l’original i no el lliuris a qui el vol comprar». El guardo per més endavant.</p><p class=\"marge\"><s>El full ha caigut.</s><br>Rectifico. L’han arrencat. Queda un tros de paper al cosit.</p>"
+          "text": "<p class=\"dia\">Roma, 10 de desembre de 1512</p><p>Leone reconeixia els errors de la traducció. Per tant, l’havia llegida abans, en una altra versió.</p><p>A la butxaca li he trobat un esborrany. «Per a qui porta el llibre de la mà estesa, no el del dit que mira al cel. Guarda l’original i no el lliuris a qui el vol comprar.» No hi ha cap nom.</p><p>Tres dels quatre visitants treballen amb eines que tallen. No n’hi ha prou per acusar ningú.</p><p class=\"marge\"><s>El full del nom ha caigut.</s><br>Rectifico. L’han arrencat. Al cosit en queda un tros.</p>"
         }
       ],
       "fitxa": [
         "Estudi de l’escena del crim",
         [
           [
-            "Identifico el cas",
-            "Llegeix l’informe i la fitxa de la víctima. Si falta alguna dada, escriu «pendent de confirmar».",
-            "Ciutat i data → …",
-            "Lloc exacte → …",
-            "Nom i edat de la víctima → …",
-            "La seva feina era …",
-            "Va morir perquè …"
+            "Redacto l’informe",
+            "Llegeix tots els documents del pas. Escriu un informe de sis a vuit línies amb les teves paraules. Inclou-hi què se sap del cert, qui ho diu i què falta per saber.",
+            "El meu informe → …"
           ],
           [
-            "Observo l’escena del crim",
-            "Amplia la reconstrucció. Copia la taula amb tres files. Escriu primer què veus i després què creus que vol dir.",
+            "Observo i interpreto",
+            "Amplia la reconstrucció. Per a cada marcador, busca almenys dues explicacions possibles.",
             [
               [
-                "Número",
-                "Què hi veig?",
-                "Què em fa pensar?"
+                "Marcador",
+                "Observació",
+                "Una explicació",
+                "Una altra explicació"
               ],
               [
                 "1 · Cadira",
+                "…",
                 "…",
                 "…"
               ],
               [
                 "2 · Manuscrit",
                 "…",
+                "…",
                 "…"
               ],
               [
                 "3 · Llibres",
+                "…",
                 "…",
                 "…"
               ]
             ]
           ],
           [
-            "Formulo la meva primera hipòtesi",
-            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista i completa les dues frases. Encara no cal acusar ningú. Guarda la teva explicació per al judici.",
-            "Crec que …",
-            "Ho penso perquè …"
+            "Formulo dues hipòtesis",
+            "Escriu dues explicacions diferents del crim. Digues quina prova necessitaries per descartar-ne una.",
+            "Hipòtesi A → …",
+            "Hipòtesi B → …",
+            "Per decidir entre totes dues necessitaria …"
           ]
         ]
       ]
@@ -175,7 +176,7 @@ const CAS = {
       "titol": "Els sospitosos",
       "objecte": "fitxes",
       "objectiu": "Descobrir quin motiu tenia cadascú i on diu que era.",
-      "avis": "Una coartada és el que explica una persona per demostrar que era en un altre lloc a l’hora del crim. Per exemple, «Aquella tarda era al mercat amb la meva cosina». Sempre s’ha de comprovar.",
+      "avis": "Una coartada situa una persona en un altre lloc a l’hora del crim. En aquest cas tothom reconeix que va entrar al gabinet. El que cal establir és quan hi va entrar cadascú.",
       "documents": [
         {
           "id": "andrea-neri",
@@ -208,14 +209,14 @@ const CAS = {
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">Diu que va fer un torn. No diu a quina hora</span>"
+              "<span class=\"coartada\">Diu que va entrar i sortir sense cap incident. No recorda en quin torn</span>"
             ]
           ],
           "interrogatori": [
             {
               "pregunta": "Qui va fer la traducció?",
               "resposta": [
-                "Vaig treballar-hi un any. També vaig pagar algú perquè em revisés el grec. No pensava compartir la plaça."
+                "Hi vaig treballar un any sencer. És cert que vaig pagar algú perquè em revisés el grec, com fa tothom, però no pensava compartir la plaça per quatre correccions."
               ]
             },
             {
@@ -227,13 +228,13 @@ const CAS = {
             {
               "pregunta": "Per què duies un ganivet petit?",
               "resposta": [
-                "Per tallar les plomes. Si això és sospitós, deteniu tots els escrivents de Roma."
+                "Per tallar les plomes. Si això és sospitós, haureu de detenir tots els escrivents de Roma."
               ]
             },
             {
               "pregunta": "Com podem comprovar el que dius?",
               "resposta": [
-                "Em sembla que duia l’Ètica. És un llibre d’Aristòtil. Busqueu-lo a la pintura de Rafael."
+                "L’Ètica és un llibre d’Aristòtil. Busqueu quin gest li va donar Rafael a la pintura i compareu-lo amb les notes del professor."
               ]
             }
           ]
@@ -265,30 +266,30 @@ const CAS = {
             ],
             [
               "Possible mòbil",
-              "El professor li devia diners"
+              "Leone li devia diners i havia tardat massa a defensar-la"
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">Diu que va fer un torn. No diu a quina hora</span>"
+              "<span class=\"coartada\">Diu que va sortir abans que passés res. Ningú no ho confirma</span>"
             ]
           ],
           "interrogatori": [
             {
               "pregunta": "Per què el professor et devia diners?",
               "resposta": [
-                "Em va prometre que cobraria quan es conegués l’autoria. Mentrestant, un altre es presentava amb el meu treball."
+                "Em va prometre que cobraria quan es conegués l’autoria. Mentrestant, un altre es presentava amb el meu treball i ell ho sabia."
               ]
             },
             {
               "pregunta": "Què et va donar?",
               "resposta": [
-                "Un plec lligat amb fil verd. Em va demanar que no l’obrís fins a la reunió."
+                "Un plec lligat amb fil verd. Em va demanar que no l’obrís fins a la reunió. Vaig estar a punt de llençar-l’hi a la cara."
               ]
             },
             {
               "pregunta": "Per què vas callar?",
               "resposta": [
-                "Qui em donaria feina si denunciava un client?"
+                "Qui em donaria feina si denunciava un client? Una traductora que parla massa es queda sense encàrrecs."
               ]
             },
             {
@@ -326,36 +327,36 @@ const CAS = {
             ],
             [
               "Possible mòbil",
-              "Li havia venut una còpia falsa"
+              "Leone volia denunciar-lo per vendre un manuscrit fals"
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">Diu que va sortir i que Leone encara parlava</span>"
+              "<span class=\"coartada\">Diu que, quan va sortir, Leone encara parlava</span>"
             ]
           ],
           "interrogatori": [
             {
               "pregunta": "Qui volia comprar el text?",
               "resposta": [
-                "Un senyor que paga bé perquè ningú pregunti d’on surten els llibres."
+                "Un client que paga bé perquè ningú no pregunti d’on surten els llibres. No us en diré el nom."
               ]
             },
             {
               "pregunta": "Vas sentir el professor?",
               "resposta": [
-                "Sí. Quan vaig sortir encara es queixava que li havia cobrat dues vegades."
+                "Sí. Quan vaig sortir encara es queixava que li havia cobrat dues vegades el mateix volum."
               ]
             },
             {
               "pregunta": "Què amagaves?",
               "resposta": [
-                "Li havia venut una còpia fent-la passar per un manuscrit antic."
+                "Li havia venut una còpia recent fent-la passar per un manuscrit antic. Si ho hagués fet públic, hauria hagut de tancar la botiga."
               ]
             },
             {
               "pregunta": "Com podem comprovar el que dius?",
               "resposta": [
-                "Mireu l’ordre dels llibres. El professor va dibuixar una mà al costat de cada títol del mig. Una era la de Plató, amb el dit amunt. Aquell llibre no era el meu."
+                "El professor no apuntava títols, hi feia dibuixos. El del dit que assenyala amunt no era el meu. Si voleu saber de qui és aquell gest, pregunteu a Plató."
               ]
             }
           ]
@@ -387,24 +388,24 @@ const CAS = {
             ],
             [
               "Possible mòbil",
-              "El seu germà també volia la plaça"
+              "El seu germà aspirava a la mateixa plaça"
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">Diu que va deixar el llibre i va marxar</span>"
+              "<span class=\"coartada\">Diu que va deixar el llibre i que va marxar sense parlar amb ningú</span>"
             ]
           ],
           "interrogatori": [
             {
               "pregunta": "Què portaves?",
               "resposta": [
-                "L’únic volum de versos. El meu germà també volia la plaça."
+                "Un volum de versos que jo mateixa havia enquadernat. El meu germà també volia la plaça, però això no em converteix en assassina."
               ]
             },
             {
               "pregunta": "Vas veure el professor?",
               "resposta": [
-                "La mampara tapava el professor. Vaig deixar el llibre i vaig marxar. Vaig pensar que dormia."
+                "No, la mampara el tapava. Vaig saludar i no em va contestar. Vaig pensar que s’havia adormit, com tantes altres vegades."
               ]
             },
             {
@@ -416,7 +417,7 @@ const CAS = {
             {
               "pregunta": "Com podem comprovar el que dius?",
               "resposta": [
-                "Els meus versos no surten al mig de la pintura. Rafael va posar la poesia en una altra paret de la mateixa sala. Ho podeu mirar."
+                "Els meus versos no surten al mig de la pintura dels filòsofs. Rafael va posar la poesia en una altra paret de la mateixa sala."
               ]
             }
           ]
@@ -426,40 +427,15 @@ const CAS = {
         "Interrogatori dels sospitosos",
         [
           [
-            "Comparo les declaracions",
-            "Obre els quatre retrats. Clica les quatre preguntes. Busca què va passar, on era i com es pot comprovar. El mòbil és el motiu. Deixa espai per afegir-hi pistes.",
-            [
-              [
-                "Nom",
-                "Quin problema tenia amb la víctima?",
-                "On diu que era?",
-                "Quin detall puc comprovar?"
-              ],
-              [
-                "Andrea",
-                "…",
-                "…",
-                "…"
-              ],
-              [
-                "Giulia",
-                "…",
-                "…",
-                "…"
-              ],
-              [
-                "Paolo",
-                "…",
-                "…",
-                "…"
-              ],
-              [
-                "Marcella",
-                "…",
-                "…",
-                "…"
-              ]
-            ]
+            "Organitzo les declaracions",
+            "Interroga els quatre sospitosos. Dissenya una taula pròpia per comparar-los. Decideix tu quines columnes necessites.",
+            "Les meves columnes són …"
+          ],
+          [
+            "Busco què no lliga",
+            "Compara les declaracions entre elles i amb l’informe del pas 1. Què evita dir cadascú?",
+            "… diu que … En canvi, … diu que …",
+            "Hauria de comprovar …"
           ]
         ]
       ]
@@ -495,35 +471,35 @@ const CAS = {
             ],
             [
               "Volem comprovar…",
-              "Qui són les dues figures del mig i per què la sala té temes tan diferents"
+              "Com es reconeixen les figures i per què una mateixa sala reuneix temes tan diferents"
             ]
           ],
           "text": [
-            "És pintor i treballa per al papa Juli II. Va pintar l’Estança de la Signatura entre el 1508 i el 1511. Coneix cada figura. No va ser al gabinet i no sap qui va fer la traducció."
+            "És pintor i arquitecte, i treballa per al papa Juli II. Va pintar l’Estança de la Signatura entre el 1508 i el 1511. Coneix el significat de cada figura, però no va ser al gabinet ni sap qui va fer la traducció."
           ],
           "interrogatori": [
             {
               "pregunta": "Com pots reunir persones que no van coincidir en vida?",
               "resposta": [
-                "Una pintura no és una fotografia. Hi poso junts pensadors de segles diferents perquè comparteixen idees. És com una reunió imaginària."
+                "Una pintura no és una crònica. Hi reuneixo pensadors de segles diferents perquè comparteixen una mateixa recerca. És una al·legoria, una manera de representar una idea amb persones."
               ]
             },
             {
               "pregunta": "Com trobem els dos protagonistes?",
               "resposta": [
-                "Seguiu els arcs fins al centre. Hi ha dos homes que caminen junts. Un té barba blanca i l’altre és més jove. Mireu les mans i els llibres."
+                "Deixeu que els arcs us portin la mirada fins al punt de fuga. Hi ha dos homes que caminen junts i que no pensen igual. El desacord és a les mans."
               ]
             },
             {
               "pregunta": "Per què hi ha filosofia i religió a la mateixa sala?",
               "resposta": [
-                "Era la biblioteca del papa. En una paret hi ha els filòsofs, que busquen la veritat amb la raó. A la del davant hi ha els teòlegs, que la busquen amb la fe. També hi ha la poesia i la justícia."
+                "La sala guardava els llibres del papa. Cada paret representa una part del saber. La filosofia i la teologia es miren de cara, i entre l’una i l’altra hi ha la poesia i la justícia. Cadascuna té els seus atributs."
               ]
             }
           ],
           "recerca": [
-            "<a class=\"enllac-intern\" href=\"#arxiu/atenes-giulia\">Obre F1 i mira les mans i els llibres →</a>",
-            "<a class=\"enllac-intern\" href=\"#arxiu/sala\">Obre F2 i F3 i compara les parets →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/atenes-giulia\">Consulta F1 →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/sala\">Consulta F2 i F3 →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/giulia-conti\">Torna a la declaració de Giulia →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/marcella-vico\">Torna a la declaració de Marcella →</a>"
           ]
@@ -547,38 +523,38 @@ const CAS = {
             ],
             [
               "Ens hi envia…",
-              "Paolo Rosi <span class=\"cita\">«Una era la de Plató, amb el dit amunt.»</span>"
+              "Paolo Rosi <span class=\"cita\">«Si voleu saber de qui és aquell gest, pregunteu a Plató.»</span>"
             ],
             [
               "Volem comprovar…",
-              "Quin llibre porta Plató a la pintura"
+              "Quina relació hi ha entre el seu pensament i la manera com el va pintar Rafael"
             ]
           ],
           "text": [
-            "Va ser un filòsof de l’antiga Grècia, del segle IV abans de Crist. No va conèixer Rafael ni va ser mai al Vaticà. Aquí parla a través de la pintura i dels seus llibres."
+            "Va ser un filòsof atenès del segle IV abans de Crist i va fundar l’Acadèmia. No va conèixer Rafael ni va trepitjar mai el Vaticà. Aquí parla a través de la pintura i dels seus llibres."
           ],
           "interrogatori": [
             {
-              "pregunta": "Què vols dir amb el teu gest?",
+              "pregunta": "Què és real, per a tu?",
               "resposta": [
-                "Per a mi, les coses més certes no es veuen. Són idees, com la justícia o la bellesa. Per això el pintor em fa assenyalar cap a un lloc concret. Mireu cap on."
+                "El que veieu canvia i s’acaba. El que no canvia són les idees, com la justícia o la bellesa. Una cadira es trenca, però la idea de cadira continua existint."
               ]
             },
             {
-              "pregunta": "Com sabrem quin llibre portes?",
+              "pregunta": "Com ho va explicar Rafael sense paraules?",
               "resposta": [
-                "El pintor hi va escriure el títol. Amplieu la imatge i llegiu les lletres de la tapa. Després busqueu-lo al catàleg dels quatre volums."
+                "Amb un gest i amb un llibre. El pintor va escriure el títol a la tapa. Relacioneu totes dues coses i després rellegiu les notes del professor."
               ]
             },
             {
-              "pregunta": "Això diu qui el portava al gabinet?",
+              "pregunta": "Això diu qui duia el teu llibre?",
               "resposta": [
-                "No. La pintura només us diu quin gest va amb quin llibre. Per saber qui el portava heu de reconstruir els quatre torns."
+                "No. La pintura relaciona un gest amb un títol. Per arribar a una persona us calen, com a mínim, dos documents més."
               ]
             }
           ],
           "recerca": [
-            "<a class=\"enllac-intern\" href=\"#arxiu/atenes-paolo\">Obre F1 i llegeix el títol →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/atenes-paolo\">Consulta F1 →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/paolo-rosi\">Torna a la declaració de Paolo →</a>"
           ]
         },
@@ -601,55 +577,51 @@ const CAS = {
             ],
             [
               "Ens hi envia…",
-              "Andrea Neri <span class=\"cita\">«És un llibre d’Aristòtil. Busqueu-lo a la pintura de Rafael.»</span>"
+              "Andrea Neri <span class=\"cita\">«Busqueu quin gest li va donar Rafael a la pintura»</span>"
             ],
             [
               "Volem comprovar…",
-              "Quin llibre porta Aristòtil a la pintura i si és el mateix que llegim a F4"
+              "En què discrepa de Plató i quin dels seus llibres va triar el pintor"
             ]
           ],
           "text": [
-            "Va ser deixeble de Plató, a l’antiga Grècia. Va escriure sobre moltes coses, com els animals, la política i la manera de viure bé. Tampoc no va ser mai al Vaticà. Parla a través de la pintura i dels textos."
+            "Va ser deixeble de Plató durant vint anys i després va discrepar del seu mestre. Va escriure sobre els animals, la política, la poesia i la manera de viure bé. Parla a través de la pintura i dels textos."
           ],
           "interrogatori": [
             {
-              "pregunta": "Què vols dir amb el teu gest?",
+              "pregunta": "En què no estàs d’acord amb el teu mestre?",
               "resposta": [
-                "M’interessa el que passa aquí, entre les persones. Per aprendre cal observar el món. Mireu la mà que tinc estesa i compareu-la amb la del meu company."
+                "Ell busca la veritat lluny de les coses. Jo crec que cal començar per observar-les. Per això els nostres braços no apunten al mateix lloc."
               ]
             },
             {
               "pregunta": "Portes el text que llegim a F4?",
               "resposta": [
-                "Vaig escriure molts llibres. Que dos siguin meus no vol dir que tinguin el mateix títol. Llegiu què hi ha escrit a la tapa."
+                "Vaig escriure molts llibres. Que dos siguin del mateix autor no vol dir que siguin el mateix llibre. Comproveu-ho a la tapa."
               ]
             },
             {
               "pregunta": "De què tracta l’Ètica?",
               "resposta": [
-                "De com hem d’actuar per viure bé. Parla de la justícia, de l’amistat i de la mesura. Si algú diu que la portava, li podeu preguntar de què tracta."
+                "De com hem d’actuar per viure bé. La virtut acostuma a ser un punt mitjà entre dos excessos. El valent no és ni covard ni temerari."
               ]
             }
           ],
           "recerca": [
-            "<a class=\"enllac-intern\" href=\"#arxiu/atenes-andrea\">Obre F1 i llegeix el títol →</a>",
-            "<a class=\"enllac-intern\" href=\"#arxiu/metafisica\">Obre F4 i compara els títols →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/atenes-andrea\">Consulta F1 →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/metafisica\">Consulta F4 →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/andrea-neri\">Torna a la declaració d’Andrea →</a>"
           ]
         }
       ],
       "fitxa": [
-        "Els personatges reals",
+        "Els testimonis històrics",
         [
           [
-            "Investigo tres persones reals",
-            "Obre els tres retrats i consulta els apunts. Busca a les fonts l’època de cadascú. Fes una fitxa curta per persona.",
-            "Nom i època → …",
-            "Ofici o funció → …",
-            "Obra o text → …",
-            "Va aportar …",
-            "M’ajuda a entendre …",
-            "Ho he trobat a …"
+            "Relaciono tres figures reals",
+            "Consulta els tres retrats i les fonts del pas 5. Escriu un text de vuit línies que les relacioni. Explica l’època de cadascuna, què va aportar i quin límit té com a testimoni.",
+            "El meu text → …",
+            "Fonts que he fet servir → …"
           ]
         ]
       ]
@@ -659,7 +631,7 @@ const CAS = {
       "num": "04",
       "titol": "Les proves",
       "objecte": "sobre",
-      "objectiu": "Relacionar els quatre torns, la veu i els papers per saber qui era al gabinet.",
+      "objectiu": "Reconstruir els quatre torns a partir de documents que, per separat, no identifiquen ningú.",
       "documents": [
         {
           "id": "p1",
@@ -677,7 +649,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><div class=\"graella caixa\"><table><tr><th scope=\"col\">Volum</th><th scope=\"col\">Autor o tema</th></tr><tr><td>Ètica</td><td>Aristòtil</td></tr><tr><td>Timeu</td><td>Plató</td></tr><tr><td>Llibre de poemes</td><td>Poesia</td></tr><tr><td>Llibre de dret</td><td>Lleis</td></tr></table></div><p>Cada títol entra una sola vegada. Verifiqueu a la pintura quins dos apareixen al centre.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><div class=\"graella caixa\"><table><tr><th scope=\"col\">Títol a la coberta</th><th scope=\"col\">Autor</th><th scope=\"col\">Matèria</th></tr><tr><td>Etica</td><td>Aristòtil</td><td>Filosofia</td></tr><tr><td>Leggi</td><td>Diversos</td><td>Dret</td></tr><tr><td>Rime</td><td>Diversos</td><td>Poesia</td></tr><tr><td>Timeo</td><td>Plató</td><td>Filosofia</td></tr></table></div><p>El catàleg segueix l’ordre alfabètic, no pas l’ordre d’entrada. Els títols són en italià, tal com apareixen a les cobertes.</p></details>"
         },
         {
           "id": "p2",
@@ -695,12 +667,12 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El porter recorda que Paolo va entrar primer.</p><p>Giulia va entrar immediatament abans d’Andrea.</p><p>Marcella va fer l’últim torn.</p><p>Cada persona va portar un sol volum.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El porter no recorda l’ordre complet, però està segur de quatre coses.</p><p>«Paolo va entrar abans que Giulia.»</p><p>«Andrea va entrar abans que Marcella.»</p><p>«Entre la visita de Giulia i la de Marcella només hi va haver una altra persona.»</p><p>«Quan va arribar el torn de Marcella, ja n’havien sortit almenys dos.»</p></details>"
         },
         {
           "id": "p3",
           "codi": "P3",
-          "nom": "Registre de llibres",
+          "nom": "Les notes del professor",
           "tipus": "document",
           "paper": "registre",
           "imatges": [
@@ -708,12 +680,12 @@ const CAS = {
               "src": "imatges/p3.webp",
               "fitxer": "p3.webp",
               "proporcio": "3:2",
-              "alt": "Registre de llibres amb una taca",
-              "peu": "P3 · Registre de llibres",
+              "alt": "Full amb quatre dibuixos petits",
+              "peu": "P3 · Les notes del professor",
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El volum de dret va ser el primer. El de poesia, l’últim.</p><p>L’Ètica va entrar abans que el Timeu.</p><p>Al marge dels dos títols del mig, el professor havia dibuixat les mans dels filòsofs de Rafael. Una taca ha esborrat els dibuixos. Reconstruïu-los amb F1.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Leone dibuixava un símbol per cada volum que rebia, seguint l’ordre d’entrada.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Torn</th><th scope=\"col\">Dibuix</th></tr><tr><td>Primer</td><td>Una balança</td></tr><tr><td>Segon</td><td>Una mà estesa cap endavant</td></tr><tr><td>Tercer</td><td>Un dit que assenyala amunt</td></tr><tr><td>Quart</td><td>Una lira</td></tr></table></div><p>Al peu del full hi diu «Tots quatre són a la sala de Rafael».</p></details>"
         },
         {
           "id": "p4",
@@ -731,7 +703,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>L’ajudant del corredor declara «Vaig sentir el professor dir “No signaràs amb el teu nom el que no has traduït”. Tot seguit va cridar. Jo mateix havia vist entrar el visitant d’aquell torn amb el llibre que a la pintura duu l’home que assenyala amunt. Encara no n’havia sortit».</p><p>El crit coincideix amb l’agressió.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Declaració de l’ajudant del corredor.</p><p>«Vaig sentir el professor dir “No signaràs amb el teu nom el que no has traduït”. Tot seguit va cridar. Vaig pensar que s’enfadava, com sempre, i no hi vaig entrar.»</p><p>«Una estona abans m’havia creuat amb el visitant d’aquell torn. Anava encaputxat i no en vaig veure la cara. A la coberta del llibre que duia hi vaig llegir <b>TIMEO</b>.»</p><p>El crit coincideix amb l’agressió.</p></details>"
         },
         {
           "id": "p5",
@@ -749,7 +721,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Dins hi ha una traducció amb correccions de Giulia, datada sis mesos abans de la candidatura.</p><p>Al final d’un paràgraf hi ha una línia repetida per error.</p><p>La còpia presentada per Andrea repeteix exactament la mateixa línia i incorpora les correccions.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El plec conté una traducció amb correccions al marge, datada sis mesos abans que es convoqués la plaça. La lletra és la de Giulia.</p><p>Al final d’un paràgraf hi ha una línia copiada dues vegades per error.</p><p>L’exemplar que es va presentar a la biblioteca repeteix la mateixa línia i incorpora, ja passades a net, totes les correccions del marge.</p></details>"
         },
         {
           "id": "p6",
@@ -767,12 +739,12 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Pagaré el doble per l’original amb fil verd. Si desapareix, ningú no podrà discutir qui mereix la plaça.»</p><p>La signatura és una inicial, A. La tinta està mig esborrada. És una pista, no una identificació segura.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Pagaré el doble per l’original amb fil verd. Si desapareix, ningú no podrà discutir qui mereix la plaça.»</p><p>La carta va aparèixer entre les pàgines d’un llibre de la botiga de Paolo. La signatura és una sola inicial mig esborrada, que sembla una A.</p></details>"
         },
         {
           "id": "p7",
           "codi": "P7",
-          "nom": "El full de Marcella",
+          "nom": "La bossa de Marcella",
           "tipus": "document",
           "paper": "quadern",
           "imatges": [
@@ -780,64 +752,58 @@ const CAS = {
               "src": "imatges/p7.webp",
               "fitxer": "p7.webp",
               "proporcio": "3:2",
-              "alt": "Llista de materials",
-              "peu": "P7 · El full de Marcella",
+              "alt": "Full plegat i ganivet d’enquadernar",
+              "peu": "P7 · La bossa de Marcella",
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El paper conserva una llista de pells, fils i cola. La mida no coincideix amb la del manuscrit mutilat.</p><p>El full amb el nom de la traductora no ha aparegut.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Els guàrdies hi van trobar un full plegat i un ganivet de tallar pell amb taques fosques. Marcella assegura que són de cola i de tint. No s’ha pogut comprovar.</p><p>El full és una llista de pells, fils i cola. És més petit que els fulls del manuscrit.</p><p>El full amb el nom de la persona que va traduir el text no ha aparegut.</p></details>"
         }
       ],
       "fitxa": [
-        "Tres investigacions",
+        "La investigació",
         [
           [
             "Els quatre torns",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>, <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> i <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a>. Mira les dues figures centrals de <a class=\"enllac-intern\" href=\"#arxiu/atenes-paolo\">F1</a>. Quin llibre portava cada visitant?",
+            "Consulta <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>, <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>, <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> i les pintures del <a class=\"enllac-intern\" href=\"#arxiu\">pas 5</a>. Construeix una taula que relacioni torn, persona, dibuix i llibre. Explica en quin ordre has fet les deduccions i per què no hi ha cap altra combinació possible.",
+            "La meva taula i el meu raonament → …"
+          ],
+          [
+            "El moment del crit",
+            "Relaciona <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a> amb la teva taula. Qui era al gabinet? Quantes proves et calen per passar del títol del llibre al nom d’una persona?",
+            "El meu raonament → …"
+          ],
+          [
+            "Els papers i les falses aparences",
+            "Examina <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>, <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>, <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a> i l’esborrany de les <a class=\"enllac-intern\" href=\"#escena/elements\">anotacions de l’inspector</a>. Hi ha indicis contra més d’una persona. Quins són sòlids i quins no?",
             [
               [
-                "Filòsof",
-                "Posició",
-                "Gest",
-                "Llibre pintat",
-                "Volum del registre"
+                "Indici",
+                "Contra qui apunta?",
+                "És concloent? Per què?"
               ],
               [
-                "El de l’esquerra",
-                "…",
                 "…",
                 "…",
                 "…"
               ],
               [
-                "El de la dreta",
                 "…",
+                "…",
+                "…"
+              ],
+              [
                 "…",
                 "…",
                 "…"
               ]
             ],
-            "1r torn → …, amb …",
-            "2n torn → …, amb …",
-            "3r torn → …, amb …",
-            "4t torn → …, amb …"
-          ],
-          [
-            "La veu",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>. Quin torn va ser?",
-            "L’home que assenyala amunt porta … Per tant, a dins hi havia …"
-          ],
-          [
-            "Els papers",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>, <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a> i <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Rellegeix l’esborrany de les <a class=\"enllac-intern\" href=\"#escena/elements\">anotacions de l’inspector</a>. De qui era la traducció?",
-            "La traducció era de … Ho demostra …",
-            "El missatge del professor era per a …",
-            "La lletra A de P6 no basta perquè …"
+            "De qui era la traducció i a qui anava adreçat l’esborrany? …"
           ],
           [
             "La meva conclusió",
-            "Torna a la taula del pas 2. Afegeix-hi només el que ha canviat. Aquí escriu una sola frase.",
-            "Les proves P…, P… i P… juntes indiquen que …"
+            "Resumeix el raonament complet en tres frases encadenades. Cada frase ha de citar una prova.",
+            "Les meves tres frases → …"
           ]
         ]
       ]
@@ -847,7 +813,7 @@ const CAS = {
       "num": "05",
       "titol": "L’arxiu històric",
       "objecte": "llibre",
-      "objectiu": "Comprovar les versions amb les pintures de Rafael i un text d’Aristòtil.",
+      "objectiu": "Contrastar les versions amb les pintures de Rafael i un text d’Aristòtil.",
       "documents": [
         {
           "id": "atenes-andrea",
@@ -873,14 +839,14 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Andrea?</h2><p>«L’Ètica, em sembla.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/aristotil\">Aristòtil →</a></p><h2>Què hi pots mirar?</h2><p>Amplia les dues figures centrals. Llegeix els títols dels llibres. Qui porta l’Ètica? Com té la mà?</p><p>La pintura diu quin gest va amb l’Ètica. Per saber si Andrea la portava, mira <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> i <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’escola d’Atenes ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en italià. <b>Etica</b> vol dir Ètica i <b>Timeo</b> vol dir Timeu. <b>Dito</b> vol dir dit.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/andrea-neri\">Torna a la declaració d’Andrea →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Andrea?</h2><p>«L’Ètica, em sembla.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/aristotil\">Aristòtil →</a></p><h2>Què hi pots mirar?</h2><p>Analitza la parella central. Com relaciona el pintor el gest, el llibre i el pensament de cada filòsof?</p><p>Quins elements de l’arquitectura dirigeixen la mirada cap a ells?</p><p>La versió d’Andrea és compatible amb les notes del professor?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’escola d’Atenes ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa del museu és en italià. <b>Dito</b> vol dir dit i <b>palmo</b> vol dir palmell.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/andrea-neri\">Torna a la declaració d’Andrea →</a></p></div>"
         },
         {
           "id": "metafisica",
           "nom": "Andrea Neri · F4 Aristòtil. Metafísica, I, 1",
           "tipus": "document",
           "paper": "antic",
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Andrea?</h2><p>«És un llibre d’Aristòtil. Busqueu-lo a la pintura de Rafael.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/aristotil\">Aristòtil →</a></p><h2>Què hi pots mirar?</h2><p><em lang=\"en\">«ALL men by nature desire to know.»</em><br>«Tots els éssers humans desitgen saber per naturalesa.»</p><p>Llegeix les frases següents. Quin sentit del cos diu Aristòtil que ens ajuda més a conèixer?</p><p>És aquest el llibre que veus pintat? Justifica-ho amb la imatge de <a class=\"enllac-intern\" href=\"#arxiu/atenes-andrea\">F1</a>.</p><p>És un text antic traduït a l’anglès modern per W. D. Ross.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://classics.mit.edu/Aristotle/metaphysics.1.i.html\" target=\"_blank\" rel=\"noopener noreferrer\">Aristòtil | Metafísica, I, 1 (en anglès) ↗</a><details><summary>Necessites ajuda?</summary><p><b>Senses</b> vol dir sentits i <b>sight</b> vol dir vista. La Metafísica i l’Ètica són dos llibres diferents.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/andrea-neri\">Torna a la declaració d’Andrea →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Andrea?</h2><p>«L’Ètica és un llibre d’Aristòtil.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/aristotil\">Aristòtil →</a></p><h2>Què hi pots mirar?</h2><p><em lang=\"en\">«ALL men by nature desire to know.»</em><br>«Tots els éssers humans desitgen saber per naturalesa.»</p><p>Llegeix el començament del text. Quin sentit posa Aristòtil per davant dels altres i per què?</p><p>Relaciona aquesta idea amb el gest que li va donar Rafael. És aquest el llibre que porta a la pintura?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://classics.mit.edu/Aristotle/metaphysics.1.i.html\" target=\"_blank\" rel=\"noopener noreferrer\">Aristòtil | Metafísica, I, 1 (en anglès) ↗</a><details><summary>Necessites ajuda?</summary><p>És un text antic traduït a l’anglès modern per W. D. Ross. <b>Senses</b> vol dir sentits i <b>sight</b> vol dir vista.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/andrea-neri\">Torna a la declaració d’Andrea →</a></p></div>"
         },
         {
           "id": "atenes-giulia",
@@ -906,7 +872,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Giulia?</h2><p>«Deia que el meu llibre era el de la mà estesa.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/rafael\">Rafael Sanzio →</a></p><h2>Què hi pots mirar?</h2><p>Busca quina de les dues figures té el palmell estès cap endavant. Llegeix el títol del seu llibre.</p><p>Torna a llegir l’esborrany de les <a class=\"enllac-intern\" href=\"#escena/elements\">anotacions de l’inspector</a>. A qui s’adreçava?</p><p>El fresc ajuda a llegir el missatge. No demostra qui va fer la traducció. Per a això, mira <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’escola d’Atenes ↗</a><details><summary>Necessites ajuda?</summary><p>El <b>palmell</b> és la part de dins de la mà. Busca’l a la figura més jove i a la de la barba blanca.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/giulia-conti\">Torna a la declaració de Giulia →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Giulia?</h2><p>«Deia que el meu llibre era el de la mà estesa.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/rafael\">Rafael Sanzio →</a></p><h2>Què hi pots mirar?</h2><p>Identifica la figura a què es refereix Giulia. Quin títol llegeixes a la tapa?</p><p>Torna a l’esborrany de les <a class=\"enllac-intern\" href=\"#escena/elements\">anotacions de l’inspector</a>. Què hi diu Leone sense escriure cap nom?</p><p>Què pot demostrar una pintura sobre l’autoria d’una traducció?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’escola d’Atenes ↗</a><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/giulia-conti\">Torna a la declaració de Giulia →</a></p></div>"
         },
         {
           "id": "atenes-paolo",
@@ -932,11 +898,11 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Paolo?</h2><p>«Una era la de Plató, amb el dit amunt.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/plato\">Plató →</a></p><h2>Què hi pots mirar?</h2><p>Busca la figura que assenyala amunt. Llegeix el títol del llibre. En quin lloc del registre de <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> surt?</p><p>Busca un tercer pensador que es reconegui per una acció o per un objecte. Per exemple, algú que dibuixa o algú estirat a l’escala.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’escola d’Atenes ↗</a><details><summary>Necessites ajuda?</summary><p>A la fitxa busca <b>Euclide</b> (Euclides), <b>Diogene</b> (Diògenes) i <b>Pitagora</b> (Pitàgores).</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/paolo-rosi\">Torna a la declaració de Paolo →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Paolo?</h2><p>«El del dit que assenyala amunt no era el meu.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/plato\">Plató →</a></p><h2>Què hi pots mirar?</h2><p>Comprova si la frase de Paolo és compatible amb els documents del pas 4.</p><p>Tria un altre pensador de la pintura que es reconegui per una acció o per un objecte. Quina idea representa?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’escola d’Atenes ↗</a><details><summary>Necessites ajuda?</summary><p>A la fitxa, <b>Euclide</b> és Euclides, <b>Diogene</b> és Diògenes i <b>Pitagora</b> és Pitàgores.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/paolo-rosi\">Torna a la declaració de Paolo →</a></p></div>"
         },
         {
           "id": "sala",
-          "nom": "Marcella Vico · F2 i F3 Dues parets de la mateixa sala",
+          "nom": "Marcella Vico · F2 i F3 Les altres parets de la sala",
           "autor": "Rafael",
           "tipus": "obra",
           "paper": "antic",
@@ -958,21 +924,21 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Marcella?</h2><p>«Els meus versos no surten al mig de la pintura.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/rafael\">Rafael Sanzio →</a></p><h2>Què hi pots mirar?</h2><p>La Disputa del Sagrament és a la paret del davant de L’escola d’Atenes. Què hi ha al centre? Qui és a dalt i qui és a baix?</p><p>Compara el centre de les dues pintures. En una hi ha dos llibres. I a l’altra?</p><p>Busca per a què servia la sala i entre quins anys es va pintar.</p><p>Aquestes fonts només aporten context. Per saber què portava Marcella, mira <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a> i <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/disputa-del-ss--sacramento.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Disputa del Sagrament ↗</a><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’Estança de la Signatura ↗</a><details><summary>Necessites ajuda?</summary><p><b>Altare</b> vol dir altar i <b>biblioteca</b> vol dir biblioteca. El <b>Santíssim Sagrament</b> és el pa consagrat de la missa. Aquí «disputa» vol dir conversa o debat.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/marcella-vico\">Torna a la declaració de Marcella →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Marcella?</h2><p>«Els meus versos no surten al mig de la pintura dels filòsofs.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/rafael\">Rafael Sanzio →</a></p><h2>Què hi pots mirar?</h2><p>Investiga quines quatre parts del saber representa la sala i en quina paret és cadascuna. Quins objectes les identifiquen?</p><p>Compara la composició de la Disputa del Sagrament amb la de L’escola d’Atenes. Què ocupa el centre de cadascuna?</p><p>Per què un papa voldria veure juntes la raó i la fe a la seva biblioteca?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/disputa-del-ss--sacramento.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Disputa del Sagrament ↗</a><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’Estança de la Signatura ↗</a><details><summary>Necessites ajuda?</summary><p>La <b>Disputa</b> és un debat, no una baralla. El Santíssim Sagrament és el pa consagrat de la missa.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/marcella-vico\">Torna a la declaració de Marcella →</a></p></div>"
         }
       ],
       "fitxa": [
-        "Comprovació de les quatre versions",
+        "Contrast de les quatre versions",
         [
           [
-            "Comprovo les versions",
-            "Obre les entrades de cada sospitós. Al final tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Que un lloc existeixi no prova que la persona hi fos.",
+            "Contrasto les versions",
+            "Consulta les fonts de cada sospitós. Valora cada versió i explica també què no pot demostrar la font.",
             [
               [
                 "Sospitós",
-                "Obra o font",
-                "Què hem descobert?",
-                "És possible la seva versió?"
+                "Font i dada concreta",
+                "Valoració raonada",
+                "Què no demostra?"
               ],
               [
                 "Andrea",
@@ -999,6 +965,11 @@ const CAS = {
                 "…"
               ]
             ]
+          ],
+          [
+            "Interpreto la sala",
+            "Relaciona l’Estança de la Signatura amb una idea del Renaixement que hagis treballat a classe. Fes servir dues pintures i una frase d’Aristòtil.",
+            "El meu text → …"
           ]
         ]
       ]
@@ -1018,14 +989,14 @@ const CAS = {
           "numerada": true,
           "elements": [
             "<strong>Identifiqueu el cas.</strong> Número, títol, noms de la parella, ciutat i any. Resumiu el crim en una frase.",
-            "<strong>Situeu la ciutat.</strong> Mostreu Roma en un mapa. Qui hi manava el 1512? Com feia servir les pintures del palau?",
-            "<strong>Ensenyeu el lloc.</strong> Mostreu l’Estança de la Signatura. Per a què servia? Què inventa el joc?",
-            "<strong>Presenteu tres figures reals.</strong> Rafael, Plató i Aristòtil. Digueu qui era del segle XVI i qui de l’antiga Grècia. Què els relaciona?",
-            "<strong>Obra A · L’escola d’Atenes.</strong> Parla un membre de la parella. Relaciona cada mà amb un llibre. Situa els dos volums al registre.",
-            "<strong>Obra B · Disputa del Sagrament.</strong> Parla l’altre membre. Marca el centre de la pintura. Per què conviuen la filosofia i la religió en aquesta sala?",
-            "<strong>Font escrita · Metafísica.</strong> Llegiu la frase. És el llibre que porta Aristòtil a la pintura? Justifiqueu-ho amb la imatge.",
-            "<strong>Comproveu una coartada.</strong> Què diu un sospitós? Contrasteu-ho amb la pintura i el registre. Què podeu confirmar i què és una deducció?",
-            "<strong>Defenseu l’acusació.</strong> Mostreu els quatre torns amb el llibre de cadascú. Qui era a dins quan el professor va cridar? Relacioneu mòbil, oportunitat i dues proves numerades. Descarteu una alternativa. Digueu en una frase quina prova us ha fet canviar o mantenir la primera hipòtesi.",
+            "<strong>Situeu la ciutat.</strong> Mostreu Roma en un mapa. Expliqueu com Juli II feia servir l’art per reforçar el seu poder.",
+            "<strong>Ensenyeu el lloc.</strong> Mostreu l’Estança de la Signatura. Expliqueu-ne la funció i el programa. Distingiu el que és real del que inventa el joc.",
+            "<strong>Presenteu tres figures reals.</strong> Rafael, Plató i Aristòtil. Expliqueu què separa els dos filòsofs i per què interessaven al segle XVI.",
+            "<strong>Obra A · L’escola d’Atenes.</strong> Parla un membre de la parella. Relaciona els gestos i els llibres amb el pensament de cada filòsof. Comenta la perspectiva.",
+            "<strong>Obra B · Disputa del Sagrament.</strong> Parla l’altre membre. Compara’n la composició i el sentit amb l’obra A.",
+            "<strong>Font escrita · Metafísica.</strong> Comenteu la frase d’Aristòtil i relacioneu-la amb la pintura. Què no demostra?",
+            "<strong>Comproveu una coartada.</strong> Contrasteu una declaració amb una pintura i un document. Separeu el que confirmeu del que deduïu.",
+            "<strong>Defenseu l’acusació.</strong> Mostreu com heu reconstruït els quatre torns. Expliqueu els indicis que apuntaven a una altra persona i per què no són concloents. Relacioneu mòbil, oportunitat i dues proves numerades. Descarteu una alternativa. Digueu en una frase quina prova us ha fet canviar o mantenir la primera hipòtesi.",
             "<strong>Acrediteu les fonts.</strong> Indiqueu autor o institució, títol i enllaç de cada imatge i text. Separeu les fonts reals de les proves inventades. Deixeu-ho en pantalla."
           ],
           "nota": "Canva de 4 minuts. Dediqueu 3 minuts als punts 1–7 i 1 minut als punts 8–9. Cadascú explica una obra amb títol, autoria, data, lloc, tècnica i un detall marcat. Les fitxes dels sospitosos es queden a la llibreta. Lliureu el Canva per Classroom."
@@ -1036,25 +1007,25 @@ const CAS = {
         [
           [
             "Escric la meva acusació",
-            "Primer treballa individualment. Revisa les taules i les proves abans de parlar amb la parella.",
-            "Acuso … perquè …",
-            "Va tenir l’oportunitat de fer-ho quan …",
-            "La prova P… demostra …",
-            "La prova P… hi està relacionada perquè …",
-            "He descartat … perquè …"
+            "Treballa individualment. Escriu una argumentació de deu a dotze línies. Ha d’incloure el mòbil, l’oportunitat, almenys tres proves relacionades i el motiu pel qual descartes els altres tres sospitosos.",
+            "La meva argumentació → …"
           ],
           [
-            "Reviso la meva primera hipòtesi",
-            "Rellegeix el pas 1, apartat 03. Compara’l amb la teva acusació sense esborrar la primera versió.",
-            "Al principi pensava que …",
-            "Ara mantinc o canvio la meva explicació perquè la prova P… mostra que …"
+            "Em poso al lloc de la defensa",
+            "Quin és el punt més feble de la teva acusació? Escriu l’objecció i la teva resposta.",
+            "La defensa podria dir que …",
+            "Jo respondria que …"
+          ],
+          [
+            "Reviso les meves hipòtesis",
+            "Rellegeix el pas 1, apartat 03, sense esborrar-lo. Què t’ha fet canviar o mantenir l’explicació?",
+            "Ara penso que … perquè …"
           ],
           [
             "Preparo la meva intervenció",
-            "Ara compareu les conclusions i repartiu-vos les dues obres.",
+            "Compareu les argumentacions, trieu la més sòlida i repartiu-vos les dues obres.",
             "Jo explicaré …",
-            "A la imatge assenyalaré …",
-            "Això ens ajuda a entendre el cas perquè …"
+            "El detall que assenyalaré és … perquè …"
           ]
         ],
         "Obriu el guió del judici i feu un sol Canva de 10 diapositives per parella. Incloeu les tres figures reals, les dues obres amb detalls marcats i la frase de la Metafísica. Cadascú explica una obra. Assageu 4 minuts i lliureu el Canva a Classroom."

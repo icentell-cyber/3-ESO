@@ -38,7 +38,7 @@ const CAS = {
     ],
     [
       "Lloc del crim",
-      "Dipòsit de les obres de la nova basílica de Sant Pere"
+      "Un magatzem de les obres de Sant Pere"
     ]
   ],
   "carpetes": [
@@ -55,7 +55,7 @@ const CAS = {
           "tipus": "document",
           "paper": "mecanografiat",
           "portada": "instruccions",
-          "text": "<div class=\"acta\"><p>Roma · 29 de juny de 1510</p><h2>Què ha passat?</h2><p>És el dia de sant Pere. Dos compradors han anat a recollir la mateixa relíquia. Tots dos han pagat per tenir-la en exclusiva. Quan han entrat al dipòsit han trobat Gaspare mort d’un cop.</p><h2>Què hi havia?</h2><p>El reliquiari era obert i buit. Un reliquiari és la capsa on es guarda una relíquia. Al coixí només quedava una etiqueta amb dues claus dibuixades.</p><h2>Què va veure l’escrivent?</h2><p>Mirava des d’una reixeta. Va veure una sola persona colpejar Gaspare i sortir per la porta interior. No li va veure la cara. Va veure el darrere de l’estoig que duia al cinturó.</p><h2>Què donem per segur?</h2><p>Només els quatre citats podien entrar a la cambra. Cadascú duia el seu estoig fixat al cinturó. Els precintes estaven intactes quan els guàrdies els van aturar. Un precinte és un segell que es trenca si s’obre.</p><span>Investigació oberta</span></div>"
+          "text": "<div class=\"acta\"><p>Roma · 29 de juny de 1510</p><h2>Què ha passat?</h2><p>Dues persones han anat a buscar la mateixa relíquia. Totes dues l’havien pagada. Quan han entrat a la cambra, Gaspare era mort. Algú li havia donat un cop.</p><h2>Què hi havia?</h2><p>La capsa de la relíquia era oberta i buida. A dins només quedava una etiqueta amb dues claus dibuixades.</p><h2>Qui va ser?</h2><p>L’escrivent va veure com una sola persona donava el cop i sortia. No li va veure la cara. Va veure l’estoig que duia al cinturó. Un estoig és una capsa petita per guardar papers.</p><h2>Què donem per segur?</h2><p>Només quatre persones podien entrar a la cambra. Cadascuna duia el seu estoig. Ningú no se’l va canviar.</p><span>Investigació oberta</span></div>"
         },
         {
           "id": "victima",
@@ -89,8 +89,8 @@ const CAS = {
             ]
           ],
           "text": [
-            "Una relíquia és una part del cos o un objecte d’un sant. La gent hi anava a resar i hi deixava donatius. Per això n’hi havia que en venien de falses.",
-            "Gaspare deia que tenia un fragment del crani de sant Pere. Explicava que venia d’un monestir de l’Empordà, en una muntanya des d’on es veu el mar."
+            "Una relíquia és una part del cos o un objecte d’un sant. La gent hi anava a resar i hi deixava diners.",
+            "Gaspare deia que tenia un tros del cap de sant Pere. Deia que venia d’un monestir de l’Empordà, Sant Pere de Rodes."
           ]
         },
         {
@@ -109,9 +109,8 @@ const CAS = {
             }
           ],
           "text": [
-            "El dipòsit té una sala de recepció i una cambra interior. Una sola porta les uneix.",
-            "El 1510 les obres de la nova basílica ja havien començat. Encara no hi havia ni la cúpula ni la plaça que es veuen avui.",
-            "El dipòsit és inventat. Les obres de Sant Pere són reals."
+            "El magatzem té una sala per rebre la gent i una cambra a dins. Una sola porta les uneix.",
+            "El magatzem és inventat. Les obres de Sant Pere són reals. El 1510 tot just havien començat."
           ]
         },
         {
@@ -120,7 +119,7 @@ const CAS = {
           "tipus": "document",
           "paper": "inspector",
           "portada": "elements",
-          "text": "<p class=\"dia\">Roma, 29 de juny de 1510</p><p>Dos compradors afirmen que havien pagat per tenir l’exclusiva. Tots dos m’han ensenyat un rebut.</p><p>El reliquiari era buit. Al coixí hi havia una etiqueta amb dues claus.</p><p>Un frare m’ha parlat d’un monestir de l’Empordà i d’una llegenda molt antiga. He d’escoltar-lo amb calma.</p><p class=\"marge\"><s>Han robat el cap de sant Pere.</s><br>Rectifico. Falta el que hi havia dins la capsa. Ningú no m’ha demostrat què era.</p>"
+          "text": "<p class=\"dia\">Roma, 29 de juny de 1510</p><p>Hi ha dos compradors per a una sola relíquia. Tots dos tenen un rebut.</p><p>La capsa és buida.</p><p>Un frare m’ha explicat una llegenda molt antiga.</p><p class=\"marge\"><s>Han robat el cap de sant Pere.</s><br>Rectifico. Falta el que hi havia a la capsa. No sé què era.</p>"
         }
       ],
       "fitxa": [
@@ -128,16 +127,14 @@ const CAS = {
         [
           [
             "Identifico el cas",
-            "Llegeix l’informe i la fitxa de la víctima. Si falta alguna dada, escriu «pendent de confirmar».",
-            "Ciutat i data → …",
-            "Lloc exacte → …",
-            "Nom i edat de la víctima → …",
-            "La seva feina era …",
+            "Llegeix l’informe i la fitxa de la víctima. Copia les frases i completa-les.",
+            "El crim va passar a … el dia …",
+            "La víctima és … Treballava de …",
             "Va morir perquè …"
           ],
           [
             "Observo l’escena del crim",
-            "Amplia la reconstrucció. Copia la taula amb tres files. Escriu primer què veus i després què creus que vol dir.",
+            "Mira la foto. La primera fila ja està feta. Fes igual les altres dues.",
             [
               [
                 "Número",
@@ -145,9 +142,9 @@ const CAS = {
                 "Què em fa pensar?"
               ],
               [
-                "1 · Reliquiari",
-                "…",
-                "…"
+                "1 · Capsa",
+                "És oberta i buida",
+                "Algú s’ha endut el que hi havia"
               ],
               [
                 "2 · Etiqueta",
@@ -162,10 +159,10 @@ const CAS = {
             ]
           ],
           [
-            "Formulo la meva primera hipòtesi",
-            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista i completa les dues frases. Encara no cal acusar ningú. Guarda la teva explicació per al judici.",
-            "Crec que …",
-            "Ho penso perquè …"
+            "Què en penso, de moment?",
+            "Tria una pista. Encara no has d’acusar ningú.",
+            "La pista que trio és …",
+            "Em fa pensar que …"
           ]
         ]
       ]
@@ -176,7 +173,7 @@ const CAS = {
       "titol": "Els sospitosos",
       "objecte": "fitxes",
       "objectiu": "Descobrir quin motiu tenia cadascú i on diu que era.",
-      "avis": "Una coartada és el que explica una persona per demostrar que era en un altre lloc a l’hora del crim. Per exemple, «Aquella tarda era al mercat amb la meva cosina». Sempre s’ha de comprovar.",
+      "avis": "El mòbil és el motiu. La coartada és on diu que era una persona a l’hora del crim. Per exemple, «Aquella tarda era al mercat». Sempre s’ha de comprovar.",
       "documents": [
         {
           "id": "fra-tomas",
@@ -201,7 +198,7 @@ const CAS = {
             ],
             [
               "Relació amb la víctima",
-              "Pelegrí empordanès. Un pelegrí viatja per fe a un lloc sagrat"
+              "Frare de l’Empordà. Havia vingut a Roma a resar"
             ],
             [
               "Possible mòbil",
@@ -209,32 +206,26 @@ const CAS = {
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">No diu on era. Diu què sap de la llegenda</span>"
+              "<span class=\"coartada\">No diu on era</span>"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Has vist la relíquia a Rodes?",
+              "pregunta": "Per què estaves enfadat amb Gaspare?",
               "resposta": [
-                "Hi he sentit explicar la història moltes vegades. Veure-la amb els meus ulls és una altra cosa."
+                "Feia servir el nom del meu monestir per guanyar diners."
               ]
             },
             {
-              "pregunta": "Per què vas amenaçar el mercader?",
+              "pregunta": "Has vist mai la relíquia?",
               "resposta": [
-                "Feia servir el nom del meu monestir per guanyar diners. Vaig dir que li faria empassar el certificat."
+                "No. N’he sentit explicar la història moltes vegades. Veure-la és una altra cosa."
               ]
             },
             {
-              "pregunta": "Què duies a l’estoig?",
+              "pregunta": "Què podem mirar per comprovar-ho?",
               "resposta": [
-                "Una còpia del relat que vaig dictar a un escrivent."
-              ]
-            },
-            {
-              "pregunta": "Com podem comprovar el que dius?",
-              "resposta": [
-                "Ho he sentit explicar. Llegiu què diu l’Evangeli de l’apòstol Pere i què diu la llegenda de Sant Pere de Rodes. No són el mateix."
+                "Llegiu la llegenda de Sant Pere de Rodes. I pregunteu per l’apòstol Pere."
               ]
             }
           ]
@@ -262,7 +253,7 @@ const CAS = {
             ],
             [
               "Relació amb la víctima",
-              "Sòcia del mercader"
+              "Sòcia de Gaspare"
             ],
             [
               "Possible mòbil",
@@ -270,32 +261,26 @@ const CAS = {
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">No diu on era. Diu que al matí va veure l’estoig del pelegrí</span>"
+              "<span class=\"coartada\">No diu on era</span>"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Sabies que hi havia dos compradors?",
+              "pregunta": "Per què estaves enfadada amb Gaspare?",
               "resposta": [
-                "Jo havia negociat la primera venda. Quan vaig veure el segon rebut, vaig entendre per què Gaspare havia reservat un sol lloc al vaixell."
+                "Em va prometre la meitat dels diners. Després vaig saber que marxava sol en un vaixell."
               ]
             },
             {
-              "pregunta": "I els diners?",
+              "pregunta": "Com és el teu estoig?",
               "resposta": [
-                "Em va prometre la meitat. Jo havia avançat el cost del viatge."
+                "Per davant és igual que el del frare. Qualsevol podia confondre’ns."
               ]
             },
             {
-              "pregunta": "Quan vas veure l’estoig del pelegrí?",
+              "pregunta": "Què podem mirar per comprovar-ho?",
               "resposta": [
-                "Al matí. Teníem el mateix dibuix a la cara del davant. Qualsevol podia confondre’ns."
-              ]
-            },
-            {
-              "pregunta": "Com podem comprovar el que dius?",
-              "resposta": [
-                "El meu estoig i el del pelegrí s’assemblaven per davant. Busqueu el dibuix a la pintura de Perugino. El del darrere el va fer algú que coneixia la medalla de Caradosso."
+                "Busqueu el dibuix del davant a la pintura de Perugino."
               ]
             }
           ]
@@ -327,7 +312,7 @@ const CAS = {
             ],
             [
               "Possible mòbil",
-              "Havia pagat per una exclusiva falsa"
+              "Havia pagat per una relíquia venuda dues vegades"
             ],
             [
               "Coartada",
@@ -336,27 +321,21 @@ const CAS = {
           ],
           "interrogatori": [
             {
-              "pregunta": "Per què pagar tant per un fragment?",
+              "pregunta": "Per què estaves enfadat amb Gaspare?",
               "resposta": [
-                "Una relíquia famosa atrauria pelegrins a la capella de la família. I sí, també donatius."
-              ]
-            },
-            {
-              "pregunta": "Què vas fer quan vas veure el segon contracte?",
-              "resposta": [
-                "Vaig exigir que em tornessin els diners. Vaig trencar una cadira."
+                "Em va vendre la relíquia i després la va vendre a una altra persona. Vaig trencar una cadira."
               ]
             },
             {
               "pregunta": "Vas entrar a la cambra?",
               "resposta": [
-                "Quan hi vam arribar tots dos, Gaspare ja era mort."
+                "Hi vaig entrar amb Rosa. Gaspare ja era mort."
               ]
             },
             {
-              "pregunta": "Com podem comprovar el que dius?",
+              "pregunta": "Què podem mirar per comprovar-ho?",
               "resposta": [
-                "Mireu el meu estoig. Al darrere hi ha la nova basílica, com a la medalla que va fer Caradosso."
+                "Mireu el darrere del meu estoig. Hi ha el mateix edifici que a la medalla de Caradosso."
               ]
             }
           ]
@@ -384,7 +363,7 @@ const CAS = {
             ],
             [
               "Relació amb la víctima",
-              "Orfebre i segona compradora. Una orfebre treballa els metalls preciosos"
+              "Segona compradora. Feia objectes d’or i de plata"
             ],
             [
               "Possible mòbil",
@@ -392,32 +371,26 @@ const CAS = {
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">No diu on era. Admet que tenia una còpia de la clau</span>"
+              "<span class=\"coartada\">Diu que va arribar amb Matteo. Tenia una còpia de la clau</span>"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Per què t’interessava l’objecte?",
+              "pregunta": "Per què estaves enfadada amb Gaspare?",
               "resposta": [
-                "Jo mateixa havia fabricat el reliquiari. Havia venut la capsa, no el contingut."
-              ]
-            },
-            {
-              "pregunta": "Per què el volies recuperar?",
-              "resposta": [
-                "Gaspare copiava el meu punxó en estoigs de llautó. Havia de recuperar l’original abans que m’arruïnés. El punxó és la marca que identifica qui ha fet una peça."
+                "Copiava la meva marca en objectes falsos. Em podia arruïnar."
               ]
             },
             {
               "pregunta": "Què vas amagar als guàrdies?",
               "resposta": [
-                "Una còpia de la clau. No calia fer saltar el pany."
+                "Que tenia una còpia de la clau. Tenir una clau no vol dir haver entrat."
               ]
             },
             {
-              "pregunta": "Com podem comprovar el que dius?",
+              "pregunta": "Què podem mirar per comprovar-ho?",
               "resposta": [
-                "Tenir una clau no vol dir haver entrat. Mireu el darrere del meu estoig. El vaig copiar del fons d’una pintura de Perugino."
+                "Mireu el darrere del meu estoig. El vaig copiar del fons d’una pintura de Perugino."
               ]
             }
           ]
@@ -428,35 +401,30 @@ const CAS = {
         [
           [
             "Comparo les declaracions",
-            "Obre els quatre retrats. Clica les quatre preguntes. Busca què va passar, on era i com es pot comprovar. El mòbil és el motiu. Deixa espai per afegir-hi pistes.",
+            "Obre els quatre retrats i clica les preguntes. La primera fila ja està feta. Completa les altres tres.",
             [
               [
                 "Nom",
-                "Quin problema tenia amb la víctima?",
-                "On diu que era?",
-                "Quin detall puc comprovar?"
+                "Per què estava enfadat amb la víctima?",
+                "Què diu que podem mirar?"
               ],
               [
                 "Fra Tomàs",
-                "…",
-                "…",
-                "…"
+                "Gaspare feia servir el nom del seu monestir per guanyar diners",
+                "La llegenda de Sant Pere de Rodes"
               ],
               [
                 "Aurelia",
-                "…",
                 "…",
                 "…"
               ],
               [
                 "Matteo",
                 "…",
-                "…",
                 "…"
               ],
               [
                 "Rosa",
-                "…",
                 "…",
                 "…"
               ]
@@ -471,7 +439,7 @@ const CAS = {
       "titol": "Els testimonis històrics",
       "objecte": "retrats",
       "objectiu": "Saber qui ens pot ajudar a comprovar les declaracions.",
-      "avis": "Aquesta figura és real o de la tradició cristiana. L’entrevista és una recreació amb finalitat educativa. No va veure el crim.",
+      "avis": "Aquesta figura és real o de la tradició cristiana. L’entrevista és inventada per aprendre. No va veure el crim.",
       "documents": [
         {
           "id": "pere",
@@ -492,39 +460,32 @@ const CAS = {
             ],
             [
               "Ens hi envia…",
-              "Fra Tomàs <span class=\"cita\">«Llegiu què diu l’Evangeli de l’apòstol Pere i què diu la llegenda de Sant Pere de Rodes.»</span>"
+              "Fra Tomàs <span class=\"cita\">«I pregunteu per l’apòstol Pere.»</span>"
             ],
             [
               "Volem comprovar…",
-              "Què diuen els textos sobre Pere i sobre el seu cap"
+              "Què diuen els textos sobre Pere"
             ]
           ],
           "text": [
-            "Va ser un dels dotze apòstols de Jesús, al segle I. Els apòstols eren els seus deixebles més propers. Aquí no parla com a testimoni. Les respostes surten de dos textos, l’Evangeli de Mateu i una llegenda medieval."
+            "Era un dels dotze amics més propers de Jesús. Va viure al segle I. Les respostes surten de textos antics."
           ],
           "interrogatori": [
             {
-              "pregunta": "Què diu l’Evangeli de Mateu?",
+              "pregunta": "Què explica la llegenda de Rodes?",
               "resposta": [
-                "Explica que Jesús dona a Pere un paper important a l’Església. Fa servir la imatge d’una pedra i d’uns objectes que obren i tanquen. No parla de les seves restes."
+                "Que uns monjos van portar el meu cap de Roma a l’Empordà, amb vaixell."
               ]
             },
             {
-              "pregunta": "Què diu la llegenda de Rodes?",
+              "pregunta": "Això demostra que el cap era a Rodes?",
               "resposta": [
-                "Que un papa va fer treure de Roma unes relíquies perquè no les robessin. Entre elles hi havia el cap i el braç dret de Pere. Tres religiosos les van portar per mar fins a prop del cap de Creus."
-              ]
-            },
-            {
-              "pregunta": "La llegenda demostra que el cap era a Rodes?",
-              "resposta": [
-                "No. Demostra que la gent ho explicava. Una llegenda és un relat que passa de boca en boca. Per saber què va passar calen documents de l’època i saber per quines mans va passar l’objecte."
+                "No. Una llegenda és una història que la gent explica. Per demostrar-ho calen documents."
               ]
             }
           ],
           "recerca": [
-            "<a class=\"enllac-intern\" href=\"#arxiu/mateu\">Obre F4 i llegeix els versos →</a>",
-            "<a class=\"enllac-intern\" href=\"#arxiu/llegenda\">Obre F5 i F6 i llegeix la llegenda →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/llegenda\">Llegeix la llegenda →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/fra-tomas\">Torna a la declaració de Fra Tomàs →</a>"
           ]
         },
@@ -547,40 +508,32 @@ const CAS = {
             ],
             [
               "Ens hi envia…",
-              "Aurelia Costa <span class=\"cita\">«El del darrere el va fer algú que coneixia la medalla de Caradosso.»</span><br>Matteo Orsini <span class=\"cita\">«Al darrere hi ha la nova basílica, com a la medalla que va fer Caradosso.»</span>"
+              "Matteo Orsini <span class=\"cita\">«Hi ha el mateix edifici que a la medalla de Caradosso.»</span>"
             ],
             [
               "Volem comprovar…",
-              "Com és l’edifici de la medalla i si ja existia el 1510"
+              "Com és l’edifici de la medalla"
             ]
           ],
           "text": [
-            "És orfebre i medallista. Va fer la medalla que recorda l’inici de les obres de Sant Pere. El projecte de l’edifici no és seu, és de l’arquitecte Bramante. No ha fet els estoigs d’aquest cas."
+            "Feia medalles. Va fer la que recorda l’inici de les obres de la nova basílica de Sant Pere. Va viure entre els segles XV i XVI."
           ],
           "interrogatori": [
             {
-              "pregunta": "Què hi ha al revers de la medalla?",
+              "pregunta": "Quin edifici hi ha a la medalla?",
               "resposta": [
-                "El revers és la cara del darrere. Hi ha la nova basílica tal com l’havien pensat. Mireu què té al mig i què té a cada costat, i dibuixeu-ne la silueta."
+                "La nova basílica de Sant Pere, tal com la volien fer. Mireu què té a cada costat."
               ]
             },
             {
-              "pregunta": "Aquell edifici ja estava construït?",
+              "pregunta": "Aquell edifici ja existia el 1510?",
               "resposta": [
-                "No. La primera pedra es va posar el 1506. Vam posar medalles com aquesta sota terra. La medalla ensenya un projecte, com un anunci del que es volia fer."
-              ]
-            },
-            {
-              "pregunta": "La basílica d’avui és igual?",
-              "resposta": [
-                "No. Hi van treballar molts arquitectes durant més de cent anys i van canviar el projecte. Per això no podeu fer servir la medalla com si fos una fotografia."
+                "No. Les obres van començar el 1506. La medalla ensenya un projecte, una cosa que encara s’ha de fer."
               ]
             }
           ],
           "recerca": [
-            "<a class=\"enllac-intern\" href=\"#arxiu/medalla-aurelia\">Obre F2 i dibuixa la silueta →</a>",
-            "<a class=\"enllac-intern\" href=\"#arxiu/basilica\">Obre F1 i mira les dates de les obres →</a>",
-            "<a class=\"enllac-intern\" href=\"#sospitosos/aurelia-costa\">Torna a la declaració d’Aurelia →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/medalla-aurelia\">Mira la medalla →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/matteo-orsini\">Torna a la declaració de Matteo →</a>"
           ]
         },
@@ -603,56 +556,70 @@ const CAS = {
             ],
             [
               "Ens hi envia…",
-              "Aurelia Costa <span class=\"cita\">«Busqueu el dibuix a la pintura de Perugino.»</span><br>Rosa Vitale <span class=\"cita\">«El vaig copiar del fons d’una pintura de Perugino.»</span>"
+              "Aurelia Costa <span class=\"cita\">«Busqueu el dibuix del davant a la pintura de Perugino.»</span><br>Rosa Vitale <span class=\"cita\">«El vaig copiar del fons d’una pintura de Perugino.»</span>"
             ],
             [
               "Volem comprovar…",
-              "Quin objecte hi ha al primer pla i quins edificis hi ha al fons"
+              "Què hi ha al davant i al fons de la pintura"
             ]
           ],
           "text": [
-            "És pintor. Va pintar una de les parets de la Capella Sixtina més de vint-i-cinc anys abans d’aquest cas. Coneix cada edifici i cada figura de l’escena. No sap res dels estoigs."
+            "Era pintor. Va pintar una paret de la Capella Sixtina cap al 1481. Va viure entre els segles XV i XVI."
           ],
           "interrogatori": [
             {
-              "pregunta": "Què passa al primer pla?",
+              "pregunta": "Què passa al davant de la pintura?",
               "resposta": [
-                "Jesús dona un objecte a Pere, que està agenollat. És un símbol. Un símbol és una cosa que en representa una altra. Mireu què li dona."
+                "Jesús dona un objecte a Pere, que està agenollat. Mireu què és."
               ]
             },
             {
               "pregunta": "Què hi ha al fons?",
               "resposta": [
-                "Una plaça molt gran amb un edifici al mig. Als costats hi ha dues construccions més, separades. Són de l’estil de l’antiga Roma. Dibuixeu les tres siluetes."
-              ]
-            },
-            {
-              "pregunta": "L’edifici del fons és la nova basílica de Sant Pere?",
-              "resposta": [
-                "No. Quan vaig pintar la paret les obres encara no havien començat. És un temple imaginat, com els arquitectes d’ara somien que era Jerusalem."
+                "Una plaça amb un temple al mig. A cada costat hi ha un arc. Mireu si toquen el temple o si estan separats."
               ]
             }
           ],
           "recerca": [
-            "<a class=\"enllac-intern\" href=\"#arxiu/claus-aurelia\">Obre F3 i mira el primer pla →</a>",
-            "<a class=\"enllac-intern\" href=\"#arxiu/claus-rosa\">Obre F3 i dibuixa el fons →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/claus-aurelia\">Mira el davant de la pintura →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/claus-rosa\">Mira el fons de la pintura →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/aurelia-costa\">Torna a la declaració d’Aurelia →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/rosa-vitale\">Torna a la declaració de Rosa →</a>"
           ]
         }
       ],
       "fitxa": [
-        "Els personatges reals",
+        "Els personatges històrics",
         [
           [
-            "Investigo tres persones reals",
-            "Obre els tres retrats i consulta els apunts. Busca a les fonts l’època de cadascú. Fes una fitxa curta per persona.",
-            "Nom i època → …",
-            "Ofici o funció → …",
-            "Obra o text → …",
-            "Va aportar …",
-            "M’ajuda a entendre …",
-            "Ho he trobat a …"
+            "Qui són?",
+            "Obre els tres retrats. La primera fila ja està feta.",
+            [
+              [
+                "Nom",
+                "Quan va viure?",
+                "Què feia?",
+                "En què ens ajuda?"
+              ],
+              [
+                "Pere",
+                "Al segle I",
+                "Era un dels dotze amics de Jesús",
+                "Ens explica què diu la llegenda"
+              ],
+              [
+                "Caradosso",
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "Perugino",
+                "…",
+                "…",
+                "…"
+              ]
+            ]
           ]
         ]
       ]
@@ -662,7 +629,7 @@ const CAS = {
       "num": "04",
       "titol": "Les proves",
       "objecte": "sobre",
-      "objectiu": "Relacionar els papers del mercader, les vendes i els estoigs per separar l’estafa del crim.",
+      "objectiu": "Respondre tres preguntes. La relíquia, l’estafa i el crim.",
       "documents": [
         {
           "id": "p1",
@@ -680,7 +647,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Jo, Gaspare Lupo, certifico que aquest fragment va sortir de la cambra secreta de Sant Pere de Rodes i que va viatjar directament fins a Roma.»</p><p>A sota, només hi ha la firma de Gaspare. Hi ha un espai en blanc on havia de signar la persona que l’hi havia lliurat.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Jo, Gaspare Lupo, dic que aquest tros va sortir de Sant Pere de Rodes i que va anar directament a Roma.»</p><p>Només hi ha la firma de Gaspare. L’espai per a l’altra firma és buit.</p></details>"
         },
         {
           "id": "p2",
@@ -698,7 +665,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Consten un passatge de Barcelona a Gènova, una nit en una fonda i el pagament a un traginer. Un traginer portava càrregues amb animals.</p><p>No hi ha ni inventari de sortida del monestir ni descripció del contingut de la capsa.</p><p>Què prova un bitllet de vaixell sobre el seu propietari? I sobre un os?</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Gaspare hi va apuntar un vaixell de Barcelona a Gènova, una nit en una fonda i un transport amb animals.</p><p>No hi diu què portava a la capsa.</p></details>"
         },
         {
           "id": "p3",
@@ -716,7 +683,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Matteo i Rosa presenten dos contractes vàlids del mateix dia.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Comprador</th><th scope=\"col\">Peça</th><th scope=\"col\">Condició</th><th scope=\"col\">Pagat</th></tr><tr><td>Matteo</td><td>R-17</td><td>Exclusiva immediata</td><td>60 ducats</td></tr><tr><td>Rosa</td><td>R-17</td><td>Exclusiva immediata</td><td>60 ducats</td></tr></table></div><p>Gaspare ha signat i cobrat les dues operacions. No hi ha cap anul·lació ni cap divisió de la peça.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Un ducat era una moneda. Els dos contractes són del mateix dia.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Qui compra</th><th scope=\"col\">Peça</th><th scope=\"col\">Paga</th></tr><tr><td>Matteo</td><td>R-17</td><td>60 ducats</td></tr><tr><td>Rosa</td><td>R-17</td><td>60 ducats</td></tr></table></div><p>Als dos contractes diu «Només per a vostè». Gaspare va cobrar els dos pagaments.</p></details>"
         },
         {
           "id": "p4",
@@ -734,7 +701,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Un sol nom, Gaspare Lupo. Sortida a trenc d’alba.</p><p>Al seu equipatge hi ha els 120 ducats i un acord que concedeix a Aurelia la meitat dels ingressos de les vendes.</p><p>No s’ha trobat cap rebut que acrediti que hagi cobrat.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>És un bitllet de vaixell per a una sola persona, Gaspare Lupo.</p><p>A la bossa de Gaspare hi ha els 120 ducats i un paper. Diu que la meitat dels diners són per a Aurelia.</p><p>No hi ha cap rebut que digui que ella ha cobrat.</p></details>"
         },
         {
           "id": "p5",
@@ -752,12 +719,12 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><div class=\"graella caixa\"><table><tr><th scope=\"col\">Nom</th><th scope=\"col\">Cara del davant</th><th scope=\"col\">Cara del darrere</th></tr><tr><td>Tomàs</td><td>Dues claus</td><td>Temple entre dos arcs de triomf independents</td></tr><tr><td>Aurelia</td><td>Dues claus</td><td>Edifici amb dues torres incorporades a la façana</td></tr><tr><td>Matteo</td><td>Una petxina</td><td>Edifici amb dues torres incorporades a la façana</td></tr><tr><td>Rosa</td><td>Una petxina</td><td>Temple entre dos arcs de triomf independents</td></tr></table></div><p>Tots quatre edificis tenen cúpula. Un arc de triomf és una porta monumental de l’antiga Roma.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><div class=\"graella caixa\"><table><tr><th scope=\"col\">Nom</th><th scope=\"col\">Davant</th><th scope=\"col\">Darrere</th></tr><tr><td>Tomàs</td><td>Dues claus</td><td>Temple amb dos arcs separats</td></tr><tr><td>Aurelia</td><td>Dues claus</td><td>Edifici amb dues torres</td></tr><tr><td>Matteo</td><td>Una petxina</td><td>Edifici amb dues torres</td></tr><tr><td>Rosa</td><td>Una petxina</td><td>Temple amb dos arcs separats</td></tr></table></div></details>"
         },
         {
           "id": "p6",
           "codi": "P6",
-          "nom": "La reixeta",
+          "nom": "El que va veure l’escrivent",
           "tipus": "document",
           "paper": "mecanografiat",
           "imatges": [
@@ -766,16 +733,16 @@ const CAS = {
               "fitxer": "p6.webp",
               "proporcio": "3:2",
               "alt": "Declaració de l’escrivent",
-              "peu": "P6 · La reixeta",
+              "peu": "P6 · El que va veure l’escrivent",
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Des de la reixeta vaig veure el darrere de l’estoig quan la persona que havia donat el cop es va girar. Hi havia el mateix edifici que al revers de la medalla que ens havien ensenyat aquell matí.»</p><p>Observació verificada.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«La persona que va donar el cop es va girar. Vaig veure el <b>darrere</b> del seu estoig. Hi havia el mateix edifici que a la medalla de Caradosso.»</p></details>"
         },
         {
           "id": "p7",
           "codi": "P7",
-          "nom": "La porta",
+          "nom": "El que va veure el porter",
           "tipus": "document",
           "paper": "mecanografiat",
           "imatges": [
@@ -784,54 +751,62 @@ const CAS = {
               "fitxer": "p7.webp",
               "proporcio": "3:2",
               "alt": "Declaració del porter",
-              "peu": "P7 · La porta",
+              "peu": "P7 · El que va veure el porter",
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Vaig veure sortir corrents una sola persona, sense perdre-la de vista des de la porta interior fins als guardes. A la cara del davant de l’estoig hi havia els objectes que Crist entrega a l’apòstol agenollat.»</p><p>Observació verificada del porter.</p><p>L’estoig identificatiu i el reliquiari del mercader són objectes diferents.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Una sola persona va sortir corrents. La vaig perdre de vista entre la gent de la sala. No li vaig veure la cara. Vaig veure el <b>davant</b> del seu estoig. Hi havia l’objecte que Jesús dona a Pere a la pintura de Perugino.»</p></details>"
         }
       ],
       "fitxa": [
-        "Tres investigacions",
+        "Tres preguntes, d’una en una",
         [
           [
-            "La procedència",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a> i <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>. La procedència és el camí que ha fet un objecte. Algú, a part de Gaspare, confirma d’on venia la relíquia?",
-            "Sabem que Gaspare va … No sabem …"
-          ],
-          [
-            "Els compradors i el viatge",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> i <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>. Hi ha una estafa? Una estafa és un engany per quedar-se diners. A qui perjudicava que Gaspare marxés sol?",
-            "Hi ha estafa perquè …",
-            "Si Gaspare marxava, … perdia …"
-          ],
-          [
-            "L’estoig i l’accés",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>, <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a> i <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Dibuixa la silueta de la medalla de <a class=\"enllac-intern\" href=\"#arxiu/medalla-aurelia\">F2</a> i la del fons de <a class=\"enllac-intern\" href=\"#arxiu/claus-rosa\">F3</a>. De qui era l’estoig?",
+            "La relíquia era autèntica?",
+            "Llegeix <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>, <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> i la <a class=\"enllac-intern\" href=\"#arxiu/llegenda\">llegenda</a>. Autèntica vol dir que és de veritat. Escriu «sí» o «no» a cada casella. La primera fila ja està feta.",
             [
               [
-                "Imatge",
-                "Què té als costats de la cúpula?",
-                "És projecte, edifici o símbol?"
+                "Què diuen?",
+                "Ho explica algú?",
+                "Ho podem demostrar?"
               ],
               [
-                "Medalla",
+                "Gaspare va pagar un vaixell",
+                "Sí",
+                "Sí, amb P2"
+              ],
+              [
+                "El cap de Pere va arribar a Rodes",
                 "…",
                 "…"
               ],
               [
-                "Temple pintat",
+                "El tros de la capsa era del cap de Pere",
                 "…",
                 "…"
               ]
             ],
-            "El darrere de l’estoig era com … i el davant com …",
-            "L’estoig era de …"
+            "Sabem que la relíquia era autèntica? → Sí / No / No ho podem saber",
+            "Ho penso perquè …"
+          ],
+          [
+            "Hi ha hagut una estafa?",
+            "Llegeix <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> i <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>. Una estafa és enganyar algú per quedar-se els seus diners.",
+            "Gaspare va vendre la mateixa peça a … i a …",
+            "En total va cobrar … ducats.",
+            "Si marxava sol, … es quedava sense la seva part."
+          ],
+          [
+            "Qui ha matat Gaspare?",
+            "Primer mira <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a> i la <a class=\"enllac-intern\" href=\"#arxiu/medalla-aurelia\">medalla</a>. Després mira <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a> i la <a class=\"enllac-intern\" href=\"#arxiu/claus-aurelia\">pintura</a>. Al final busca l’estoig a <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>.",
+            "Al darrere hi havia … Poden ser … i …",
+            "Al davant hi havia … Poden ser … i …",
+            "L’única persona que surt les dues vegades és …"
           ],
           [
             "La meva conclusió",
-            "Torna a la taula del pas 2. Afegeix-hi només el que ha canviat. Aquí escriu una sola frase.",
-            "Les proves P…, P… i P… juntes indiquen que …"
+            "Ajunta el que has descobert. Escriu una sola frase.",
+            "Les proves P… i P… juntes indiquen que …"
           ]
         ]
       ]
@@ -841,18 +816,11 @@ const CAS = {
       "num": "05",
       "titol": "L’arxiu històric",
       "objecte": "llibre",
-      "objectiu": "Comprovar les versions amb la medalla, la pintura de Perugino, l’Evangeli i la llegenda de Rodes.",
+      "objectiu": "Comparar el que diuen els sospitosos amb una medalla, una pintura i una llegenda.",
       "documents": [
         {
-          "id": "mateu",
-          "nom": "Fra Tomàs · F4 Mateu 16,18–19",
-          "tipus": "document",
-          "paper": "antic",
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Fra Tomàs?</h2><p>«Ho he sentit explicar.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/pere\">L’apòstol Pere →</a></p><h2>Què hi pots mirar?</h2><p><em lang=\"it\">«Tu sei Pietro e su questa pietra edificherò la mia Chiesa.»</em><br>«Tu ets Pere i sobre aquesta pedra edificaré la meva Església.»</p><p>Llegeix el vers següent. Quin objecte promet Jesús a Pere? El trobaràs també a <a class=\"enllac-intern\" href=\"#arxiu/claus-aurelia\">F3</a>.</p><p>Aquest text diu on van anar a parar les restes de Pere?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.vatican.va/news_services/liturgy/libretti/2013/20130629-libretto-santi-pietro-paolo.pdf#page=36\" target=\"_blank\" rel=\"noopener noreferrer\">Mateu 16,18–19 | Text en un llibret litúrgic modern ↗</a><details><summary>Necessites ajuda?</summary><p>El text és en italià modern. <b>Chiavi</b> vol dir claus. <b>Regno dei cieli</b> vol dir regne del cel.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/fra-tomas\">Torna a la declaració de Fra Tomàs →</a></p></div>"
-        },
-        {
           "id": "llegenda",
-          "nom": "Fra Tomàs · F5 i F6 La llegenda de Sant Pere de Rodes",
+          "nom": "Fra Tomàs · F4 i F5 La llegenda de Sant Pere de Rodes",
           "tipus": "obra",
           "paper": "antic",
           "imatges": [
@@ -865,29 +833,11 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Fra Tomàs?</h2><p>«Hi he sentit explicar la història moltes vegades.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/pere\">L’apòstol Pere →</a></p><h2>Què hi pots mirar?</h2><p>Busca quines relíquies surten al relat, qui les va portar i per quin motiu. Marca en un mapa Roma i el cap de Creus.</p><p>Compara les dues publicacions. Expliquen la mateixa llegenda. Són dues proves del viatge o una sola història explicada dues vegades?</p><p>Torna a llegir el certificat de <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>. Què no queda explicat?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museunacional.cat/sites/default/files/dossier_sant_pere_de_rodes_i_el_mestre_de_cabestany_cat_0.pdf#page=16\" target=\"_blank\" rel=\"noopener noreferrer\">Museu Nacional d’Art de Catalunya | La llegenda de Rodes ↗</a><a class=\"font-externa\" href=\"https://empresa.gencat.cat/web/.content/20_-_turisme/publicacions/documents/arxius/Sant-Pere-de-Rodes_ca.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Generalitat de Catalunya | Sant Pere de Rodes, lloc de pelegrinatge ↗</a><details><summary>Necessites ajuda?</summary><p>Totes dues fonts són en català. Al primer PDF obre la pàgina 16. Al segon, la pàgina 51.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/fra-tomas\">Torna a la declaració de Fra Tomàs →</a></p></div>"
-        },
-        {
-          "id": "medalla-aurelia",
-          "nom": "Aurelia Costa · F2 La medalla de Sant Pere",
-          "autor": "Caradosso",
-          "tipus": "obra",
-          "paper": "antic",
-          "imatges": [
-            {
-              "src": "imatges/f2-medalla.webp",
-              "fitxer": "f2-medalla.webp",
-              "proporcio": "1:1",
-              "alt": "Revers d’una medalla amb un edifici",
-              "peu": "Medalla fundacional de Sant Pere · Revers",
-              "llest": false
-            }
-          ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Aurelia?</h2><p>«El del darrere el va fer algú que coneixia la medalla de Caradosso.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/caradosso\">Caradosso →</a></p><h2>Què hi pots mirar?</h2><p>Mira el revers de la medalla. Què hi ha al mig? Què hi ha a cada costat? Dibuixa’n la silueta.</p><p>Compara-la amb el registre de <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> i amb el que va veure l’escrivent a <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.nga.gov/artworks/44671-view-saint-peters-reverse\" target=\"_blank\" rel=\"noopener noreferrer\">National Gallery of Art | Vista de Sant Pere, revers ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en anglès. <b>Reverse</b> vol dir revers, <b>dome</b> vol dir cúpula i <b>towers</b> vol dir torres.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/aurelia-costa\">Torna a la declaració d’Aurelia →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Fra Tomàs?</h2><p>«N’he sentit explicar la història moltes vegades.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/pere\">L’apòstol Pere →</a></p><h2>Què hi pots mirar?</h2><p><b>La llegenda, resumida.</b> Un papa tenia por que robessin les relíquies de Roma. Tres monjos es van endur amb vaixell el cap i el braç dret de Pere. Van arribar a prop del cap de Creus.</p><p><b>L’Evangeli de Mateu.</b> «Tu ets Pere i sobre aquesta pedra edificaré la meva Església.» Al vers següent, Jesús li promet les claus del regne del cel.</p><p>L’Evangeli diu on és el cap de Pere? La llegenda ho demostra o només ho explica?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museunacional.cat/sites/default/files/dossier_sant_pere_de_rodes_i_el_mestre_de_cabestany_cat_0.pdf#page=16\" target=\"_blank\" rel=\"noopener noreferrer\">Museu Nacional d’Art de Catalunya | La llegenda de Rodes ↗</a><a class=\"font-externa\" href=\"https://www.vatican.va/news_services/liturgy/libretti/2013/20130629-libretto-santi-pietro-paolo.pdf#page=36\" target=\"_blank\" rel=\"noopener noreferrer\">Mateu 16,18–19 | Text en un llibret litúrgic modern ↗</a><details><summary>Necessites ajuda?</summary><p>La llegenda és en català, a la pàgina 16 del document. El text de Mateu és en italià. <b>Chiavi</b> vol dir claus.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/fra-tomas\">Torna a la declaració de Fra Tomàs →</a></p></div>"
         },
         {
           "id": "claus-aurelia",
-          "nom": "Aurelia Costa · F3 El lliurament de les claus",
+          "nom": "Aurelia Costa · F3 La pintura, el davant",
           "autor": "Perugino",
           "tipus": "obra",
           "paper": "antic",
@@ -909,11 +859,11 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Aurelia?</h2><p>«El meu estoig i el del pelegrí s’assemblaven per davant.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/perugino\">Pietro Perugino →</a></p><h2>Què hi pots mirar?</h2><p>Mira el primer pla. Què dona Jesús a l’apòstol agenollat? Què simbolitza?</p><p>Compara-ho amb el que va veure el porter a <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Quins dos estoigs hi encaixen per davant?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/parete-nord/storie-di-cristo/consegna-delle-chiavi.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Perugino, El lliurament de les claus ↗</a><a class=\"font-externa\" href=\"https://www.vatican.va/news_services/liturgy/libretti/2013/20130629-libretto-santi-pietro-paolo.pdf#page=36\" target=\"_blank\" rel=\"noopener noreferrer\">Mateu 16,18–19 | Text en un llibret litúrgic modern ↗</a><details><summary>Necessites ajuda?</summary><p><b>Consegna</b> vol dir lliurament. <b>Inginocchiato</b> vol dir agenollat.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/aurelia-costa\">Torna a la declaració d’Aurelia →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Aurelia?</h2><p>«Per davant és igual que el del frare.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/perugino\">Pietro Perugino →</a></p><h2>Què hi pots mirar?</h2><p>La pintura es diu «El lliurament de les claus». Mira els dos homes del mig.</p><p>Què dona Jesús a Pere?</p><p>Busca a <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> quins dos estoigs tenen aquest dibuix al davant.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/parete-nord/storie-di-cristo/consegna-delle-chiavi.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Perugino, El lliurament de les claus ↗</a><details><summary>Necessites ajuda?</summary><p>Pere és l’home que està agenollat. La fitxa del museu és en italià. <b>Chiavi</b> vol dir claus.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/aurelia-costa\">Torna a la declaració d’Aurelia →</a></p></div>"
         },
         {
-          "id": "basilica",
-          "nom": "Matteo Orsini · F1 i F2 Un projecte i una basílica",
+          "id": "medalla-aurelia",
+          "nom": "Matteo Orsini · F1 i F2 La medalla de Sant Pere",
           "autor": "Caradosso",
           "tipus": "obra",
           "paper": "antic",
@@ -927,11 +877,11 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Matteo?</h2><p>«Al darrere hi ha la nova basílica, com a la medalla que va fer Caradosso.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/caradosso\">Caradosso →</a></p><h2>Què hi pots mirar?</h2><p>Busca la data de la primera pedra. Què existia el 1510? Què es va fer després?</p><p>La medalla és una fotografia de l’obra o un anunci del que es volia construir?</p><p>Matteo descriu bé el darrere del seu estoig. Per saber si era ell qui va sortir, mira també <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.basilicasanpietro.va/es/san-pietro/la-basilica\" target=\"_blank\" rel=\"noopener noreferrer\">Basílica de Sant Pere | Història de la construcció ↗</a><a class=\"font-externa\" href=\"https://www.nga.gov/artworks/44671-view-saint-peters-reverse\" target=\"_blank\" rel=\"noopener noreferrer\">National Gallery of Art | Vista de Sant Pere, revers ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina de la basílica és en castellà. Busca <b>1506</b> i els noms dels arquitectes.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/matteo-orsini\">Torna a la declaració de Matteo →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Matteo?</h2><p>«Hi ha el mateix edifici que a la medalla de Caradosso.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/caradosso\">Caradosso →</a></p><h2>Què hi pots mirar?</h2><p>Mira l’edifici de la medalla. Al mig hi ha una cúpula. Què hi ha a cada costat?</p><p>Dibuixa l’edifici amb tres formes senzilles.</p><p>Busca a <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> quins dos estoigs tenen aquest edifici al darrere.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.nga.gov/artworks/44671-view-saint-peters-reverse\" target=\"_blank\" rel=\"noopener noreferrer\">National Gallery of Art | Vista de Sant Pere, revers ↗</a><a class=\"font-externa\" href=\"https://www.basilicasanpietro.va/es/san-pietro/la-basilica\" target=\"_blank\" rel=\"noopener noreferrer\">Basílica de Sant Pere | Història de la construcció ↗</a><details><summary>Necessites ajuda?</summary><p>Una <b>cúpula</b> és un sostre rodó. La fitxa de la medalla és en anglès. <b>Towers</b> vol dir torres.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/matteo-orsini\">Torna a la declaració de Matteo →</a></p></div>"
         },
         {
           "id": "claus-rosa",
-          "nom": "Rosa Vitale · F3 El lliurament de les claus",
+          "nom": "Rosa Vitale · F3 La pintura, el fons",
           "autor": "Perugino",
           "tipus": "obra",
           "paper": "antic",
@@ -953,54 +903,47 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Rosa?</h2><p>«El vaig copiar del fons d’una pintura de Perugino.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/perugino\">Pietro Perugino →</a></p><h2>Què hi pots mirar?</h2><p>Mira el fons. Què hi ha a cada costat del temple? Estan units a l’edifici o separats? Dibuixa’n la silueta.</p><p>Compara-la amb la de la medalla de <a class=\"enllac-intern\" href=\"#arxiu/medalla-aurelia\">F2</a>. Quina va veure l’escrivent?</p><p>Tenir una clau demostra que Rosa va entrar a la cambra?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/parete-nord/storie-di-cristo/consegna-delle-chiavi.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Perugino, El lliurament de les claus ↗</a><details><summary>Necessites ajuda?</summary><p><b>Tempio</b> vol dir temple. <b>Archi di trionfo</b> vol dir arcs de triomf.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/rosa-vitale\">Torna a la declaració de Rosa →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Rosa?</h2><p>«El vaig copiar del fons d’una pintura de Perugino.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/perugino\">Pietro Perugino →</a></p><h2>Què hi pots mirar?</h2><p>Mira el fons de la pintura. Hi ha un temple i dos arcs. Es toquen o estan separats?</p><p>Compara’l amb l’edifici de la <a class=\"enllac-intern\" href=\"#arxiu/medalla-aurelia\">medalla</a>. Són iguals?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/parete-nord/storie-di-cristo/consegna-delle-chiavi.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Perugino, El lliurament de les claus ↗</a><details><summary>Necessites ajuda?</summary><p>Un <b>arc</b> és una porta molt gran, com les de l’antiga Roma.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/rosa-vitale\">Torna a la declaració de Rosa →</a></p></div>"
         }
       ],
       "fitxa": [
-        "Comprovació de les quatre versions",
+        "Comprovo què diuen",
         [
           [
-            "Comprovo les versions",
-            "Obre les entrades de cada sospitós. Al final tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Que un lloc existeixi no prova que la persona hi fos.",
+            "Miro una font per a cadascú",
+            "Obre l’entrada de cada sospitós. Ja saps què has de mirar. Escriu què hi veus. Després tria «És possible», «Es contradiu» o «No ho podem saber».",
             [
               [
                 "Sospitós",
-                "Obra o font",
-                "Què hem descobert?",
-                "És possible la seva versió?"
+                "Què he de mirar?",
+                "Què hi veig?",
+                "És possible el que diu?"
               ],
               [
                 "Fra Tomàs",
-                "…",
+                "La llegenda de Rodes",
                 "…",
                 "…"
               ],
               [
                 "Aurelia",
-                "…",
+                "El davant de la pintura",
                 "…",
                 "…"
               ],
               [
                 "Matteo",
-                "…",
+                "La medalla",
                 "…",
                 "…"
               ],
               [
                 "Rosa",
-                "…",
+                "El fons de la pintura",
                 "…",
                 "…"
               ]
             ]
-          ],
-          [
-            "Autentico la relíquia",
-            "Compara el text de Mateu amb la llegenda de Rodes. Separa el que s’explica del que es pot demostrar.",
-            "Segons la llegenda …",
-            "El text bíblic diu …",
-            "Per autenticar la relíquia faltaria …"
           ]
         ]
       ]
@@ -1020,14 +963,14 @@ const CAS = {
           "numerada": true,
           "elements": [
             "<strong>Identifiqueu el cas.</strong> Número, títol, noms de la parella, ciutat i any. Resumiu el crim en una frase.",
-            "<strong>Situeu la ciutat.</strong> Mostreu Roma en un mapa i marqueu-hi també Sant Pere de Rodes. Qui manava a Roma el 1510? Per què volia una basílica nova?",
-            "<strong>Ensenyeu el lloc.</strong> Mostreu la basílica d’avui. Què no existia el 1510? Què inventa el joc?",
-            "<strong>Presenteu tres figures.</strong> Caradosso, Perugino i l’apòstol Pere. Digueu qui era del Renaixement i qui del segle I. Què els relaciona?",
-            "<strong>Obra A · Medalla fundacional.</strong> Parla un membre de la parella. Dibuixa la silueta del projecte. Compara-la amb els estoigs.",
-            "<strong>Obra B · El lliurament de les claus.</strong> Parla l’altre membre. Explica el gest del primer pla. Compara el temple del fons amb la medalla.",
-            "<strong>Fonts escrites · Mateu i la llegenda.</strong> Compareu els dos textos. Què podem demostrar sobre el cap de l’apòstol?",
-            "<strong>Comproveu una declaració.</strong> Què diu un sospitós? Contrasteu-ho amb una obra. Què podeu confirmar i què és una deducció?",
-            "<strong>Defenseu l’acusació.</strong> Presenteu tres conclusions separades. És autèntica la relíquia? Hi ha hagut una estafa? Qui ha matat Gaspare? Podeu dir «no es pot determinar» si expliqueu què falta. Relacioneu mòbil, oportunitat i dues proves numerades. Descarteu una alternativa. Digueu en una frase quina prova us ha fet canviar o mantenir la primera hipòtesi.",
+            "<strong>Situeu la ciutat.</strong> Mostreu Roma en un mapa. Marqueu també Sant Pere de Rodes. Qui manava a Roma el 1510?",
+            "<strong>Ensenyeu el lloc.</strong> Mostreu la basílica de Sant Pere. Ja estava acabada el 1510?",
+            "<strong>Presenteu tres figures.</strong> L’apòstol Pere, Caradosso i Perugino. Quan va viure cadascun i què feia?",
+            "<strong>Obra A · La medalla.</strong> Parla un membre de la parella. Assenyala la cúpula i les torres. Compara-les amb els estoigs.",
+            "<strong>Obra B · El lliurament de les claus.</strong> Parla l’altre membre. Assenyala les claus i el temple del fons. Què volen dir les claus?",
+            "<strong>Fonts escrites · Mateu i la llegenda.</strong> Què s’explica sobre Pere? Què podem demostrar?",
+            "<strong>Comproveu què diu un sospitós.</strong> Trieu-ne un. Què diu? Què heu mirat? Té raó?",
+            "<strong>Defenseu l’acusació.</strong> Responeu tres preguntes. La relíquia era autèntica? Hi ha hagut una estafa? Qui ha matat Gaspare? En alguna podeu dir «no ho podem saber» si expliqueu per què. Relacioneu mòbil, oportunitat i dues proves numerades. Descarteu una alternativa. Digueu en una frase quina prova us ha fet canviar o mantenir la primera hipòtesi.",
             "<strong>Acrediteu les fonts.</strong> Indiqueu autor o institució, títol i enllaç de cada imatge i text. Separeu les fonts reals de les proves inventades. Deixeu-ho en pantalla."
           ],
           "nota": "Canva de 4 minuts. Dediqueu 3 minuts als punts 1–7 i 1 minut als punts 8–9. Cadascú explica una obra amb títol, autoria, data, lloc, tècnica i un detall marcat. Les fitxes dels sospitosos es queden a la llibreta. Lliureu el Canva per Classroom."
@@ -1038,25 +981,25 @@ const CAS = {
         [
           [
             "Escric la meva acusació",
-            "Primer treballa individualment. Revisa les taules i les proves abans de parlar amb la parella.",
-            "Acuso … perquè …",
-            "Va tenir l’oportunitat de fer-ho quan …",
-            "La prova P… demostra …",
-            "La prova P… hi està relacionada perquè …",
-            "He descartat … perquè …"
+            "Primer treballa sol o sola. Torna a mirar les taules i completa les frases.",
+            "Acuso …",
+            "Ho va fer perquè volia …",
+            "Ho sé perquè la prova P… diu que …",
+            "També ho sé perquè la prova P… diu que …",
+            "No va ser … perquè …"
           ],
           [
-            "Reviso la meva primera hipòtesi",
-            "Rellegeix el pas 1, apartat 03. Compara’l amb la teva acusació sense esborrar la primera versió.",
+            "Reviso el que pensava",
+            "Rellegeix el pas 1, apartat 03.",
             "Al principi pensava que …",
-            "Ara mantinc o canvio la meva explicació perquè la prova P… mostra que …"
+            "Ara penso que … perquè la prova P… diu que …"
           ],
           [
-            "Preparo la meva intervenció",
-            "Ara compareu les conclusions i repartiu-vos les dues obres.",
-            "Jo explicaré …",
+            "Preparo el que diré",
+            "Repartiu-vos les dues obres.",
+            "Jo explicaré l’obra …",
             "A la imatge assenyalaré …",
-            "Això ens ajuda a entendre el cas perquè …"
+            "Això ens ajuda perquè …"
           ]
         ],
         "Obriu el guió del judici i feu un sol Canva de 10 diapositives per parella. Incloeu les tres figures reals, les dues obres amb detalls marcats i una frase de Mateu o de la llegenda. Cadascú explica una obra. Assageu 4 minuts i lliureu el Canva a Classroom."
