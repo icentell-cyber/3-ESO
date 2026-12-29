@@ -129,3 +129,32 @@ dialog{color:inherit;border:0;padding:0}dialog::backdrop{background:#0d0a07d9}
 @media(max-width:640px){main,.cap,.torna,.barra,footer{width:calc(100% - 32px)}body{font-size:18px}.carpetes{grid-template-columns:minmax(0,1fr);gap:56px}.cos-cap,.dalt{grid-template-columns:minmax(0,1fr)}.kraft{padding:10px}.cos-cap{padding:32px 18px}.esquerra,.dalt .retrat{max-width:260px}dl>div{grid-template-columns:minmax(0,1fr);gap:0}.barra .on{display:none}.pestanya{right:14px;padding-inline:20px}.taula,.taula.n3{gap:40px 18px}.vista-peca{height:200px}.vista-peca .paperfoto{width:136px}.vista-peca .clip{left:calc(50% - 56px)}.paperet{width:136px;height:180px}.peca .vist{top:158px}.peca .nom{font-size:18px}.paper{padding:26px 20px 34px}.paper.estripat{padding-bottom:80px}.fitxa{padding:0 0 30px}.fitxa>:not(.franja){margin-inline:20px}.obres.n2 figure{width:100%}.franja{font-size:16px;padding-inline:16px}.passa{flex-direction:column}.passa a{max-width:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.torna,.barra,.index,.passa,footer{display:none}.lectura{display:block}}
+
+.kraft,.pestanya,.obj,.llom{background-image:url(../imatges/cartro.webp);background-size:100% 100%;background-blend-mode:luminosity}
+.obj.llibre,.obj.tribunal,.llibre .llom,.tribunal .llom{background-blend-mode:multiply}
+.obj,.kraft{border-radius:2px 6px 5px 3px;box-shadow:inset 1px 1px 1px #fff6,inset -1px -1px 1px #301b0859,0 1px #76593d,1px 3px #fffaea,1px 4px #bdad91,2px 6px #f2e7d0,2px 8px #866846,3px 10px 5px #27170538,6px 17px 20px #31210d35}
+.obj::before{content:"";position:absolute;left:2.6%;top:0;bottom:0;width:4px;box-shadow:-1px 0 #37240d44,1px 0 #fff4,inset 1px 0 #fff5;pointer-events:none}
+.llom{border-radius:6px 14px 0 0}
+.placa{background:#f4eddd url(../imatges/paper.jpg);background-blend-mode:multiply;border:1px solid #553b1e44;box-shadow:0 1px 2px #311a0f40,inset 0 0 8px #5735150c}
+.paperfoto,.mini{box-shadow:0 1px 2px #281a105e,1px 4px 6px #2e180c40,3px 9px 13px -4px #26140844}
+.ventall{grid-template-columns:repeat(2,minmax(0,1fr));max-width:236px;gap:12px 17px}
+.mini img,.tira .paperfoto img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 25%}
+.tira{max-width:320px;gap:5px}.tira .paperfoto{padding:5px}.tira .paperfoto img{aspect-ratio:3/4}
+.mini .grapa{height:3px;background:linear-gradient(#76716b,#fff,#55514a);border:0;box-shadow:0 1px 1px #241c15aa}
+.clip,.vista-peca .clip,.figura>.clip{display:none}
+.esquerra .paperfoto::after,.gira::after,.retrat .paperfoto::after,.vista-peca .paperfoto::after,.tira .paperfoto:nth-child(2)::after{content:"";position:absolute;z-index:3;top:-12px;left:15%;width:26px;aspect-ratio:42/110;background:url(../imatges/clip.svg?v=3) center/contain no-repeat;transform:rotate(-6deg);filter:drop-shadow(1px 2px 1px #261c1150);pointer-events:none}
+.gira::after,.retrat .paperfoto::after{left:auto;right:14%;transform:rotate(6deg)}
+.tira .paperfoto:nth-child(2)::after{width:18px;top:-8px}
+.ventall .mini em[data-ploma],.tira em[data-ploma],.ma[data-ploma]{display:block;margin:5px auto 0;padding:0;width:100%;height:auto;overflow:hidden;text-indent:-9999px;background-image:url(../imatges/ploma.webp);background-repeat:no-repeat;mix-blend-mode:multiply}
+.ma[data-ploma]{max-width:248px;margin:12px auto 4px}
+@media(forced-colors:active){[data-ploma]{text-indent:0!important;aspect-ratio:auto!important;background:none!important;white-space:normal!important}}
+[data-ploma="Beatrice"]{aspect-ratio:664/165;background-size:154.21686746987953% auto;background-position:52.77777777777778% 1.312910284463895%}
+[data-ploma="Lorenzo"]{aspect-ratio:642/186;background-size:159.50155763239874% auto;background-position:51.832460732984295% 14.74074074074074%}
+[data-ploma="Giuliano"]{aspect-ratio:632/184;background-size:162.0253164556962% auto;background-position:54.8469387755102% 29.437869822485208%}
+[data-ploma="Tommaso"]{aspect-ratio:658/156;background-size:155.62310030395136% auto;background-position:53.278688524590166% 42.608695652173914%}
+[data-ploma="Brunelleschi"]{aspect-ratio:826/160;background-size:123.97094430992736% auto;background-position:50.505050505050505% 56.5406976744186%}
+[data-ploma="Ghiberti"]{aspect-ratio:572/180;background-size:179.020979020979% auto;background-position:51.54867256637168% 70.94395280235989%}
+[data-ploma="Alberti"]{aspect-ratio:565/150;background-size:181.23893805309734% auto;background-position:47.712418300653596% 82.75613275613276%}
+[data-ploma="Santa Maria del Fiore"]{aspect-ratio:1024/169;background-size:100% auto;background-position:0% 97.36649597659108%}
+
+@media(forced-colors:none){.mini em[data-ploma],.tira em[data-ploma],.ma[data-ploma]{line-height:0}}

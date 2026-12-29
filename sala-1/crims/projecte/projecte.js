@@ -1,6 +1,6 @@
 // Expedients (les dades són a casos.js)
 document.getElementById('expedients').innerHTML = CIUTATS.flatMap(c => c.casos.map(k => {
-  const dins = `<span class="lateral" aria-hidden="true">${c.nom}</span><span class="cartro"><img class="clip" src="imatges/clip.svg" alt="">
+  const dins = `<span class="lateral" aria-hidden="true">${c.nom}</span><span class="cartro"><img class="clip" src="imatges/clip.svg?v=3" alt="">
     <span class="foto"><img src="${k.foto}" alt="${k.alt}" width="640" height="480" loading="lazy"></span><span class="segell" aria-hidden="true">Confidencial</span>
     <span class="num">EXP. ${k.num}</span><span class="titol">${k.titol}</span></span>`
   return '<li>' + (k.disponible

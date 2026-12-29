@@ -11,19 +11,20 @@
   const P = '../../imatges/'
   const pendent = que => `<p class="pendent"><span>${que} pendent d’incorporar a l’expedient</span></p>`
   const text = t => Array.isArray(t) ? t.map(x => `<p>${x}</p>`).join('') : t
-  const clip = `<img class="clip" src="${P}clip.svg" alt="">`
+  const manuscrits = new Set(["Beatrice","Lorenzo","Giuliano","Tommaso","Brunelleschi","Ghiberti","Alberti","Santa Maria del Fiore"])
+  const ploma = nom => manuscrits.has(nom) ? ' data-ploma="' + nom + '"' : ''
 
   // Imatge, o espai reservat amb el nom del fitxer i les proporcions mentre no hi és
   const foto = (m, nom = true) => m.llest ? `<img src="${m.src}" alt="${nom ? m.alt : ''}">` : `<span class="reserva" style="--r:${m.proporcio.replace(':', '/')}">${nom ? `<span><small>Espai reservat</small><b>${m.fitxer.replace(/-/g, '-<wbr>')}</b><small>Proporció ${m.proporcio}</small></span>` : ''}</span>`
-  const retrat = d => `<figure class="retrat">${clip}<span class="paperfoto">${foto(d.retrat)}</span>${d.retrat.peu ? `<figcaption>${d.retrat.peu}</figcaption>` : ''}</figure>`
+  const retrat = d => `<figure class="retrat"><span class="paperfoto">${foto(d.retrat)}</span>${d.retrat.peu ? `<figcaption>${d.retrat.peu}</figcaption>` : ''}</figure>`
   const imatges = d => d.imatges ? `<div class="obres n${d.imatges.length}">${d.imatges.map((m, i) => `<figure style="--r:${(m.proporcio || '3:4').replace(':', '/')}">${m.llest ? `<button type="button" class="amplia" data-img="${i}"><span class="paperfoto">${foto(m)}</span><span class="lupa">Amplia i examina</span></button>` : `<span class="paperfoto">${foto(m)}</span>`}${m.peu ? `<figcaption>${m.peu}</figcaption>` : ''}</figure>`).join('')}</div>` : ''
   const marca = si => si ? '<span class="vist">Consultat</span>' : ''
 
   // Objectes físics de les sis carpetes
   const OBJECTE = {
-    carpeta: c => `${clip}<span class="paperfoto gira">${foto(c.documents.find(d => d.id === 'reconstruccio').imatges[0], false)}</span>`,
-    fitxes: c => `<span class="ventall">${c.documents.map(d => `<span class="mini"><i class="grapa"></i>${foto(d.retrat, false)}<em>${d.nom.split(' ')[0]}</em></span>`).join('')}</span>`,
-    retrats: c => `<span class="tira">${c.documents.map(d => `<span class="paperfoto">${foto(d.retrat, false)}<em>${d.nom.split(' ').pop()}</em></span>`).join('')}</span>${clip}`,
+    carpeta: c => `<span class="paperfoto gira">${foto(c.documents.find(d => d.id === 'reconstruccio').imatges[0], false)}</span>`,
+    fitxes: c => `<span class="ventall">${c.documents.map(d => `<span class="mini"><i class="grapa"></i>${foto(d.retrat, false)}<em${ploma(d.nom.split(' ')[0])}>${d.nom.split(' ')[0]}</em></span>`).join('')}</span>`,
+    retrats: c => `<span class="tira">${c.documents.map(d => `<span class="paperfoto">${foto(d.retrat, false)}<em${ploma(d.nom.split(' ').pop())}>${d.nom.split(' ').pop()}</em></span>`).join('')}</span>`,
     sobre: c => `<span class="cordill"></span><span class="etiquetes">${c.documents.map(d => `<b>${d.codi}</b>`).join('')}</span>`,
     llibre: () => '<span class="lamina"><b>Fonts<br>i obres</b></span>',
     tribunal: () => '<span class="cinta"></span><span class="lacre">Tribunal</span>'
@@ -34,7 +35,7 @@
     return `<nav class="torna"><a href="../../"><span aria-hidden="true">←</span> Torna a l’arxiu general</a></nav>
 <header class="cap"><div class="kraft"><span class="pestanya">Exp. ${CAS.num} · ${CAS.ciutat}</span><div class="full-cap">
 <p class="franja"><span>Arxiu d’Investigacions Històriques</span></p>
-<div class="cos-cap"><div class="esquerra">${clip}<span class="paperfoto"><img src="${CAS.foto.src}" alt="${CAS.foto.alt}"><span class="ma">${CAS.foto.nota}</span></span></div>
+<div class="cos-cap"><div class="esquerra"><span class="paperfoto"><img src="${CAS.foto.src}" alt="${CAS.foto.alt}"><span class="ma"${ploma(CAS.foto.nota)}>${CAS.foto.nota}</span></span></div>
 <div class="dreta"><p class="numexp">Expedient ${CAS.num}</p><h1 id="titol" tabindex="-1">${CAS.titol}</h1><span class="tampo">${CAS.estat}</span>
 <dl>${CAS.fitxa.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}<div class="nomes-lector"><dt>Estat</dt><dd>${CAS.estat}</dd></div></dl></div></div><i class="gota" aria-hidden="true"></i></div></div></header>
 <main><h2 class="nomes-lector">Carpetes de l’expedient</h2><ul class="carpetes">${CAS.carpetes.map(c => {
@@ -54,7 +55,7 @@ ${c.avis ? `<p class="avis">${c.avis}</p>` : ''}
   }
   function miniatura(d) {
     const m = d.retrat || (d.imatges && (d.tipus === 'obra' || d.imatges[0].llest) ? d.imatges[0] : null)
-    if (m) return `<span class="vista-peca">${clip}<span class="paperfoto">${foto(m, false)}</span></span>`
+    if (m) return `<span class="vista-peca"><span class="paperfoto">${foto(m, false)}</span></span>`
     return `<span class="vista-peca"><span class="paperet ${d.paper}"></span></span>`
   }
 
