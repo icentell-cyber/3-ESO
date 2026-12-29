@@ -127,7 +127,9 @@ function revisa() {
 }
 
 /* ---------- Peces comunes ---------- */
-const imatge = s => h('img', { src: base + 'imatges/' + s.id + '.svg', alt: '', width: 240, height: 200 })
+const imatge = s => dades.sala.escena
+  ? h('img', { src: dades.sala.escena.carpeta + 'quadre-' + s.id + '.webp', alt: '', width: 328, height: 316, class: 'tl-pintura' })
+  : h('img', { src: base + 'imatges/' + s.id + '.svg', alt: '', width: 240, height: 200 })
 const externa = url => /^https?:/.test(url)
 
 function filtres(items, camps, enCanviar, inicial = {}) {
@@ -363,18 +365,56 @@ function guia(g) {
 }
 
 /* ---------- Pàgines ---------- */
+/* La portada pot ser una habitació dibuixada (sala.js, «escena») o, si la sala no en té, el moble de prestatges. */
+const pantallaAmpla = matchMedia('(min-width:1200px)')
+const benvinguda = () => 'Tria què necessites. ' + (SECCIONS.some(x => x.obligatori) ? 'El que és obligatori compta per a nota. La resta et serveix per estudiar.' : 'Tot és optatiu i no compta per a nota.')
+const posa = ([x, y, w, a]) => 'left:' + x + '%;top:' + y + '%;width:' + w + '%;height:' + a + '%'
+const TITOL_TEMES = 'O busca per tema i escull què vols repassar'
+
+function llom(t, zona) {
+  const n = etiquetaCompte(tots().filter(x => deTema(x, t.id)))
+  return h('li', {}, h('a', { class: 'tl-llom', href: '#tema/' + t.id, style: posa(zona) },
+    h('span', { class: 'tl-llom-text', 'aria-hidden': 'true' }, t.llom || t.nom),
+    h('span', { class: 'tl-cartell' }, h('b', {}, t.nom), ' ', h('small', {}, n))))
+}
+function quadre(x) {
+  const n = elements(x.id)
+  return [h('small', { class: 'tl-estat' + (n.length ? '' : ' es-buit') }, etiquetaCompte(n)), x.obligatori && h('em', { class: 'tl-segell' }, 'Obligatori')]
+}
+function habitacio() {
+  const e = dades.sala.escena, z = e.zones
+  const cap = zona => h('header', { class: 'tl-rotol', style: zona && posa(zona) }, h('h1', { tabindex: -1 }, 'Taller de repàs'), h('p', { class: 'tl-subtitol' }, 'El gabinet del saber'), h('p', { class: 'tl-entrada' }, benvinguda()))
+  const fons = (nom, w, a) => h('img', { class: 'tl-fons', src: e.carpeta + nom, alt: '', width: w, height: a })
+  const nomBloc = (b, zona) => h('h3', { class: 'tl-placa', style: posa(zona) }, b.nom)
+  if (pantallaAmpla.matches) return h('div', { class: 'tl-habitacio' }, h('div', { class: 'tl-escena' }, fons('sala.webp', 2400, 2108), cap(z.titol),
+    h('nav', { 'aria-label': 'Apartats del taller' }, h('ul', {}, SECCIONS.map(x => h('li', {}, h('a', { class: 'tl-penjat', href: '#' + x.id },
+      h('span', { class: 'tl-tela-quadre', style: posa(z[x.id]) }, quadre(x)),
+      h('span', { class: 'tl-cartela', style: posa(z[x.id + '-et']) }, h('b', {}, x.nom), h('span', {}, x.necessitat))))))),
+    h('nav', { 'aria-labelledby': 'tl-temes' }, h('h2', { id: 'tl-temes', class: 'tl-fris', style: posa(z.fris) }, TITOL_TEMES),
+      dades.sala.blocs.map((b, i) => h('section', {}, nomBloc(b, z['bloc-' + (i + 1)]), h('ul', {}, b.temes.map(t => llom(t, z[t.id + '-ll']))))))))
+  // pantalles petites: la paret, l'escriptori i les lleixes, una cosa sota l'altra
+  return h('div', { class: 'tl-habitacio tl-habitacio-petita' }, cap(),
+    h('nav', { 'aria-label': 'Apartats del taller' }, h('ul', { class: 'tl-paret' }, SECCIONS.map(x => h('li', {}, h('a', { class: 'tl-penjat', href: '#' + x.id },
+      h('span', { class: 'tl-tela-quadre' }, imatge(x), quadre(x)), h('span', { class: 'tl-cartela' }, h('b', {}, x.nom), h('span', {}, x.necessitat))))))),
+    fons('escriptori.webp', 1368, 772),
+    h('nav', { class: 'tl-biblioteca', 'aria-labelledby': 'tl-temes' }, h('h2', { id: 'tl-temes' }, TITOL_TEMES),
+      dades.sala.blocs.map((b, i) => { const [x, y, w, a] = e.lleixes[i], dins = q => [(q[0] - x) / w * 100, (q[1] - y) / a * 100, q[2] / w * 100, q[3] / a * 100]
+        return h('section', { class: 'tl-tram' }, fons('lleixa-' + (i + 1) + '.webp', 639, 682), nomBloc(b, dins(z['bloc-' + (i + 1)])), h('ul', {}, b.temes.map(t => llom(t, dins(z[t.id + '-ll']))))) })))
+}
+
 function portada() {
-  const s = dades.sala, o = s.obra, obl = SECCIONS.filter(x => x.obligatori)
+  if (dades.sala.escena) return [habitacio()]
+  const s = dades.sala, o = s.obra
   return [
     h('header', { class: 'tl-portada' },
       h('div', {}, h('h1', { tabindex: -1 }, 'Taller de repàs'), h('p', { class: 'tl-subtitol' }, 'El gabinet del saber'),
-        h('p', { class: 'tl-entrada' }, 'Tria què necessites. ' + (obl.length ? 'El que és obligatori compta per a nota. La resta et serveix per estudiar.' : 'Tot és optatiu i no compta per a nota.'))),
+        h('p', { class: 'tl-entrada' }, benvinguda())),
       o && h('figure', { class: 'tl-obra' }, h('span', { class: 'tl-marc' }, h('img', { src: o.imatge, alt: o.alt })), h('figcaption', {}, h('i', {}, o.titol), o.peu))),
     h('div', { class: 'tl-moble' },
       h('nav', { 'aria-label': 'Apartats del taller' }, h('ul', { class: 'tl-ninxols' }, SECCIONS.map(x => { const n = elements(x.id)
         return h('li', {}, h('a', { href: '#' + x.id, class: n.length ? null : 'es-buit' }, h('span', { class: 'tl-ninxol' }, imatge(x)),
           h('span', { class: 'tl-etiqueta' }, h('b', {}, h('i', {}, num(x)), ' ', x.nom), h('span', {}, x.necessitat), h('small', {}, etiquetaCompte(n)), x.obligatori && h('em', {}, 'Obligatori'))) ) }))),
-      h('nav', { class: 'tl-calaixos', 'aria-labelledby': 'tl-temes' }, h('h2', { id: 'tl-temes' }, 'O busca per tema i escull què vols repassar'),
+      h('nav', { class: 'tl-calaixos', 'aria-labelledby': 'tl-temes' }, h('h2', { id: 'tl-temes' }, TITOL_TEMES),
         h('div', {}, s.blocs.map((b, i) => h('section', { class: 'tl-lleixa tl-pell-' + (i % 3 + 1), style: '--llibres:' + b.temes.length }, h('h3', {}, b.nom), h('ul', {}, b.temes.map(t => h('li', {}, h('a', { class: 'tl-llibre', href: '#tema/' + t.id },
           t.imatge && h('img', { src: t.imatge, alt: '', loading: 'lazy' }), h('span', {}, t.nom), h('small', {}, etiquetaCompte(tots().filter(x => deTema(x, t.id))))))))))))) ]
 }
@@ -441,6 +481,7 @@ function inicia() {
   for (const b of dades.sala.blocs) for (const t of b.temes) temes.set(t.id, t)
   for (const s of SECCIONS) Object.assign(s, dades.sala.apartats?.[s.id])
   revisa(); addEventListener('hashchange', visita); visita()
+  if (dades.sala.escena) pantallaAmpla.addEventListener('change', () => { if (arrel.querySelector('.tl-habitacio')) visita() })
 }
 
 if (mostra) document.write('<script src="continguts/mostra.js"><\/script>')

@@ -36,7 +36,7 @@ Les activitats de la Ludoteca i de Posa't a prova són obligatòries i compten p
 ## Fer el taller d'una altra sala
 
 1. Copia la carpeta `sala-1/taller` dins de la nova sala.
-2. A `sala.js`, canvia l'`id`, el `nom`, els temes i, si vols, el quadre.
+2. A `sala.js`, canvia l'`id`, el `nom` i els temes, i esborra el bloc `escena`. L'habitació és una imatge feta a mida per als set temes de la Sala 1. Sense `escena`, la portada surt amb un moble de prestatges que s'adapta sol a qualsevol nombre de temes.
 3. Buida els fitxers de `continguts`.
 4. Canvia el `<title>` d'`index.html`.
 5. Afegeix a la portada de la sala un enllaç a `taller/`.
@@ -45,7 +45,15 @@ Les activitats de la Ludoteca i de Posa't a prova són obligatòries i compten p
 
 Els conceptes dominats, les llistes marcades i les preguntes fallades es guarden només al navegador de cada alumne. No s'envia res enlloc. A baix de la pàgina hi ha un botó per esborrar-ho.
 
+## L'habitació de la portada
+
+És una escena 3D pròpia (`imatges/sala.webp`). Els textos i els enllaços van a sobre i surten de `sala.js`: si canvies el nom d'un tema, canvia també al llibre. `llom` és la versió curta que es llegeix al llom; el nom complet surt en passar-hi el ratolí. Al mòbil es veuen els quadres, l'escriptori i les lleixes un sota l'altre.
+
+Si canvies `taller.js`, `taller.css` o `sala.js`, apuja el número `?v=` a `index.html` perquè l'alumnat vegi els canvis de seguida.
+
 ## Imatges
+
+- Escultures de l'habitació, a partir de models 3D escanejats: «Lucy», Stanford University Computer Graphics Laboratory; «Bimba», AIM@SHAPE; «Igea» i «Horse», Cyberware. Costes dels mapes: Natural Earth. La pàgina del llibre obert és de la Bíblia de Gutenberg. La resta s'ha modelat per al taller.
 
 - Els quadres dels temes són a `imatges/` i surten de les presentacions de la sala. L'autor i el museu de cada obra són a `sala.js`. Per canviar-ne un, posa la imatge nova a la carpeta i canvia `imatge`, `obra` i `peu`.
 - *Sant Jeroni al seu estudi*, Antonello da Messina, cap a 1475, National Gallery, Londres. Domini públic. És la mateixa imatge de la presentació de l'humanisme.
