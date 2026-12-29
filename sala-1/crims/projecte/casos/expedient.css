@@ -214,3 +214,6 @@ dialog{color:inherit;border:0;padding:0}dialog::backdrop{background:#0d0a07d9}
 .full-camp:before{width:21px;top:-10px;left:4%}.full-camp .consigna{font-size:16px}
 .graella table{font-size:14px}.graella th,.graella td{padding:6px 3px}.full-camp h2 small{font-size:16px}
 }
+
+.ref-camp span{font-size:19px;line-height:1.04;top:-20px;transform:rotate(-5deg);text-align:center}
+@media(max-width:520px){.ref-camp span{position:static;display:block;width:fit-content;margin:14px 0 0 auto;font-size:17px;padding:6px 10px 3px}.ref-camp{padding-bottom:8px}}

@@ -38,7 +38,7 @@
     const [nom,blocs,canva]=c.fitxa, seg=CAS.carpetes[CAS.carpetes.indexOf(c)+1]
     return `<section class="quadern-pas" id="feina" tabindex="-1">
     <div class="full-camp">
-    <div class="ref-camp">Exp. ${CAS.num} · ${CAS.ciutat}<span>Llibreta</span></div>
+    <div class="ref-camp">Exp. ${CAS.num} · ${CAS.ciutat}<span>Activitats a la<br> llibreta</span></div>
     <h2><small>Tasques del ${pas(c)}:</small> ${nom}</h2>
     <p class="consigna"><b>Copia a la llibreta</b> el títol, els apartats numerats, les frases i les taules. Completa els buits amb paraules teves. Les notes a mà només s’han de llegir.</p>
     ${blocs.map(([t,guia,...items],i)=>`<section class="entrada-camp"><h3><span>${String(i+1).padStart(2,'0')}.</span> ${t}</h3><p class="indicacio">${guia}</p><div class="model-camp">${items.map(x=>Array.isArray(x)?taulaFitxa(x):'<p class="linia">'+x+'</p>').join('')}</div></section>`).join('')}
