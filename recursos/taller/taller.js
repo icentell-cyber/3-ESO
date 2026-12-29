@@ -384,9 +384,9 @@ function quadre(x) {
 function habitacio() {
   const e = dades.sala.escena, z = e.zones
   const cap = zona => h('header', { class: 'tl-rotol', style: zona && posa(zona) }, h('h1', { tabindex: -1 }, 'Taller de repàs'), h('p', { class: 'tl-subtitol' }, 'El gabinet del saber'), h('p', { class: 'tl-entrada' }, benvinguda()))
-  const fons = (nom, w, a) => h('img', { class: 'tl-fons', src: e.carpeta + nom, alt: '', width: w, height: a })
+  const fons = (nom, w, a) => h('img', { class: 'tl-fons', src: e.carpeta + nom, alt: '', width: w, height: a, onload: ev => ev.target.parentNode.classList.remove('tl-carregant') })
   const nomBloc = (b, zona) => h('h3', { class: 'tl-placa', style: posa(zona) }, b.nom)
-  if (pantallaAmpla.matches) return h('div', { class: 'tl-habitacio' }, h('div', { class: 'tl-escena' }, fons('sala.webp', 2400, 2108), cap(z.titol),
+  if (pantallaAmpla.matches) return h('div', { class: 'tl-habitacio' }, h('div', { class: 'tl-escena tl-carregant' }, fons('sala.webp', 2400, 2108), cap(z.titol),
     h('nav', { 'aria-label': 'Apartats del taller' }, h('ul', {}, SECCIONS.map(x => h('li', {}, h('a', { class: 'tl-penjat', href: '#' + x.id },
       h('span', { class: 'tl-tela-quadre', style: posa(z[x.id]) }, quadre(x)),
       h('span', { class: 'tl-cartela', style: posa(z[x.id + '-et']) }, h('b', {}, x.nom), h('span', {}, x.necessitat))))))),
