@@ -22,7 +22,7 @@ const CIUTATS = [
         "foto": "imatges/indici-02.webp",
         "alt": "Monedes i llibre de comptes",
         "pagina": "casos/exp-02/",
-        "disponible": false
+        "disponible": true
       },
       {
         "num": "03",
