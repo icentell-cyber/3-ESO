@@ -35,6 +35,12 @@ button.be{background:#bff0cf}button.malament{background:#ffb4c2}
 .ordre{list-style:none;padding:0;margin:18px 0;display:grid;gap:8px;counter-reset:o}
 .ordre li{counter-increment:o;background:#7a2a3d;border-radius:10px;padding:10px 14px}.ordre li::before{content:counter(o) ". ";color:#ffd046;font-weight:500}
 .punts{font:600 clamp(64px,16vw,120px)/1 Playfair,Georgia,serif;color:#ffd046;margin:16px 0}
+.nom{margin-top:22px}.nom label{display:block;font-weight:500;margin-bottom:8px}
+.nom input{display:block;width:100%;max-width:480px;min-height:60px;padding:12px 18px;border:0;border-radius:14px;background:#fff6e6;color:#2a0a12;font:500 22px/1.3 Instrument,Arial,sans-serif}
+.nom input:focus-visible{outline:4px solid #ffd046;outline-offset:3px}.nom .gran{display:block}
+.avis{color:#ffd046;font-weight:500;margin:10px 0 0}.avis:empty{display:none}
+.qui{background:#fff6e6;color:#2a0a12;border-radius:14px;padding:14px 20px;margin:18px 0 0}.qui strong{display:block;font:600 28px/1.2 Playfair,Georgia,serif;overflow-wrap:anywhere}.qui span{display:block}
+.qui+.punts{margin:14px 0}.captura{font-weight:500;color:#ffd046}
 .reptes{padding-left:1.2em}.reptes li{margin:8px 0}
 @media(max-width:520px){.dos{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.barra i{transition:none}}
@@ -64,7 +70,7 @@ const PREGUNTES=[
 ["Què permet l’Edicte de Nantes?",["Que els hugonots practiquin la seva fe, amb límits","Que cada francès triï el rei","Que la Inquisició entri a França"],"El va signar Enric IV el 1598. Lluís XIV el va anul·lar el 1685."]];
 const TOTAL=MESURES.length+FETS.length+PREGUNTES.length;
 const joc=document.getElementById("joc"),marc=document.getElementById("marcador");
-let punts=0,fets=0,r=[0,0,0];
+let alumne="",punts=0,fets=0,r=[0,0,0];
 const mescla=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 function net(pas,titol){joc.replaceChildren();if(pas){joc.append(el("p","pas",pas));const b=el("div","barra"),i=el("i");i.style.width=fets/TOTAL*100+"%";b.append(i);joc.append(b)}
@@ -75,7 +81,11 @@ function resposta(ok,text,seg,etiqueta){const d=el("div","resp"+(ok?" ok":""));d
 function inici(){punts=0;fets=0;r=[0,0,0];net("","Repàs digital: et rendeixes?");
  joc.append(el("p","","La Contrareforma i els conflictes religiosos, en tres reptes. Dura uns deu minuts."));
  const u=el("ul","reptes");["Classifica vuit mesures de Trento","Ordena sis fets","Respon vuit preguntes"].forEach(x=>u.append(el("li","",x)));joc.append(u);
- joc.append(el("p","","Són "+TOTAL+" punts. Compta per a nota. Fes una captura del resultat i lliura-la."),boto("Comença",()=>classifica(mescla(MESURES),0),"gran"))}
+ joc.append(el("p","","Són "+TOTAL+" punts. Compta per a nota. Fes una captura del resultat i lliura-la."));
+ const f=el("form","nom"),lab=el("label","","Escriu el teu nom i cognoms"),inp=el("input"),av=el("p","avis"),b=el("button","gran","Comença");
+ inp.id="nom";inp.type="text";inp.maxLength=60;inp.autocomplete="off";inp.value=alumne;inp.setAttribute("aria-describedby","avis-nom");lab.htmlFor="nom";av.id="avis-nom";av.setAttribute("role","alert");b.type="submit";
+ f.noValidate=true;f.onsubmit=e=>{e.preventDefault();const n=inp.value.trim().replace(/\s+/g," ");if(!n){av.textContent="Has d’escriure el teu nom per començar.";inp.focus();return}alumne=n;classifica(mescla(MESURES),0)};
+ f.append(lab,inp,av,b);joc.append(f)}
 function classifica(l,n){if(n===l.length)return ordena();
  net("Repte 1 de 3 · Mesura "+(n+1)+" de "+l.length,"Doctrina o disciplina?");const[t,k,ex]=l[n];
  joc.append(el("p","targeta",t));const o=el("div","opcions dos");
@@ -92,9 +102,10 @@ function pregunta(l,n){if(n===l.length)return final();net("Repte 3 de 3 · Pregu
  mescla(ops).forEach(t=>{const b=boto(t,()=>{const ok=t===ops[0];fets++;if(ok){punts++;r[2]++}
   o.querySelectorAll("button").forEach(x=>{x.disabled=true;x.classList.add(x.textContent===ops[0]?"be":x===b?"malament":"apagat")});marca();resposta(ok,ex,()=>pregunta(l,n+1),n+1<l.length?"Següent":"Veure el resultat")});o.append(b)});joc.append(o)}
 function final(){net("Repàs acabat",punts===TOTAL?"Ni la Inquisició et pot dir res!":punts>=16?"Molt bona feina!":punts>=10?"Vas per bon camí":"Encara no, però ja hi arribaràs");
+ const qui=el("div","qui");qui.append(el("strong","",alumne),el("span","",new Date().toLocaleString("ca-ES",{day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"})),el("span","","La Contrareforma i els conflictes religiosos"));joc.append(qui);
  joc.append(el("p","punts",punts+" / "+TOTAL));const u=el("ul","reptes");[["Classificar",MESURES],["Ordenar",FETS],["Respondre",PREGUNTES]].forEach(([t,a],i)=>u.append(el("li","",t+": "+r[i]+" de "+a.length)));joc.append(u);
  const m=[0,1,2].filter(i=>r[i]<[MESURES,FETS,PREGUNTES][i].length).sort((a,b)=>r[a]/[8,6,8][a]-r[b]/[8,6,8][b])[0];
  if(m!=null)joc.append(el("p","",["Torna a mirar les dues diapositives de les mesures de Trento.","Torna a mirar la diapositiva «Quan la fe agafa les armes».","Torna a llegir la síntesi final de la presentació."][m]));
- joc.append(boto("Torna-hi",inici,"gran"))}
+ joc.append(el("p","captura","Fes ara la captura de pantalla: hi han de sortir el teu nom, la data i els punts."),boto("Torna-hi",inici,"gran"))}
 inici();
 </script></body></html>
