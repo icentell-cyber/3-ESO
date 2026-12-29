@@ -75,7 +75,7 @@ function resposta(ok,text,seg,etiqueta){const d=el("div","resp"+(ok?" ok":""));d
 function inici(){punts=0;fets=0;r=[0,0,0];net("","Repàs digital: et rendeixes?");
  joc.append(el("p","","La Contrareforma i els conflictes religiosos, en tres reptes. Dura uns deu minuts."));
  const u=el("ul","reptes");["Classifica vuit mesures de Trento","Ordena sis fets","Respon vuit preguntes"].forEach(x=>u.append(el("li","",x)));joc.append(u);
- joc.append(el("p","","Són "+TOTAL+" punts. No compta per a nota i no es guarda res: pots equivocar-te tant com vulguis."),boto("Comença",()=>classifica(mescla(MESURES),0),"gran"))}
+ joc.append(el("p","","Són "+TOTAL+" punts. Compta per a nota. Fes una captura del resultat i lliura-la."),boto("Comença",()=>classifica(mescla(MESURES),0),"gran"))}
 function classifica(l,n){if(n===l.length)return ordena();
  net("Repte 1 de 3 · Mesura "+(n+1)+" de "+l.length,"Doctrina o disciplina?");const[t,k,ex]=l[n];
  joc.append(el("p","targeta",t));const o=el("div","opcions dos");
