@@ -48,11 +48,7 @@ const CAS = {
           "tipus": "document",
           "paper": "mecanografiat",
           "text": "<div class=\"acta\"><p>Florència · 17 d’octubre de 1438</p><h2>Què ha passat?</h2><p>Aquest matí el vigilant ha obert el magatzem de la catedral. Ha trobat Matteo mort darrere la taula. Algú li havia donat un cop al cap. Ha mort a l’instant.</p><h2>Què hi havia?</h2><p>A prop de la mà hi havia un tros de rebut. Els diners encara eren a terra. Faltava el llibre on apuntaven els pagaments.</p><h2>Què diu el vigilant?</h2><p>«Ahir vaig mirar el magatzem abans que entrés Matteo. Era buit. L’última persona que en va sortir duia un paquet embolicat amb roba. Quan havia entrat, no duia res. Vaig pensar que ja no hi quedava ningú.»</p><span>Investigació oberta</span></div>",
-          "portada": "instruccions",
-          "feina": [
-            "Llegeix les tres parts de l’informe.",
-            "Copia i completa «Ciutat… / Data de la troballa… / Víctima… / Objecte desaparegut…»."
-          ]
+          "portada": "instruccions"
         },
         {
           "id": "victima",
@@ -88,10 +84,6 @@ const CAS = {
           "text": [
             "Matteo comprovava que les obres rebessin el material que pagaven. Volia saber qui havia autoritzat un pagament de 84 florins. Els florins eren monedes.",
             "Estava casat amb Beatrice. Enviava diners a una altra casa. També havia fet fora un aprenent i havia discutit amb la família per una herència."
-          ],
-          "feina": [
-            "Busca quants diners revisava Matteo.",
-            "Completa «Matteo volia saber…»."
           ]
         },
         {
@@ -110,10 +102,6 @@ const CAS = {
           ],
           "text": [
             "El magatzem té una sola porta. El vigilant controla qui hi passa. La finestra és alta i té reixa. Ni el pany ni la reixa estan trencats."
-          ],
-          "feina": [
-            "Amplia la foto i localitza els tres números grocs.",
-            "Escriu 1, 2 i 3. Al costat de cada número, apunta què veus. Al 3, explica què hi falta segons l’informe."
           ]
         },
         {
@@ -126,12 +114,55 @@ const CAS = {
             "2 · Si algú buscava diners, com expliques que la bossa encara sigui aquí?",
             "3 · Per què algú es voldria endur el llibre dels pagaments?"
           ],
-          "portada": "elements",
-          "feina": [
-            "Torna a mirar els tres objectes. Diferencia el que veus del que imagines.",
-            "Afegeix una idea a cada número del dibuix o de la llista anterior. Comença amb «Crec que…»."
-          ]
+          "portada": "elements"
         }
+      ],
+      "fitxa": [
+        "Estudi de l’escena del crim",
+        [
+          [
+            "Identifico el cas",
+            "Llegeix l’informe i la fitxa de la víctima.",
+            "Ciutat i data de la troballa → …",
+            "Lloc exacte → …",
+            "Nom i edat de la víctima → …",
+            "La seva feina era …",
+            "Va morir perquè …"
+          ],
+          [
+            "Observo la fotografia",
+            "Amplia la reconstrucció. Copia la taula amb tres files. Escriu primer què veus i després què creus que vol dir.",
+            [
+              [
+                "Número",
+                "Què hi veig?",
+                "Què em fa pensar?"
+              ],
+              [
+                "1 · Mà",
+                "…",
+                "…"
+              ],
+              [
+                "2 · Terra",
+                "…",
+                "…"
+              ],
+              [
+                "3 · Prestatge",
+                "…",
+                "…"
+              ]
+            ]
+          ],
+          [
+            "Formulo una hipòtesi",
+            "Consulta «Elements que cal investigar». Una hipòtesi és una possible explicació.",
+            "El vigilant va veure …",
+            "El vigilant va donar per fet que …",
+            "Crec que algú buscava … perquè …"
+          ]
+        ]
       ]
     },
     {
@@ -185,10 +216,6 @@ const CAS = {
                 "Li vaig dir que no la coneixia. Em feia vergonya que la gent ho sabés."
               ]
             }
-          ],
-          "feina": [
-            "Clica les tres preguntes. Llegeix les respostes una per una.",
-            "Fila de Beatrice · Quin problema tenia amb Matteo? On diu que era? Anota què va veure a la paret."
           ]
         },
         {
@@ -236,10 +263,6 @@ const CAS = {
                 "L’armari de casa seva. Hi buscava el testament, el paper que diu qui rep l’herència."
               ]
             }
-          ],
-          "feina": [
-            "Clica les tres preguntes. Llegeix les respostes una per una.",
-            "Fila de Lorenzo · Quin problema tenia amb Matteo? On diu que era? Anota què representaven les portes."
           ]
         },
         {
@@ -287,10 +310,6 @@ const CAS = {
                 "No. Si algú diu que em va veure, em confon amb una altra persona."
               ]
             }
-          ],
-          "feina": [
-            "Clica les tres preguntes. Llegeix les respostes una per una.",
-            "Fila de Giuliano · Quin problema tenia amb Matteo? On diu que era? Anota quina feina diu que ja estava acabada."
           ]
         },
         {
@@ -338,14 +357,58 @@ const CAS = {
                 "No tenia permís del meu antic mestre per treballar allà. Necessitava diners."
               ]
             }
-          ],
-          "feina": [
-            "Clica les tres preguntes. Llegeix les respostes una per una.",
-            "Fila de Tommaso · Quin problema tenia amb Matteo? On diu que era? Anota quina feina encara faltava acabar."
           ]
         }
       ],
-      "avis": "Una coartada és el que explica una persona per demostrar que era en un altre lloc. Cal comprovar-la."
+      "avis": "Una coartada és el que explica una persona per demostrar que era en un altre lloc. Cal comprovar-la.",
+      "fitxa": [
+        "Interrogatori dels sospitosos",
+        [
+          [
+            "Comparo les declaracions",
+            "Obre els quatre retrats i clica les tres preguntes de cada persona. Copia la taula una vegada. Deixa espai per afegir pistes més endavant.",
+            [
+              [
+                "Nom",
+                "Quin problema tenia amb Matteo?",
+                "On diu que era?",
+                "Quin detall puc comprovar?"
+              ],
+              [
+                "Beatrice",
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "Lorenzo",
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "Giuliano",
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "Tommaso",
+                "…",
+                "…",
+                "…"
+              ]
+            ]
+          ],
+          [
+            "Trio una coartada per comprovar",
+            "Una coartada és l’explicació que dona algú per demostrar que era en un altre lloc.",
+            "Vull comprovar què diu …",
+            "Per fer-ho, buscaré …",
+            "De moment sospito de … perquè …"
+          ]
+        ]
+      ]
     },
     {
       "id": "testimonis",
@@ -391,10 +454,6 @@ const CAS = {
                 "Cal comprovar les dates. Una cosa és dibuixar un projecte i una altra és construir-lo."
               ]
             }
-          ],
-          "feina": [
-            "Busca qui va dissenyar la cúpula de Florència i com es va construir.",
-            "Completa la fitxa de Filippo Brunelleschi. Escriu l’ofici, una aportació i què et permet comprovar. Apunta la font."
           ]
         },
         {
@@ -434,10 +493,6 @@ const CAS = {
                 "Penseu on treballen els artistes abans de portar una porta al baptisteri."
               ]
             }
-          ],
-          "feina": [
-            "Busca qui va fer les portes del baptisteri i de quin material són.",
-            "Completa la fitxa de Lorenzo Ghiberti. Escriu l’ofici, una aportació i què et permet comprovar. Apunta la font."
           ]
         },
         {
@@ -477,12 +532,30 @@ const CAS = {
                 "Busqueu les meves paraules. Dic que és gran. Dic també quan van acabar cada part?"
               ]
             }
-          ],
-          "feina": [
-            "Busca què va escriure Alberti i què vol dir humanisme.",
-            "Completa la fitxa de Leon Battista Alberti. Escriu l’ofici, una aportació i què et permet comprovar. Apunta la font."
           ]
         }
+      ],
+      "fitxa": [
+        "Els personatges reals del Renaixement",
+        [
+          [
+            "Investigo tres persones reals",
+            "Copia aquest model tres vegades. Fes una fitxa per a Brunelleschi, una per a Ghiberti i una per a Alberti. Consulta els apunts i les fonts del pas 5.",
+            "Nom i època → …",
+            "Ofici → …",
+            "Una obra o un text seu → …",
+            "Va aportar …",
+            "M’ajuda a entendre …",
+            "Ho he trobat a …"
+          ],
+          [
+            "Relaciono les seves idees",
+            "Compara dues de les tres fitxes. Les entrevistes del joc són inventades.",
+            "He triat … i …",
+            "Tenen en comú …",
+            "Una diferència és …"
+          ]
+        ]
       ]
     },
     {
@@ -507,11 +580,7 @@ const CAS = {
               "llest": true
             }
           ],
-          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>«Matteo, el petit pregunta per què no pot dir-te pare quan et troba al mercat. Ahir va venir la teva esposa. Demà ens veurem a l’església. No pots continuar pagant dues cases amb promeses.» Signa Lucia. La carta porta data de 15 d’octubre.</p></details>",
-          "feina": [
-            "Lucia escriu a Matteo. El nen vol dir-li «pare». Lucia parla de dues cases.",
-            "Qui podia enfadar-se si llegia la carta? Per què?"
-          ]
+          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>«Matteo, el petit pregunta per què no pot dir-te pare quan et troba al mercat. Ahir va venir la teva esposa. Demà ens veurem a l’església. No pots continuar pagant dues cases amb promeses.» Signa Lucia. La carta porta data de 15 d’octubre.</p></details>"
         },
         {
           "id": "p2",
@@ -529,11 +598,7 @@ const CAS = {
               "llest": true
             }
           ],
-          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>«Si em portes dotze florins abans que tanquin, ningú no veurà el rebut del dia 12. Si no vens, demà el llegiran davant de tothom.» La lletra coincideix amb la de Matteo. No hi consta el destinatari.</p></details>",
-          "feina": [
-            "Matteo demana diners a algú. Si no paga, ensenyarà un rebut. No hi ha cap nom.",
-            "Quants florins demana? De quin dia és el rebut?"
-          ]
+          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>«Si em portes dotze florins abans que tanquin, ningú no veurà el rebut del dia 12. Si no vens, demà el llegiran davant de tothom.» La lletra coincideix amb la de Matteo. No hi consta el destinatari.</p></details>"
         },
         {
           "id": "p3",
@@ -551,11 +616,7 @@ const CAS = {
               "llest": true
             }
           ],
-          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>10 d’octubre | Transport de pedra fins a la plaça | 8 florins | marca de l’estrella.</p><p>12 d’octubre | Col·locació definitiva de tots els blocs de marbre de la llanterna de la cúpula | 84 florins cobrats | marca del compàs amb dues ratlles.</p><p>14 d’octubre | Reparació d’un carro | 3 florins | marca de la roda.</p></details>",
-          "feina": [
-            "Un registre és una llista de pagaments. Mira només la fila del 12 d’octubre.",
-            "Quina feina es va cobrar? Apunta el preu i dibuixa la marca."
-          ]
+          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>10 d’octubre | Transport de pedra fins a la plaça | 8 florins | marca de l’estrella.</p><p>12 d’octubre | Col·locació definitiva de tots els blocs de marbre de la llanterna de la cúpula | 84 florins cobrats | marca del compàs amb dues ratlles.</p><p>14 d’octubre | Reparació d’un carro | 3 florins | marca de la roda.</p></details>"
         },
         {
           "id": "p4",
@@ -573,11 +634,7 @@ const CAS = {
               "llest": true
             }
           ],
-          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>Un albarà de Lorenzo porta una estrella. El rebut de la reparació del carro porta una roda. En un contracte anterior signat per Giuliano Ferri hi ha un compàs amb dues ratlles. Un altre taller fa servir un compàs amb una sola ratlla.</p></details>",
-          "feina": [
-            "Cada taller té un símbol. Hi ha dos compassos. Compta les ratlles de cadascun.",
-            "Quin nom hi ha al costat de la marca que has dibuixat a P3?"
-          ]
+          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>Un albarà de Lorenzo porta una estrella. El rebut de la reparació del carro porta una roda. En un contracte anterior signat per Giuliano Ferri hi ha un compàs amb dues ratlles. Un altre taller fa servir un compàs amb una sola ratlla.</p></details>"
         },
         {
           "id": "p5",
@@ -595,11 +652,7 @@ const CAS = {
               "llest": true
             }
           ],
-          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>Fragment A, al costat de Matteo. «He rebut vuitanta-quatre florins per la col·locació…»</p><p>Fragment B, dins la bossa de Ferri. «…definitiva dels blocs de la llanterna. G. Ferri.»</p><p>Els marges i una taca de tinta encaixen. Al dors, Matteo va escriure «Comproveu-ho a l’obra».</p></details>",
-          "feina": [
-            "Un tros era al costat de Matteo. L’altre era a la bossa de Ferri. Mira on encaixa la taca.",
-            "Què es va pagar? Qui signa? Compara la quantitat amb P3."
-          ]
+          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>Fragment A, al costat de Matteo. «He rebut vuitanta-quatre florins per la col·locació…»</p><p>Fragment B, dins la bossa de Ferri. «…definitiva dels blocs de la llanterna. G. Ferri.»</p><p>Els marges i una taca de tinta encaixen. Al dors, Matteo va escriure «Comproveu-ho a l’obra».</p></details>"
         },
         {
           "id": "p6",
@@ -617,11 +670,7 @@ const CAS = {
               "llest": true
             }
           ],
-          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>16 d’octubre</p><p>17.30 · Matteo entra sol.</p><p>17.40 em demana llum.</p><p>17.45 entra el titular del compàs de dues ratlles. Li reconec la cara i comprovo el segell.</p><p>18.05 surt amb un paquet.</p><p>18.10 tanco. No ha passat ningú més. Conservo l’única clau fins a l’obertura de l’endemà.</p></details>",
-          "feina": [
-            "El vigilant apuntava les entrades i sortides. Compara el símbol amb P4.",
-            "Escriu què passa a les 17.40, 17.45 i 18.05. Qui portava un paquet?"
-          ]
+          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>16 d’octubre</p><p>17.30 · Matteo entra sol.</p><p>17.40 em demana llum.</p><p>17.45 entra el titular del compàs de dues ratlles. Li reconec la cara i comprovo el segell.</p><p>18.05 surt amb un paquet.</p><p>18.10 tanco. No ha passat ningú més. Conservo l’única clau fins a l’obertura de l’endemà.</p></details>"
         },
         {
           "id": "p7",
@@ -639,12 +688,30 @@ const CAS = {
               "llest": true
             }
           ],
-          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>A casa de Ferri, embolicat en roba, apareix el llibre absent del magatzem. La coberta té les inicials de Matteo. Hi falta el full corresponent al 12 d’octubre.</p></details>",
-          "feina": [
-            "Un escorcoll és una cerca que fa la policia. Mira què troba i quin full falta.",
-            "On era el llibre? Quin dia falta? Busca el mateix dia a les altres proves."
-          ]
+          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>A casa de Ferri, embolicat en roba, apareix el llibre absent del magatzem. La coberta té les inicials de Matteo. Hi falta el full corresponent al 12 d’octubre.</p></details>"
         }
+      ],
+      "fitxa": [
+        "Anàlisi de les set proves",
+        [
+          [
+            "Estudio els documents",
+            "Obre les proves d’una en una. Si et costa llegir la lletra, desplega el text. Copia i completa una línia per prova.",
+            "P1 · Lucia escriu a … El nen li vol dir …",
+            "P2 · Matteo demana … florins. Parla del rebut del dia …",
+            "P3 · El 12 d’octubre es van pagar … florins per … Dibuixo la marca → …",
+            "P4 · La marca que he dibuixat correspon a … Ho sé perquè …",
+            "P5 · Un tros del rebut era a … i l’altre a … La signatura diu …",
+            "P6 · A les 17.40 … A les 17.45 … A les 18.05 …",
+            "P7 · El llibre era a … Hi faltava el full del dia …"
+          ],
+          [
+            "Comparo dues proves",
+            "Torna a la taula del pas 2. Al costat de cada nom escriu «coincideix», «es contradiu» o «falta informació». Podràs revisar-ho al pas 5.",
+            "La prova P… i la prova P… tenen en comú …",
+            "Això em fa pensar que …"
+          ]
+        ]
       ]
     },
     {
@@ -673,10 +740,6 @@ const CAS = {
               "peu": "Alberti · Inici del primer llibre en una edició de 1547. El fragment del pròleg és a sota.",
               "llest": true
             }
-          ],
-          "feina": [
-            "Llegeix la frase en català. Quina part exagera Alberti?",
-            "Copia només quatre paraules del fragment. Explica què admira Alberti. Diu quan es va acabar la llanterna?"
           ]
         },
         {
@@ -705,10 +768,6 @@ const CAS = {
               "peu": "La llanterna de marbre blanc",
               "llest": true
             }
-          ],
-          "feina": [
-            "Localitza la torre blanca. Busca quan en van aprovar el disseny i quan en van posar la primera pedra.",
-            "Fes una línia del temps. Afegeix la factura P3 de 1438. Es podia haver fet aquella feina? Per què?"
           ]
         },
         {
@@ -738,10 +797,6 @@ const CAS = {
               "peu": "Porta del Paradís · Vista de conjunt",
               "llest": true
             }
-          ],
-          "feina": [
-            "Amplia les portes. Compara la forma dels requadres. Quina estava acabada el 1438?",
-            "Escriu «Lorenzo descriu… / Tommaso descriu…». Anota un detall que ho demostri per a cadascun."
           ]
         },
         {
@@ -762,12 +817,69 @@ const CAS = {
               "peu": "Masaccio · La Trinitat, Santa Maria Novella",
               "llest": true
             }
-          ],
-          "feina": [
-            "Mira la part de baix del fresc. Torna a llegir què diu Beatrice.",
-            "Escriu dos detalls que coincideixin. Això demostra que Beatrice hi era aquella tarda?"
           ]
         }
+      ],
+      "fitxa": [
+        "Les obres d’art i les fonts històriques",
+        [
+          [
+            "F1 · Llegeixo Alberti",
+            "Llegeix la traducció del pròleg.",
+            "Quatre paraules del fragment → «…»",
+            "Alberti admira … El text no demostra …"
+          ],
+          [
+            "F2 · La cúpula i la llanterna",
+            "Mira les dues fotografies. Consulta les dates i ordena els fets en una línia del temps.",
+            "Final de la cúpula → …",
+            "Aprovació del projecte de la llanterna → …",
+            "Factura P3 → …",
+            "Primera pedra de la llanterna → …",
+            "L’any del crim, la feina de la factura era possible / impossible perquè …"
+          ],
+          [
+            "F3 · Les portes de Ghiberti",
+            "Compara els requadres de bronze i les escenes. Revisa què van dir Lorenzo i Tommaso.",
+            [
+              [
+                "Porta",
+                "Forma dels requadres",
+                "Què expliquen?",
+                "Estava acabada el 1438?"
+              ],
+              [
+                "Nord",
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "Paradís",
+                "…",
+                "…",
+                "…"
+              ]
+            ],
+            "Lorenzo descriu … Ho sé perquè …",
+            "Tommaso descriu … Ho sé perquè …"
+          ],
+          [
+            "F4 · La Trinitat de Masaccio",
+            "Amplia el fresc. Compara’l amb la declaració de Beatrice.",
+            "Els dos detalls que coincideixen són … i …",
+            "Això demostra … però no demostra …"
+          ],
+          [
+            "Preparo les dues obres del judici",
+            "Copia el model dues vegades. Una per a la cúpula i una per a la Porta Nord. Consulta les fitxes dels museus i els apunts.",
+            "Títol i autor → …",
+            "Lloc, dates i material → …",
+            "Detall que assenyalaré a la imatge → …",
+            "Aquest detall és important perquè …",
+            "Font consultada → …"
+          ]
+        ]
       ]
     },
     {
@@ -794,12 +906,31 @@ const CAS = {
             "<strong>Defenseu l’acusació.</strong> Quan va morir Matteo? Qui hi va entrar després? Identifiqueu la persona acusada, el mòbil i dues proves numerades. Descarteu una alternativa.",
             "<strong>Acrediteu les fonts.</strong> Indiqueu autor o institució, títol i enllaç de cada imatge i text. Separeu les fonts reals de les proves inventades. Deixeu-ho en pantalla."
           ],
-          "nota": "Canva de 4 minuts. Dediqueu 3 minuts als punts 1–7 i 1 minut als punts 8–9. Cadascú explica una obra amb títol, autoria, data, lloc, tècnica i un detall marcat. Investigueu les quatre coartades a la llibreta. Lliureu el Canva per Classroom.",
-          "feina": [
-            "Escriu una frase a la llibreta abans de parlar amb la parella. «Acuso… perquè les proves P… i P… indiquen que…».",
-            "Feu una diapositiva per número. Les fitxes dels sospitosos es queden a la llibreta."
-          ]
+          "nota": "Canva de 4 minuts. Dediqueu 3 minuts als punts 1–7 i 1 minut als punts 8–9. Cadascú explica una obra amb títol, autoria, data, lloc, tècnica i un detall marcat. Investigueu les quatre coartades a la llibreta. Lliureu el Canva per Classroom."
         }
+      ],
+      "fitxa": [
+        "Preparació del judici",
+        [
+          [
+            "Escric la meva acusació",
+            "Primer treballa individualment. Revisa les taules i les proves abans de parlar amb la parella.",
+            "Acuso …",
+            "Crec que ho va fer perquè …",
+            "Va tenir l’oportunitat de fer-ho quan …",
+            "La prova P… demostra …",
+            "La prova P… també indica …",
+            "He descartat … perquè …"
+          ],
+          [
+            "Preparo la meva intervenció",
+            "Ara compareu les conclusions i repartiu-vos les dues obres.",
+            "Jo explicaré …",
+            "A la imatge assenyalaré …",
+            "Això ens ajuda a entendre el cas perquè …"
+          ]
+        ],
+        "Obriu el guió del judici i feu un sol Canva de 10 diapositives per parella. Incloeu les tres persones reals, les dues obres amb detalls marcats i una frase d’Alberti. Cadascú explica una obra. Assageu 4 minuts i lliureu el Canva a Classroom."
       ]
     }
   ],
@@ -811,31 +942,5 @@ const CAS = {
     "<a href=\"https://commons.wikimedia.org/wiki/File%3ATip_of_Brunelleschi%E2%80%99s_dome.jpg\">F2 · Llanterna · Maksim Sokolov (maxergon.com)</a> · Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · Mida reduïda.",
     "<a href=\"https://commons.wikimedia.org/wiki/File%3APorta_nord_del_battistero.JPG\">F3 · Porta Nord · Sailko</a> · Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by/2.5/\">CC BY 2.5</a> · Mida reduïda.",
     "<a href=\"https://commons.wikimedia.org/wiki/File%3ALorenzo_ghiberti%2C_porta_del_paradiso%2C_1425-52%2C_00.JPG\">F3 · Porta del Paradís · Sailko</a> · Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · Mida reduïda."
-  ],
-  "passes": [
-    [
-      "Inspeccioneu el magatzem",
-      "Llegeix l’informe. Anota lloc, data i víctima. A la foto, mira els números 1, 2 i 3. Escriu què hi veus."
-    ],
-    [
-      "Pregunteu als quatre sospitosos",
-      "Copia aquests títols en una taula. Nom | Motiu | On diu que era? | Prova | Ho puc confirmar? Fes una fila per persona. Deixa les dues últimes columnes per a després."
-    ],
-    [
-      "Conegueu tres persones reals",
-      "Escriu tres fitxes curtes. Nom | Ofici | Què va fer? | Quina pista m’ajuda a entendre? Consulta també les obres del pas 5."
-    ],
-    [
-      "Compareu set pistes",
-      "Escriu P1, P2, P3… fins a P7. Al costat de cada número, respon la pregunta en una frase. Completa la taula del pas 2."
-    ],
-    [
-      "Investigueu l’art de Florència",
-      "Busca les dates i els detalls que et demana cada fitxa. Anota la font. Marca una diferència entre les portes. Compara la factura amb la data de construcció de la llanterna."
-    ],
-    [
-      "Prepareu el judici",
-      "Escriu a qui acuses i per què. Cita dues proves. Després, feu un Canva per parella. Cadascú explica una obra. Lliureu-lo a Classroom."
-    ]
   ]
 }

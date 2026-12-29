@@ -178,3 +178,16 @@ dialog{color:inherit;border:0;padding:0}dialog::backdrop{background:#0d0a07d9}
 .lectura .cos-doc details summary{cursor:pointer;font-weight:bold;color:#6b261b;padding:12px 0}
 .lectura .cos-doc details p{line-height:1.55}.lectura .cos-doc details{font:1.1rem/1.5 system-ui,sans-serif}
 @media(max-width:640px){.inicia{width:calc(100% - 32px)}.ordre{padding:14px}.barra{font-size:16px}.vista-peca .paperfoto:has(img[src$=".webp"]){max-width:100%}}
+
+.espai .taula{padding-bottom:36px}.espai .taula.n1{grid-template-columns:1fr;max-width:320px;margin:auto}
+.quadern-pas{max-width:940px;margin:12px auto 0;background:#fffdf6;color:#242321;box-shadow:0 3px 14px #39280d25;font:1.13rem/1.53 system-ui,sans-serif;scroll-margin-top:12px;border-top:6px solid #82241c}
+.quadern-pas:focus{outline:none}.quadern-pas h2{padding:28px 5% 12px;font:700 clamp(1.35rem,3vw,1.9rem)/1.22 Georgia,serif;text-transform:none}
+.quadern-pas .consigna{padding:16px 5%;background:#e2eee8;color:#183f37}.quadern-pas .consigna b{display:block;font-size:1.12em;margin-bottom:4px}
+.quadern-pas section{padding:22px 5% 10px}.quadern-pas h3{margin:0 0 10px;font:700 1.16em/1.35 system-ui,sans-serif;color:#202524}
+.quadern-pas .indicacio{color:#714221;background:#f8eedb;padding:10px 14px;font-size:.94em;margin:0 0 10px;border-left:4px solid #a47746}
+.quadern-pas .linia{padding:9px 0;border-bottom:1px solid #b2c6d4}
+.quadern-pas section:last-child{padding-bottom:32px}
+.quadern-pas .graella{margin:14px 0}.graella table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.94em}.graella th,.graella td{border:1px solid #93a6a8;text-align:left;padding:10px;overflow-wrap:anywhere;vertical-align:top}.graella th{background:#e8eeed}.graella td{height:48px}
+.quadern-pas aside{background:#efe5ed;border-left:5px solid #653358;padding:20px 5%}.quadern-pas aside a{display:inline-block;font-weight:bold;margin-top:12px}
+.espai>.continua{max-width:940px;margin:0 auto 60px}.barra a[href$="/fitxa"]{font-weight:bold;color:#79211d}
+@media(max-width:600px){.graella table{font-size:.83rem}.graella td,.graella th{padding:6px 4px;hyphens:auto}.quadern-pas{font-size:1.04rem}.quadern-pas section{padding-inline:4%}.espai .taula{padding-bottom:16px}}

@@ -30,17 +30,29 @@
     tribunal: () => '<span class="cinta"></span><span class="lacre">Tribunal</span>'
   }
 
-  const ruta = !!CAS.passes
-  const primera = i => '#' + CAS.carpetes[i].id + '/' + CAS.carpetes[i].documents[0].id
-  const tasques = () => `<nav class="torna"><a href="#">← Expedient ${CAS.num}</a></nav><main class="tasques"><h1 id="titol" tabindex="-1">Què he de fer?</h1><p>Treballa amb la parella. Cadascú escriu a la seva llibreta. Copia només els títols i completa les frases. No copiïs les preguntes.</p><ol>${CAS.passes.map(([nom,ordre],i)=>`<li><h2>${i+1}. ${nom}</h2><p>${ordre}</p><a href="${primera(i)}">Obre el pas ${i+1} →</a></li>`).join('')}</ol><p><strong>Per acabar</strong> · Llibreta individual i un sol Canva per parella. Comproveu que hi apareixen tres persones reals, dues obres i una font escrita.</p></main>`
-  function missio(c,d){
-    if (!ruta || !d.feina) return ''
-    let i=CAS.carpetes.indexOf(c)
-    return `<section class="ordre"><a href="#tasques">Pas ${i+1} de 6 · Veure totes les tasques</a><p><b>${['Observa','Llegeix','Busca','Pista','Investiga','Llibreta'][i]}</b> ${d.feina[0]}</p><p><b>${i===5?'Canva':'Llibreta'}</b> ${d.feina[1]}</p></section>`
+  const pas = c => c.fitxa ? 'Pas '+(CAS.carpetes.indexOf(c)+1) : 'Carpeta '+c.num
+  const nomPas = c => (c.fitxa ? pas(c)+'. ' : '') + c.titol
+  const taulaFitxa = rows => '<div class="graella"><table>'+rows.map((row,i)=>'<tr>'+row.map(x=>i?'<td>'+x+'</td>':'<th scope="col">'+x+'</th>').join('')+'</tr>').join('')+'</table></div>'
+  function quadern(c){
+    if(!c.fitxa)return ''
+    const [nom,blocs,canva]=c.fitxa, seg=CAS.carpetes[CAS.carpetes.indexOf(c)+1]
+    return `<section class="quadern-pas" id="feina" tabindex="-1">
+    <h2>Tasques del ${pas(c)}: ${nom}</h2>
+    <p class="consigna"><b>Copia i completa a la teva llibreta</b>Escriu el títol i copia els apartats numerats, les frases i les taules. Substitueix els punts suspensius per les teves respostes. Les indicacions de color marró només s’han de llegir.</p>
+    ${blocs.map(([t,guia,...items],i)=>`<section><h3>${i+1}. ${t}</h3><p class="indicacio"><b>Només llegeix</b> · ${guia}</p>${items.map(x=>Array.isArray(x)?taulaFitxa(x):'<p class="linia">'+x+'</p>').join('')}</section>`).join('')}
+    ${canva?`<aside><h3>Canva en parella · No ho copiïs</h3><p>${canva}</p><a href="#${c.id}/${c.documents[0].id}">Obre el guió de les 10 diapositives →</a></aside>`:''}
+    </section><a class="continua" href="${seg?'#'+seg.id:'#'}">${seg?nomPas(seg):'Torna a l’expedient'} →</a>`
   }
+
+
+
+
+
+
+
   function inici() {
     const fets = CAS.carpetes.reduce((n, c) => n + consultats(c), 0)
-    return `<nav class="torna"><a href="../../"><span aria-hidden="true">←</span> Torna a l’arxiu general</a></nav>${ruta?`<a class="inicia" href="#tasques"><strong>Comença aquí · Tasques</strong><span>6 passos · Què has de buscar i què has d’escriure →</span></a>`:""}
+    return `<nav class="torna"><a href="../../"><span aria-hidden="true">←</span> Torna a l’arxiu general</a></nav>
 <header class="cap"><div class="kraft"><span class="pestanya">Exp. ${CAS.num} · ${CAS.ciutat}</span><div class="full-cap">
 <p class="franja"><span>Arxiu d’Investigacions Històriques</span></p>
 <div class="cos-cap"><div class="esquerra"><span class="paperfoto"><img src="${CAS.foto.src}" alt="${CAS.foto.alt}"><span class="ma"${ploma(CAS.foto.nota)}>${CAS.foto.nota}</span></span></div>
@@ -48,18 +60,18 @@
 <dl>${CAS.fitxa.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}<div class="nomes-lector"><dt>Estat</dt><dd>${CAS.estat}</dd></div></dl></div></div><i class="gota" aria-hidden="true"></i></div></div></header>
 <main><h2 class="nomes-lector">Carpetes de l’expedient</h2><ul class="carpetes">${CAS.carpetes.map(c => {
       const n = consultats(c), t = c.documents.length
-      return `<li><a class="obj ${c.objecte}" href="#${c.id}"><span class="llom">Carpeta ${c.num}</span><span class="figura" aria-hidden="true">${OBJECTE[c.objecte](c)}</span><span class="placa"><strong>${c.titol}</strong><span class="compta${n === t ? ' tot' : ''}">${n} de ${t} ${t === 1 ? 'document consultat' : 'consultats'}</span></span></a></li>`
+      return `<li><a class="obj ${c.objecte}" href="#${c.id}"><span class="llom" aria-hidden="true">${pas(c)}</span><span class="figura" aria-hidden="true">${OBJECTE[c.objecte](c)}</span><span class="placa"><strong>${nomPas(c)}</strong><span class="compta${n === t ? ' tot' : ''}">${n} de ${t} ${t === 1 ? 'document consultat' : 'consultats'}</span></span></a></li>`
     }).join('')}</ul></main>
 <footer><p>Heu consultat <strong>${fets} de ${total}</strong> documents. Les marques es desen només en aquest navegador.</p><button type="button" id="reinicia"${fets ? '' : ' disabled'}>Reinicia les marques</button>
 ${CAS.credits.length ? `<details><summary>Crèdits de les imatges</summary><ul>${CAS.credits.map(x => `<li>${x}</li>`).join('')}</ul></details>` : ''}</footer>`
   }
 
-  const barra = (c, d) => `<nav class="barra" aria-label="Navegació de l’expedient"><a href="#"><span aria-hidden="true">←</span> Expedient ${CAS.num}</a>${d && c.documents.length > 1 ? `<a href="#${c.id}">Carpeta ${c.num}</a>` : ''}${ruta?`<a href="#tasques">Tasques</a>`:""}<span class="on">${CAS.titol}</span></nav>`
+  const barra = (c, d) => `<nav class="barra" aria-label="Navegació de l’expedient"><a href="#"><span aria-hidden="true">←</span> Expedient ${CAS.num}</a>${d && (c.fitxa || c.documents.length > 1) ? `<a href="#${c.id}">${pas(c)}</a>` : ''}${c.fitxa?`<a href="#${c.id}/fitxa">Tasques del ${pas(c)}</a>`:""}<span class="on">${CAS.titol}</span></nav>`
 
   function carpeta(c) {
-    return `${barra(c)}<main class="espai ${c.objecte}"><header class="cap-carpeta"><p>Carpeta ${c.num}</p><h1 id="titol" tabindex="-1">${c.titol}</h1></header>
-${c.avis ? `<p class="avis">${c.avis}</p>` : ''}
-${ruta?`<p class="ordre"><b>Pas ${CAS.carpetes.indexOf(c)+1}</b> ${CAS.passes[CAS.carpetes.indexOf(c)][1]}</p>`:""}<ul class="taula n${c.documents.length}">${c.documents.map(d => `<li><a class="peca ${d.tipus} ${d.paper || ''}" href="#${c.id}/${d.id}">${miniatura(d)}<span class="nom">${d.codi ? `<b>${d.codi}</b>` : ''}<span>${d.nom}${d.autor ? `<small>${d.autor}</small>` : ''}</span></span>${marca(vistos.has(clau(c, d)))}</a></li>`).join('')}</ul></main>`
+    return `${barra(c)}<main class="espai ${c.objecte}"><header class="cap-carpeta"><h1 id="titol" tabindex="-1">${nomPas(c)}</h1></header>
+
+<ul class="taula n${c.documents.length}">${c.documents.map(d => `<li><a class="peca ${d.tipus} ${d.paper || ''}" href="#${c.id}/${d.id}">${miniatura(d)}<span class="nom">${d.codi ? `<b>${d.codi}</b>` : ''}<span>${d.nom}${d.autor ? `<small>${d.autor}</small>` : ''}</span></span>${marca(vistos.has(clau(c, d)))}</a></li>`).join('')}</ul>${quadern(c)}</main>`
   }
   function miniatura(d) {
     if(d.portada) return `<span class="vista-peca"><span class="paperfoto"><img alt="" src="${P}${d.portada}.webp"></span></span>`
@@ -75,7 +87,7 @@ ${ruta?`<p class="ordre"><b>Pas ${CAS.carpetes.indexOf(c)+1}</b> ${CAS.passes[CA
   const llista = (e, tag, que, n) => e.length ? `<${tag} class="punts">${e.map(x => `<li>${x}</li>`).join('')}</${tag}>` : `<${tag} class="punts buits">${Array(n).fill(`<li>${pendent(que)}</li>`).join('')}</${tag}>`
 
   function contingut(c, d) {
-    const cap = `<header class="cap-doc"><p>${d.codi ? `Prova ${d.codi}` : `Carpeta ${c.num}`}<span>Expedient ${CAS.num}</span></p><h1 id="titol" tabindex="-1">${d.nom}</h1>${d.autor ? `<p class="autor">${d.autor}</p>` : ''}</header>`
+    const cap = `<header class="cap-doc"><p>${d.codi ? `Prova ${d.codi}` : pas(c)}<span>Expedient ${CAS.num}</span></p><h1 id="titol" tabindex="-1">${d.nom}</h1>${d.autor ? `<p class="autor">${d.autor}</p>` : ''}</header>`
     if (d.tipus === 'fitxa') return `<article class="paper fitxa"><p class="franja"><span>Fitxa policial</span><span>Expedient ${CAS.num}</span></p><div class="dalt">${retrat(d)}<div><h1 id="titol" tabindex="-1">${d.titol || d.nom}</h1><dl>${d.dades.map(([k, v]) => `<div><dt>${k}</dt><dd>${v || '<em>Pendent d’incorporar</em>'}</dd></div>`).join('')}</dl></div></div>
 ${'text' in d ? `<section>${d.text ? text(d.text) : pendent('Informació')}</section>` : ''}${c.avis ? `<p class="avis">${c.avis}</p>` : ''}${d.interrogatori ? interrogatori(d) : ''}${d.recerca ? `<section><h2>Encàrrecs de recerca</h2>${llista(d.recerca, 'ol', 'Encàrrec', 2)}</section>` : ''}</article>`
     if (d.tipus === 'llista') return `<article class="paper ${d.paper}">${cap}${llista(d.elements, d.numerada ? 'ol' : 'ul', d.numerada ? 'Pregunta' : 'Element', d.numerada ? 5 : 4)}${d.nota ? `<p class="avis">${d.nota}</p>` : ''}</article>`
@@ -85,8 +97,8 @@ ${'text' in d ? `<section>${d.text ? text(d.text) : pendent('Informació')}</sec
   function document_(c, d) {
     const i = c.documents.indexOf(d), ant = c.documents[i - 1], seg = c.documents[i + 1], un = c.documents.length === 1
     const enllac = (x, t, cl) => x ? `<a class="${cl}" href="#${c.id}/${x.id}"><small>${t}</small>${x.codi ? x.codi + '. ' : ''}${x.nom}</a>` : '<span></span>'
-    return `${barra(c, d)}<main class="lectura ${c.objecte}${un ? ' sol' : ''}">${un ? '' : `<aside class="index"><h2>Carpeta ${c.num}<span>${c.titol}</span></h2><ul>${c.documents.map(x => `<li><a href="#${c.id}/${x.id}"${x === d ? ' aria-current="page"' : ''}>${x.codi ? `<b>${x.codi}</b>` : ''}<span>${x.nom}</span>${vistos.has(clau(c, x)) ? '<i title="Consultat"><span class="nomes-lector">Consultat</span></i>' : ''}</a></li>`).join('')}</ul></aside>`}
-<div class="columna">${missio(c,d)}${contingut(c, d)}${un ? '' : `<nav class="passa" aria-label="Documents de la carpeta">${enllac(ant, 'Anterior', 'ant')}${enllac(seg, 'Següent', 'seg')}</nav>`}${ruta&&!seg?`<a class="continua" href="${CAS.carpetes.indexOf(c)<5 ? primera(CAS.carpetes.indexOf(c)+1) : '#tasques'}">${CAS.carpetes.indexOf(c)<5?'Pas '+(CAS.carpetes.indexOf(c)+2)+' · '+CAS.passes[CAS.carpetes.indexOf(c)+1][0]:'Revisa les tasques'} →</a>`:''}</div></main>`
+    return `${barra(c, d)}<main class="lectura ${c.objecte}${un ? ' sol' : ''}">${un ? '' : `<aside class="index"><h2>${pas(c)}<span>${c.titol}</span></h2><ul>${c.documents.map(x => `<li><a href="#${c.id}/${x.id}"${x === d ? ' aria-current="page"' : ''}>${x.codi ? `<b>${x.codi}</b>` : ''}<span>${x.nom}</span>${vistos.has(clau(c, x)) ? '<i title="Consultat"><span class="nomes-lector">Consultat</span></i>' : ''}</a></li>`).join('')}</ul></aside>`}
+<div class="columna">${contingut(c, d)}${un ? '' : `<nav class="passa" aria-label="Documents de la carpeta">${enllac(ant, 'Anterior', 'ant')}${enllac(seg, 'Següent', 'seg')}</nav>`}${c.fitxa?`<a class="continua" href="#${c.id}/fitxa">Torna a les tasques del ${pas(c)} →</a>`:""}</div></main>`
   }
 
   let primer = true
@@ -94,12 +106,13 @@ ${'text' in d ? `<section>${d.text ? text(d.text) : pendent('Informació')}</sec
     if (visor.open) visor.close()
     const [idC, idD] = decodeURIComponent(location.hash.slice(1)).split('/')
     const c = CAS.carpetes.find(x => x.id === idC)
-    const d = c && (c.documents.find(x => x.id === idD) || (c.documents.length === 1 ? c.documents[0] : null))
+    const d = c && (c.documents.find(x => x.id === idD) || (!c.fitxa && c.documents.length === 1 ? c.documents[0] : null))
     if (d) { vistos.add(clau(c, d)); desa() }
-    app.innerHTML = ruta && idC==='tasques' ? tasques() : d ? document_(c, d) : c ? carpeta(c) : inici()
+    app.innerHTML = d ? document_(c, d) : c ? carpeta(c) : inici()
     actual = d
-    document.title = ruta && idC==='tasques' ? 'Tasques · '+CAS.titol : (d ? (d.codi ? d.codi + '. ' : '') + d.nom + ' · ' : c ? c.titol + ' · ' : '') + `Expedient ${CAS.num} · ${CAS.titol}`
-    if (!primer) { scrollTo(0, 0); document.getElementById('titol').focus({ preventScroll: true }) }
+    document.title = (d ? (d.codi ? d.codi + '. ' : '') + d.nom + ' · ' : c ? c.titol + ' · ' : '') + `Expedient ${CAS.num} · ${CAS.titol}`
+    if (c?.fitxa && idD==='fitxa') {const bloc = document.getElementById('feina'); bloc.focus({preventScroll:true}); bloc.scrollIntoView({block:'start'})}
+    else if (!primer) { scrollTo(0,0); document.getElementById('titol').focus({preventScroll:true}) }
     primer = false
   }
 
