@@ -38,7 +38,7 @@ const CAS = {
     ],
     [
       "Lloc del crim",
-      "Plataforma de les obres de la catedral"
+      "Una plataforma de les obres de la catedral"
     ]
   ],
   "carpetes": [
@@ -55,7 +55,7 @@ const CAS = {
           "tipus": "document",
           "paper": "mecanografiat",
           "portada": "instruccions",
-          "text": "<div class=\"acta\"><p>Milà · 24 de setembre de 1500</p><h2>Què ha passat?</h2><p>Ottavio inspeccionava unes maquetes dalt d’una plataforma. Algú l’ha empès i ha mort en caure.</p><h2>Què va veure l’aprenenta?</h2><p>Era a baix. Ha sentit una discussió i ha vist l’empenta. Una vela li tapava la cara de l’agressor. Al coll li penjava una placa rectangular amb dos motius tallats.</p><h2>Què hi havia?</h2><p>Al calaix d’Ottavio hi havia dues versions de la seva decisió, un projecte copiat i una denúncia sense enviar. També hi havia una làpida amb el seu nom. Era un regal de broma dels treballadors.</p><h2>Què donem per segur?</h2><p>Només els quatre candidats podien pujar a la plataforma. Cadascú duia una placa al coll, fixada amb una cinta i un segell de cera. Els segells continuaven intactes quan els van identificar.</p><span>Investigació oberta</span></div>"
+          "text": "<div class=\"acta\"><p>Milà · 24 de setembre de 1500</p><h2>Què ha passat?</h2><p>Ottavio era dalt d’una plataforma. Mirava les maquetes dels quatre projectes. Una maqueta és un edifici en petit. Algú l’ha empès i ha mort en caure.</p><h2>Què va veure l’aprenenta?</h2><p>Era a baix i va veure com l’empenyien. No va veure la cara de la persona. Va veure la placa que li penjava del coll. Hi havia dos arcs dibuixats.</p><h2>Què hi havia al calaix d’Ottavio?</h2><p>Uns papers sobre el taller. També hi havia una làpida amb el seu nom. Una làpida és la pedra que es posa en una tomba.</p><h2>Què donem per segur?</h2><p>Només els quatre candidats podien pujar a la plataforma. Cadascun duia la seva placa. Ningú no se la va canviar.</p><span>Investigació oberta</span></div>"
         },
         {
           "id": "victima",
@@ -89,8 +89,8 @@ const CAS = {
             ]
           ],
           "text": [
-            "Un picapedrer talla i treballa la pedra. Ottavio dirigia un taller de les obres de la catedral. Estava a punt de retirar-se.",
-            "Havia promès deixar el taller a la persona que presentés el millor disseny per a una capella. Aquell matí va descobrir que algú havia canviat les etiquetes de les maquetes. Una maqueta és un model petit d’un edifici."
+            "Un picapedrer talla la pedra. Ottavio dirigia un taller de les obres de la catedral. Aviat es volia retirar.",
+            "Havia promès el taller a qui fes el millor projecte per a una capella. S’hi presentaven quatre persones."
           ]
         },
         {
@@ -119,7 +119,7 @@ const CAS = {
           "tipus": "document",
           "paper": "inspector",
           "portada": "elements",
-          "text": "<p class=\"dia\">Milà, 24 de setembre de 1500</p><p>L’aprenenta va veure l’empenta. Una vela li tapava la cara de l’agressor.</p><p>Recorda una placa amb dos motius. Els descriu molt bé. Diu que l’ordre és important.</p><p>He trobat una làpida amb el nom d’Ottavio. M’ha fet esgarrifar.</p><p class=\"marge\"><s>Algú tenia preparada la seva mort.</s><br>Rectifico. La làpida era una broma dels treballadors per al dia que es retirés. Encara no sé què hi té a veure.</p>"
+          "text": "<p class=\"dia\">Milà, 24 de setembre de 1500</p><p>L’aprenenta recorda molt bé la placa. Tenia un arc a dalt i un altre a baix.</p><p>Hi ha un projecte copiat.</p><p>He trobat una làpida amb el nom d’Ottavio.</p><p class=\"marge\"><s>Algú tenia preparada la seva mort.</s><br>Rectifico. Encara no sé per què hi ha una làpida.</p>"
         }
       ],
       "fitxa": [
@@ -127,16 +127,14 @@ const CAS = {
         [
           [
             "Identifico el cas",
-            "Llegeix l’informe i la fitxa de la víctima. Si falta alguna dada, escriu «pendent de confirmar».",
-            "Ciutat i data → …",
-            "Lloc exacte → …",
-            "Nom i edat de la víctima → …",
-            "La seva feina era …",
+            "Llegeix l’informe i la fitxa de la víctima. Copia les frases i completa-les.",
+            "El crim va passar a … el dia …",
+            "La víctima és … Treballava de …",
             "Va morir perquè …"
           ],
           [
             "Observo l’escena del crim",
-            "Amplia la reconstrucció. Copia la taula amb tres files. Escriu primer què veus i després què creus que vol dir.",
+            "Mira la foto. La primera fila ja està feta. Fes igual les altres dues.",
             [
               [
                 "Número",
@@ -150,8 +148,8 @@ const CAS = {
               ],
               [
                 "2 · Maquetes",
-                "…",
-                "…"
+                "N’hi ha unes quantes damunt la taula",
+                "Ottavio les mirava per triar un projecte"
               ],
               [
                 "3 · Calaix",
@@ -161,10 +159,10 @@ const CAS = {
             ]
           ],
           [
-            "Formulo la meva primera hipòtesi",
-            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista i completa les dues frases. Encara no cal acusar ningú. Guarda la teva explicació per al judici.",
-            "Crec que …",
-            "Ho penso perquè …"
+            "Què en penso, de moment?",
+            "Tria una pista. Encara no has d’acusar ningú.",
+            "La pista que trio és …",
+            "Em fa pensar que …"
           ]
         ]
       ]
@@ -175,7 +173,7 @@ const CAS = {
       "titol": "Els sospitosos",
       "objecte": "fitxes",
       "objectiu": "Descobrir quin motiu tenia cadascú i on diu que era.",
-      "avis": "Una coartada és el que explica una persona per demostrar que era en un altre lloc a l’hora del crim. Per exemple, «Aquella tarda era al mercat amb la meva cosina». Sempre s’ha de comprovar.",
+      "avis": "El mòbil és el motiu. La coartada és on diu que era una persona a l’hora del crim. Per exemple, «Aquella tarda era al mercat». Sempre s’ha de comprovar.",
       "documents": [
         {
           "id": "pietro-bruni",
@@ -200,40 +198,34 @@ const CAS = {
             ],
             [
               "Relació amb la víctima",
-              "Nebot del mestre"
+              "Nebot d’Ottavio"
             ],
             [
               "Possible mòbil",
-              "Volia heretar el taller"
+              "Volia quedar-se el taller"
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">No diu on era. Diu en quin moment li van lligar la placa</span>"
+              "<span class=\"coartada\">No diu on era</span>"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Et corresponia el taller?",
+              "pregunta": "Per què estaves enfadat amb Ottavio?",
               "resposta": [
-                "Tinc el seu cognom. Resulta que per a ell això no valia ni un sac de pols."
+                "Soc el seu nebot i no em volia donar el taller."
               ]
             },
             {
               "pregunta": "Què vas agafar?",
               "resposta": [
-                "La clau del calaix. Volia saber a qui pensava deixar el negoci."
+                "La clau del calaix. Volia saber a qui donaria el taller."
               ]
             },
             {
-              "pregunta": "Recordes la teva placa?",
+              "pregunta": "Què podem mirar per comprovar-ho?",
               "resposta": [
-                "Me la van lligar quan va acabar de passar en Luca. Jo mirava on desava la clau el meu oncle."
-              ]
-            },
-            {
-              "pregunta": "Com podem comprovar el que dius?",
-              "resposta": [
-                "Mireu el registre de les cintes. I si no enteneu què hi ha tallat a les plaques, pregunteu a Giovanni Antonio Amadeo, que treballa a la catedral."
+                "Mireu les plaques. Si voleu entendre els arcs de la catedral, pregunteu a Amadeo."
               ]
             }
           ]
@@ -265,36 +257,30 @@ const CAS = {
             ],
             [
               "Possible mòbil",
-              "Li havien robat un dibuix"
+              "Li havien copiat un projecte"
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">No diu on era. Diu que el projecte de les roses és seu</span>"
+              "<span class=\"coartada\">No diu on era</span>"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Qui va traçar el projecte de les roses?",
+              "pregunta": "Per què estaves enfadada?",
               "resposta": [
-                "Jo. Tinc els esbossos i les punxades del compàs. Algú els va calcar mentre era fora."
+                "Algú va copiar el meu projecte de les roses i hi va posar el seu nom."
               ]
             },
             {
-              "pregunta": "Per què vas trencar una maqueta?",
+              "pregunta": "Què vas fer amb la maqueta?",
               "resposta": [
-                "Només en vaig arrencar la cartolina del nom. Duia el de la persona que m’havia robat el dibuix."
+                "Vaig intentar arrencar l’etiqueta amb el nom. No vaig poder."
               ]
             },
             {
-              "pregunta": "Quina era la teva ambició?",
+              "pregunta": "Què podem mirar per comprovar-ho?",
               "resposta": [
-                "Signar les meves pròpies obres."
-              ]
-            },
-            {
-              "pregunta": "Com podem comprovar el que dius?",
-              "resposta": [
-                "Compareu els dibuixos. Jo treballo amb les tres regles de Vitruvi, l’arquitecte romà. Un bon edifici ha de ser sòlid, útil i bell."
+                "Compareu els dibuixos. Jo segueixo les tres regles de Vitruvi. Un edifici ha de ser sòlid, útil i bell."
               ]
             }
           ]
@@ -322,40 +308,34 @@ const CAS = {
             ],
             [
               "Relació amb la víctima",
-              "Tallista. Li devia diners"
+              "Tallava la pedra al taller"
             ],
             [
               "Possible mòbil",
-              "Un deute que el lligava al taller deu anys més"
+              "Devia molts diners a Ottavio"
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">Va pujar abans de la festa. Ningú no ho confirma</span>"
+              "<span class=\"coartada\">Diu que va pujar i baixar abans. Ningú no ho confirma</span>"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Què devies al mestre?",
+              "pregunta": "Per què tenies problemes amb Ottavio?",
               "resposta": [
-                "Una fortuna. Em perdonava el deute si em quedava al taller deu anys més."
+                "Li devia molts diners. Havia de treballar per a ell deu anys més."
               ]
             },
             {
-              "pregunta": "Per què et vas endur la làpida?",
+              "pregunta": "Què en saps, de la làpida?",
               "resposta": [
-                "La broma era meva. Després de la caiguda em va semblar monstruosa."
+                "La vam encarregar els treballadors. Era una broma."
               ]
             },
             {
-              "pregunta": "On eres?",
+              "pregunta": "Què podem mirar per comprovar-ho?",
               "resposta": [
-                "Vaig pujar abans de la festa. No tinc ningú que ho confirmi."
-              ]
-            },
-            {
-              "pregunta": "Com podem comprovar el que dius?",
-              "resposta": [
-                "Compareu les plaques amb els edificis. Per als arcs de la catedral, busqueu Amadeo. Per als de San Satiro, busqueu Bramante."
+                "Mireu les plaques. Si voleu entendre l’arc de San Satiro, pregunteu a Bramante."
               ]
             }
           ]
@@ -383,40 +363,34 @@ const CAS = {
             ],
             [
               "Relació amb la víctima",
-              "Constructora de maquetes"
+              "Feia les maquetes"
             ],
             [
               "Possible mòbil",
-              "Ottavio es feia enrere d’una promesa"
+              "Ottavio li havia promès el taller i es feia enrere"
             ],
             [
               "Coartada",
-              "<span class=\"coartada\">No diu on era. Diu com va aprendre a dibuixar</span>"
+              "<span class=\"coartada\">No diu on era</span>"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Qui t’ensenyava perspectiva?",
+              "pregunta": "Per què estaves enfadada amb Ottavio?",
               "resposta": [
-                "Copiava els dibuixos del mestre. Com tothom."
+                "Em va prometre el taller i després va canviar d’idea. Jo ja m’havia venut la casa."
               ]
             },
             {
-              "pregunta": "I el projecte de les roses?",
+              "pregunta": "Qui va fer el projecte de les roses?",
               "resposta": [
-                "Me’l van atribuir. No penso renunciar al taller perquè algú cridi més que jo."
+                "És meu. Hi ha el meu nom."
               ]
             },
             {
-              "pregunta": "Què discutíeu?",
+              "pregunta": "Què podem mirar per comprovar-ho?",
               "resposta": [
-                "Ottavio es volia desdir de la seva promesa. Jo ja havia venut casa meva per comprar eines."
-              ]
-            },
-            {
-              "pregunta": "Com podem comprovar el que dius?",
-              "resposta": [
-                "Vaig aprendre copiant dibuixos. El millor exemple és el cor que va fer Bramante a San Satiro. Mireu-lo de cara i de costat."
+                "Vaig aprendre a dibuixar copiant obres de Bramante. Mireu el cor de San Satiro."
               ]
             }
           ]
@@ -427,35 +401,30 @@ const CAS = {
         [
           [
             "Comparo les declaracions",
-            "Obre els quatre retrats. Clica les quatre preguntes. Busca què va passar, on era i com es pot comprovar. El mòbil és el motiu. Deixa espai per afegir-hi pistes.",
+            "Obre els quatre retrats i clica les preguntes. La primera fila ja està feta. Completa les altres tres.",
             [
               [
                 "Nom",
-                "Quin problema tenia amb la víctima?",
-                "On diu que era?",
-                "Quin detall puc comprovar?"
+                "Per què estava enfadat amb la víctima?",
+                "Què diu que podem mirar?"
               ],
               [
                 "Pietro",
-                "…",
-                "…",
-                "…"
+                "No li volia donar el taller",
+                "Les plaques i els arcs de la catedral"
               ],
               [
                 "Maddalena",
-                "…",
                 "…",
                 "…"
               ],
               [
                 "Luca",
                 "…",
-                "…",
                 "…"
               ],
               [
                 "Caterina",
-                "…",
                 "…",
                 "…"
               ]
@@ -470,7 +439,7 @@ const CAS = {
       "titol": "Els testimonis històrics",
       "objecte": "retrats",
       "objectiu": "Saber qui ens pot ajudar a comprovar les declaracions.",
-      "avis": "Aquesta persona va existir. L’entrevista és una recreació amb finalitat educativa. No va veure el crim.",
+      "avis": "Aquesta persona va existir. L’entrevista és inventada per aprendre. No va veure el crim.",
       "documents": [
         {
           "id": "amadeo",
@@ -491,41 +460,33 @@ const CAS = {
             ],
             [
               "Ens hi envia…",
-              "Pietro Bruni <span class=\"cita\">«pregunteu a Giovanni Antonio Amadeo, que treballa a la catedral.»</span><br>Luca Bellini <span class=\"cita\">«Per als arcs de la catedral, busqueu Amadeo.»</span>"
+              "Pietro Bruni <span class=\"cita\">«Si voleu entendre els arcs de la catedral, pregunteu a Amadeo.»</span>"
             ],
             [
               "Volem comprovar…",
-              "Quina forma tenen els arcs del Duomo i què s’hi construïa el 1500"
+              "Quina forma té el finestral gran de la catedral"
             ]
           ],
           "text": [
-            "És escultor i arquitecte. El 1500 dirigeix obres al Duomo de Milà amb altres mestres. S’ocupa sobretot del cimbori. L’absis i els finestrals són més antics i els van fer altres persones."
+            "Era arquitecte i escultor. Treballava a la catedral de Milà el 1500. Va viure entre els segles XV i XVI."
           ],
           "interrogatori": [
             {
-              "pregunta": "Què és el cimbori?",
-              "resposta": [
-                "És la torre baixa que cobreix el creuer. El creuer és el lloc on es troben les naus de l’església. El meu projecte i el de Dolcebuono es va triar l’any 1490."
-              ]
-            },
-            {
               "pregunta": "Com són els arcs de la catedral?",
               "resposta": [
-                "El Duomo és una catedral gòtica. Mireu el finestral més gran de l’absis des del carrer. Seguiu només el marc de fora, fins al punt més alt, i dibuixeu-ne la forma."
+                "La catedral de Milà és gòtica. Mireu el finestral més gran. L’arc és rodó o acaba en punxa?"
               ]
             },
             {
-              "pregunta": "L’agulla amb l’estàtua daurada és teva?",
+              "pregunta": "La vas fer tota tu?",
               "resposta": [
-                "No. És del segle XVIII. En una foto d’avui es barregen obres de sis segles. Cal separar què hi havia el 1500 i què es va afegir després."
+                "No. Hi va treballar molta gent durant segles. La part del finestral és més antiga que jo."
               ]
             }
           ],
           "recerca": [
-            "<a class=\"enllac-intern\" href=\"#arxiu/duomo\">Obre F1 i dibuixa el finestral →</a>",
-            "<a class=\"enllac-intern\" href=\"#arxiu/obres\">Obre F4 i busca l’any 1490 →</a>",
-            "<a class=\"enllac-intern\" href=\"#sospitosos/pietro-bruni\">Torna a la declaració de Pietro →</a>",
-            "<a class=\"enllac-intern\" href=\"#sospitosos/luca-bellini\">Torna a la declaració de Luca →</a>"
+            "<a class=\"enllac-intern\" href=\"#arxiu/duomo\">Mira el finestral de la catedral →</a>",
+            "<a class=\"enllac-intern\" href=\"#sospitosos/pietro-bruni\">Torna a la declaració de Pietro →</a>"
           ]
         },
         {
@@ -547,38 +508,33 @@ const CAS = {
             ],
             [
               "Ens hi envia…",
-              "Luca Bellini <span class=\"cita\">«Per als de San Satiro, busqueu Bramante.»</span><br>Caterina Valli <span class=\"cita\">«El millor exemple és el cor que va fer Bramante a San Satiro.»</span>"
+              "Luca Bellini <span class=\"cita\">«Si voleu entendre l’arc de San Satiro, pregunteu a Bramante.»</span><br>Caterina Valli <span class=\"cita\">«Vaig aprendre a dibuixar copiant obres de Bramante.»</span>"
             ],
             [
               "Volem comprovar…",
-              "Quina forma té l’arc de San Satiro i com fa semblar fondo un espai petit"
+              "Quina forma té l’arc de San Satiro"
             ]
           ],
           "text": [
-            "És arquitecte. Va treballar molts anys a Milà i hi va fer el cor de San Satiro. El cor és l’espai de darrere l’altar. El 1500 ja vivia a Roma. No va ser al taller d’Ottavio i no coneixia Caterina."
+            "Era arquitecte. Va fer una part de l’església de San Satiro, a Milà. El 1500 ja vivia a Roma. Va viure entre els segles XV i XVI."
           ],
           "interrogatori": [
             {
-              "pregunta": "Què vas fer si faltava espai darrere l’altar?",
+              "pregunta": "Com és l’arc de San Satiro?",
               "resposta": [
-                "Una il·lusió. De cara sembla que hi hagi gairebé deu metres. De costat es veu que no arriba a un metre."
+                "Mireu l’arc que hi ha darrere l’altar. És rodó o acaba en punxa?"
               ]
             },
             {
-              "pregunta": "Com s’aconsegueix aquest engany?",
+              "pregunta": "Quin truc vas fer darrere l’altar?",
               "resposta": [
-                "Amb la perspectiva. Vaig fer un relleu de guix pintat. Els quadres enfonsats del sostre, que es diuen cassetons, es fan cada vegada més petits."
-              ]
-            },
-            {
-              "pregunta": "Com és l’arc que emmarca el cor?",
-              "resposta": [
-                "Mireu-lo de cara, des del mig de la nau. Seguiu la línia amb el dit d’una banda a l’altra. Compareu-la amb la del finestral del Duomo."
+                "No hi havia espai. Vaig fer un relleu pintat que enganya l’ull. De cara sembla molt fondo. De costat es veu que és gairebé pla."
               ]
             }
           ],
           "recerca": [
-            "<a class=\"enllac-intern\" href=\"#arxiu/satiro-caterina\">Obre F3 i mira el cor de cara i de costat →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/satiro-luca\">Mira l’arc de San Satiro →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/satiro-caterina\">Mira el truc de costat →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/luca-bellini\">Torna a la declaració de Luca →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/caterina-valli\">Torna a la declaració de Caterina →</a>"
           ]
@@ -602,54 +558,68 @@ const CAS = {
             ],
             [
               "Ens hi envia…",
-              "Maddalena Serra <span class=\"cita\">«Jo treballo amb les tres regles de Vitruvi, l’arquitecte romà.»</span>"
+              "Maddalena Serra <span class=\"cita\">«Jo segueixo les tres regles de Vitruvi.»</span>"
             ],
             [
               "Volem comprovar…",
-              "Quines són les tres regles i si serveixen per saber de qui és un dibuix"
+              "Quines són les tres regles d’un bon edifici"
             ]
           ],
           "text": [
-            "Va ser un arquitecte de l’antiga Roma, del segle I abans de Crist. Va escriure un llibre sobre com construir. No va veure mai el Milà del 1500. Aquí parla a través del seu text."
+            "Era un arquitecte de l’antiga Roma. Va viure al segle I abans de Crist. Els arquitectes del Renaixement llegien el seu llibre."
           ],
           "interrogatori": [
             {
-              "pregunta": "Què demanes a un edifici?",
+              "pregunta": "Com ha de ser un bon edifici?",
               "resposta": [
-                "Que sigui sòlid, útil i bell. Sòlid vol dir que no caigui. Útil vol dir que serveixi per al que s’ha fet. Bell vol dir que les parts tinguin bones proporcions."
+                "Sòlid, perquè no caigui. Útil, perquè serveixi. I bell, perquè agradi."
               ]
             },
             {
-              "pregunta": "Per què et llegeixen el 1500?",
+              "pregunta": "El teu llibre diu de qui és el projecte?",
               "resposta": [
-                "Els arquitectes del Renaixement volen aprendre de Roma. Miren les ruïnes i busquen explicacions als llibres antics. El meu és dels pocs que s’han conservat."
-              ]
-            },
-            {
-              "pregunta": "El teu llibre pot dir de qui és el projecte de les roses?",
-              "resposta": [
-                "No. Serveix per valorar si un edifici està ben pensat. Per saber qui el va dibuixar cal mirar els papers, les correccions i les firmes."
+                "No. Per saber-ho heu de mirar els dibuixos i les firmes."
               ]
             }
           ],
           "recerca": [
-            "<a class=\"enllac-intern\" href=\"#arxiu/text-vitruvi\">Obre F5 i busca les tres paraules →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/text-vitruvi\">Llegeix les tres paraules →</a>",
             "<a class=\"enllac-intern\" href=\"#sospitosos/maddalena-serra\">Torna a la declaració de Maddalena →</a>"
           ]
         }
       ],
       "fitxa": [
-        "Els personatges reals",
+        "Els personatges històrics",
         [
           [
-            "Investigo tres persones reals",
-            "Obre els tres retrats i consulta els apunts. Busca a les fonts l’època de cadascú. Fes una fitxa curta per persona.",
-            "Nom i època → …",
-            "Ofici o funció → …",
-            "Obra o text → …",
-            "Va aportar …",
-            "M’ajuda a entendre …",
-            "Ho he trobat a …"
+            "Qui són?",
+            "Obre els tres retrats. La primera fila ja està feta.",
+            [
+              [
+                "Nom",
+                "Quan va viure?",
+                "Què feia?",
+                "En què ens ajuda?"
+              ],
+              [
+                "Amadeo",
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "Bramante",
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "Vitruvi",
+                "Al segle I abans de Crist",
+                "Era arquitecte a l’antiga Roma",
+                "Ens diu com ha de ser un bon edifici"
+              ]
+            ]
           ]
         ]
       ]
@@ -659,7 +629,7 @@ const CAS = {
       "num": "04",
       "titol": "Les proves",
       "objecte": "sobre",
-      "objectiu": "Relacionar les plaques, el projecte i la làpida per saber qui era a la plataforma.",
+      "objectiu": "Respondre tres preguntes. La placa, el projecte i la làpida.",
       "documents": [
         {
           "id": "p1",
@@ -677,7 +647,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Quan va estirar els braços per empènyer el mestre, la placa li va quedar penjant sobre la barana. L’arc de dalt era com el que encercla tot el gran finestral de l’absis del Duomo, vist des del carrer. El de baix era com el que emmarca el cor de Bramante, mirant de cara l’altar de San Satiro. El forat de la cinta era a dalt. Això sí que ho vaig veure bé.»</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Vaig veure bé la placa. L’arc de <b>dalt</b> era com el del finestral gran de la catedral. L’arc de <b>baix</b> era com el de San Satiro, darrere l’altar.»</p></details>"
         },
         {
           "id": "p2",
@@ -695,12 +665,12 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El gravador anota sempre primer l’arc superior i després l’inferior.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Placa</th><th scope=\"col\">Arc de dalt</th><th scope=\"col\">Arc de baix</th></tr><tr><td>I</td><td>De mig punt</td><td>Apuntat</td></tr><tr><td>II</td><td>Apuntat</td><td>Apuntat</td></tr><tr><td>III</td><td>De mig punt</td><td>De mig punt</td></tr><tr><td>IV</td><td>Apuntat</td><td>De mig punt</td></tr></table></div><p>Un arc de mig punt és mitja circumferència. Un arc apuntat acaba en punxa.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><div class=\"graella caixa\"><table><tr><th scope=\"col\">Placa</th><th scope=\"col\">Arc de dalt</th><th scope=\"col\">Arc de baix</th></tr><tr><td>I</td><td>De mig punt</td><td>Apuntat</td></tr><tr><td>II</td><td>Apuntat</td><td>Apuntat</td></tr><tr><td>III</td><td>De mig punt</td><td>De mig punt</td></tr><tr><td>IV</td><td>Apuntat</td><td>De mig punt</td></tr></table></div><p>Un arc de mig punt és mitja circumferència. Un arc apuntat acaba en punxa.</p></details>"
         },
         {
           "id": "p3",
           "codi": "P3",
-          "nom": "El registre de les cintes",
+          "nom": "El registre de les plaques",
           "tipus": "document",
           "paper": "registre",
           "imatges": [
@@ -708,17 +678,17 @@ const CAS = {
               "src": "imatges/p3.webp",
               "fitxer": "p3.webp",
               "proporcio": "3:2",
-              "alt": "Registre de les cintes",
-              "peu": "P3 · El registre de les cintes",
+              "alt": "Registre de les plaques",
+              "peu": "P3 · El registre de les plaques",
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Els candidats portaven les plaques numerades per ordre d’arribada, de la primera a la quarta.</p><p>Luca va arribar primer.</p><p>Pietro va arribar immediatament després de Luca.</p><p>Maddalena ja duia la cinta quan Caterina va arribar.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Els candidats van rebre la placa per ordre d’arribada.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Ordre</th><th scope=\"col\">Nom</th><th scope=\"col\">Placa</th></tr><tr><td>Primer</td><td>Luca</td><td>I</td></tr><tr><td>Segon</td><td>Pietro</td><td>II</td></tr><tr><td>Tercera</td><td>Maddalena</td><td>III</td></tr><tr><td>Quarta</td><td>Caterina</td><td>IV</td></tr></table></div></details>"
         },
         {
           "id": "p4",
           "codi": "P4",
-          "nom": "El plànol punxat",
+          "nom": "Els dos plànols",
           "tipus": "document",
           "paper": "inventari",
           "imatges": [
@@ -727,11 +697,11 @@ const CAS = {
               "fitxer": "p4.webp",
               "proporcio": "3:2",
               "alt": "Dos plànols de rosasses",
-              "peu": "P4 · El plànol punxat",
+              "peu": "P4 · Els dos plànols",
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>L’original del projecte de les roses té marques de compàs i correccions. Al dors, un rebut de compra del paper a nom de Maddalena.</p><p>La còpia conserva fins i tot una línia errònia que a l’original està ratllada.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Hi ha dos plànols del projecte de les roses.</p><p>El primer té correccions. Al darrere hi ha el rebut del paper, a nom de Maddalena.</p><p>El segon és net, però té el mateix error que el primer. És una còpia.</p></details>"
         },
         {
           "id": "p5",
@@ -749,12 +719,12 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Un primer esborrany diu «El taller serà per a Caterina, pel projecte de les roses».</p><p>A sota hi ha una rectificació datada el mateix matí. «Aturo l’adjudicació fins que s’aclareixi l’autoria.» L’adjudicació és la decisió de donar el taller a algú.</p><p>No hi ha cap testament definitiu.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Primer paper. «El taller serà per a Caterina, pel projecte de les roses.»</p><p>Segon paper, escrit el matí del crim. «M’espero. Primer vull saber de qui és el projecte.»</p></details>"
         },
         {
           "id": "p6",
           "codi": "P6",
-          "nom": "La cartolina falsa",
+          "nom": "L’etiqueta de la maqueta",
           "tipus": "document",
           "paper": "mecanografiat",
           "imatges": [
@@ -762,12 +732,12 @@ const CAS = {
               "src": "imatges/p6.webp",
               "fitxer": "p6.webp",
               "proporcio": "3:2",
-              "alt": "Base d’una maqueta amb una cartolina",
-              "peu": "P6 · La cartolina falsa",
+              "alt": "Base d’una maqueta amb una etiqueta",
+              "peu": "P6 · L’etiqueta de la maqueta",
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A la maqueta amb la cartolina de Caterina hi ha una base signada per Maddalena.</p><p>La cola de la cartolina encara és tendra. La fusta de la base té la firma sota la primera capa de vernís.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A la maqueta de les roses hi ha una etiqueta amb el nom de Caterina. La cola encara és fresca.</p><p>A la fusta de sota hi ha una firma més antiga. És la de Maddalena.</p></details>"
         },
         {
           "id": "p7",
@@ -780,39 +750,41 @@ const CAS = {
               "src": "imatges/p7.webp",
               "fitxer": "p7.webp",
               "proporcio": "3:2",
-              "alt": "Encàrrec de la làpida",
+              "alt": "Làpida i rebut",
               "peu": "P7 · La làpida",
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A la làpida hi ha gravat «Aquí descansa, per fi, l’home que no ens deixava descansar».</p><p>L’encàrrec és de fa dos mesos. El rebut el signen dotze treballadors. Al marge diu «Per al sopar de comiat».</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A la làpida diu «Aquí descansa, per fi, l’home que no ens deixava descansar».</p><p>Els treballadors la van encarregar fa dos mesos. Al rebut diu «Per al sopar de comiat».</p></details>"
         }
       ],
       "fitxa": [
-        "Tres investigacions",
+        "Tres preguntes, d’una en una",
         [
           [
-            "La placa",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>, <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> i <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a>. Dibuixa els dos arcs de cada placa, de dalt a baix. Després mira el finestral de <a class=\"enllac-intern\" href=\"#arxiu/duomo\">F1</a> i el cor de <a class=\"enllac-intern\" href=\"#arxiu/satiro-luca\">F3</a>. Quina placa va veure l’aprenenta?",
-            "Després de mirar el finestral queden les plaques … i …",
-            "Després de mirar el cor queda la placa …",
-            "La duia … perquè va arribar en el lloc número …"
+            "De qui era la placa?",
+            "Primer mira <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>. Després mira el <a class=\"enllac-intern\" href=\"#arxiu/duomo\">finestral</a> i l’<a class=\"enllac-intern\" href=\"#arxiu/satiro-luca\">arc de San Satiro</a>. Busca la placa a <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> i el nom a <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a>. Un arc de mig punt és rodó. Un arc apuntat acaba en punxa.",
+            "L’arc de dalt és … Poden ser les plaques … i …",
+            "L’arc de baix és … Només queda la placa …",
+            "La duia …"
           ],
           [
-            "El projecte",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>, <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> i <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>. De qui era el projecte de les roses i a qui perjudicava saber-ho?",
-            "El projecte era de … Ho sé perquè …",
-            "La rectificació d’Ottavio perjudicava …"
+            "De qui era el projecte?",
+            "Llegeix <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>, <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> i <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.",
+            "El projecte de les roses era de …",
+            "Ho sé perquè …",
+            "Si Ottavio ho descobria, … es quedava sense el taller."
           ],
           [
-            "La làpida",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Demostra que algú volia matar Ottavio o té una altra explicació?",
-            "La làpida demostra / no demostra … perquè …"
+            "Què volia dir la làpida?",
+            "Llegeix <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>.",
+            "Algú preparava un crim o era una broma? → …",
+            "Ho sé perquè …"
           ],
           [
             "La meva conclusió",
-            "Torna a la taula del pas 2. Afegeix-hi només el que ha canviat. Aquí escriu una sola frase.",
-            "Les proves P…, P… i P… juntes indiquen que …"
+            "Ajunta el que has descobert. Escriu una sola frase.",
+            "Les proves P… i P… juntes indiquen que …"
           ]
         ]
       ]
@@ -822,11 +794,11 @@ const CAS = {
       "num": "05",
       "titol": "L’arxiu històric",
       "objecte": "llibre",
-      "objectiu": "Comprovar les versions amb el Duomo, San Satiro i el llibre de Vitruvi.",
+      "objectiu": "Comparar el que diuen els sospitosos amb dos edificis i un text antic.",
       "documents": [
         {
-          "id": "obres",
-          "nom": "Pietro Bruni · F4 Qui construïa el Duomo?",
+          "id": "duomo",
+          "nom": "Pietro Bruni · F1 El finestral de la catedral",
           "tipus": "obra",
           "paper": "antic",
           "imatges": [
@@ -839,35 +811,18 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Pietro?</h2><p>«Me la van lligar quan va acabar de passar en Luca.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/amadeo\">Giovanni Antonio Amadeo →</a></p><h2>Què hi pots mirar?</h2><p>Busca al document «1490» i «Amadeo». Fes una línia del temps amb tres dates. Qui va dirigir la solució escollida per al cimbori?</p><p>No atribueixis tota la catedral a la mateixa persona. L’absis és anterior a Amadeo.</p><p>Aquesta font només aporta context. Per saber l’ordre de les plaques, mira <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://re.public.polimi.it/retrieve/handle/11311/739413/426867/Cathedral%20of%20Milan-Structural%20History%20of%20the%20Load-Bearing%20System_11311-739413_Coronelli.pdf#page=10\" target=\"_blank\" rel=\"noopener noreferrer\">Politècnic de Milà | Història estructural de la catedral ↗</a><a class=\"font-externa\" href=\"https://www.duomomilano.it/cultura-e-arte/la-cattedrale/\" target=\"_blank\" rel=\"noopener noreferrer\">Veneranda Fabbrica | La catedral de Milà ↗</a><details><summary>Necessites ajuda?</summary><p>El document és en anglès. <b>Tiburio</b> és el cimbori. <b>Apse</b> és l’absis, la part rodona del final de l’església.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/pietro-bruni\">Torna a la declaració de Pietro →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Pietro?</h2><p>«Si voleu entendre els arcs de la catedral, pregunteu a Amadeo.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/amadeo\">Giovanni Antonio Amadeo →</a></p><h2>Què hi pots mirar?</h2><p>Busca el finestral més gran. Segueix amb el dit la vora de fora, fins al punt més alt.</p><p>L’arc és rodó o acaba en punxa? Dibuixa’l.</p><p>Busca a <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> quines dues plaques tenen aquest arc a dalt.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://commons.wikimedia.org/wiki/File%3AApse_exterior-Duomo_%28Milan%29-2.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons | Fotografia de l’absis del Duomo ↗</a><a class=\"font-externa\" href=\"https://www.duomomilano.it/cultura-e-arte/la-cattedrale/\" target=\"_blank\" rel=\"noopener noreferrer\">Veneranda Fabbrica | La catedral de Milà ↗</a><details><summary>Necessites ajuda?</summary><p>La foto és d’avui, però aquesta part de la catedral ja existia el 1500. <b>Duomo</b> vol dir catedral.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/pietro-bruni\">Torna a la declaració de Pietro →</a></p></div>"
         },
         {
           "id": "text-vitruvi",
-          "nom": "Maddalena Serra · F5 Vitruvi. De architectura, I, 3, 2",
+          "nom": "Maddalena Serra · F4 Les tres regles de Vitruvi",
           "tipus": "document",
           "paper": "antic",
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Maddalena?</h2><p>«Un bon edifici ha de ser sòlid, útil i bell.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/vitruvi\">Vitruvi →</a></p><h2>Què hi pots mirar?</h2><p><em lang=\"la\">«Firmitatis, utilitatis, venustatis.»</em><br>Solidesa, utilitat i bellesa.</p><p>Tria un detall del Duomo o de San Satiro per a cada paraula. Un espai fingit pot ser útil?</p><p>El text és de l’antiga Roma. No diu de qui era el dibuix. Per a això, compara <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a> i <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/1%2A.html\" target=\"_blank\" rel=\"noopener noreferrer\">Vitruvi | De architectura, I, 3, 2 ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina és en anglès. Busca el capítol <b>3</b>, punt <b>2</b>. <b>Strength</b> vol dir solidesa, <b>utility</b> vol dir utilitat i <b>beauty</b> vol dir bellesa.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/maddalena-serra\">Torna a la declaració de Maddalena →</a></p></div>"
-        },
-        {
-          "id": "duomo",
-          "nom": "Luca Bellini · F1 L’absis del Duomo de Milà",
-          "tipus": "obra",
-          "paper": "antic",
-          "imatges": [
-            {
-              "src": "imatges/f1-absis.webp",
-              "fitxer": "f1-absis.webp",
-              "proporcio": "3:4",
-              "alt": "Absis del Duomo de Milà, fotografia actual",
-              "peu": "Absis del Duomo · Fotografia actual",
-              "llest": false
-            }
-          ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Luca?</h2><p>«Per als arcs de la catedral, busqueu Amadeo.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/amadeo\">Giovanni Antonio Amadeo →</a></p><h2>Què hi pots mirar?</h2><p>Obre la fotografia de l’absis. Busca el finestral més gran, just damunt de l’arbre. Segueix el marc de fora fins al punt més alt. No miris les formes petites de dins.</p><p>Dibuixa la forma de l’arc. Compara-la amb l’arc de dalt de cada placa de <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>.</p><p>La foto és d’avui. Busca a la història de la catedral si l’absis ja existia el 1500.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://commons.wikimedia.org/wiki/File%3AApse_exterior-Duomo_%28Milan%29-2.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons | Fotografia de l’absis del Duomo ↗</a><a class=\"font-externa\" href=\"https://www.duomomilano.it/cultura-e-arte/la-cattedrale/\" target=\"_blank\" rel=\"noopener noreferrer\">Veneranda Fabbrica | La catedral de Milà ↗</a><details><summary>Necessites ajuda?</summary><p><b>Abside</b> vol dir absis. <b>Marmo di Candoglia</b> és el marbre de l’edifici. La <b>traceria</b> són les formes de pedra de dins del finestral.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/luca-bellini\">Torna a la declaració de Luca →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Maddalena?</h2><p>«Un edifici ha de ser sòlid, útil i bell.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/vitruvi\">Vitruvi →</a></p><h2>Què hi pots mirar?</h2><p><em lang=\"la\">«Firmitatis, utilitatis, venustatis.»</em><br>Vol dir solidesa, utilitat i bellesa.</p><p>Tria una de les tres paraules. Troba un exemple a la catedral o a San Satiro.</p><p>El text diu de qui era el projecte de les roses?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/1%2A.html\" target=\"_blank\" rel=\"noopener noreferrer\">Vitruvi | De architectura, I, 3, 2 ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina és en anglès. Busca el capítol <b>3</b>, punt <b>2</b>.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/maddalena-serra\">Torna a la declaració de Maddalena →</a></p></div>"
         },
         {
           "id": "satiro-luca",
-          "nom": "Luca Bellini · F3 Santa Maria presso San Satiro",
+          "nom": "Luca Bellini · F2 L’arc de San Satiro",
           "autor": "Donato Bramante",
           "tipus": "obra",
           "paper": "antic",
@@ -879,33 +834,17 @@ const CAS = {
               "alt": "Interior de Santa Maria presso San Satiro, de cara a l’altar",
               "peu": "San Satiro · Vista de cara a l’altar",
               "llest": false
-            },
-            {
-              "src": "imatges/f3-cor-costat.webp",
-              "fitxer": "f3-cor-costat.webp",
-              "proporcio": "4:3",
-              "alt": "El cor de San Satiro vist de costat",
-              "peu": "San Satiro · Vista de costat",
-              "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Luca?</h2><p>«Per als de San Satiro, busqueu Bramante.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/bramante\">Donato Bramante →</a></p><h2>Què hi pots mirar?</h2><p>Obre la fotografia de la nau. Segueix amb el dit l’arc que emmarca el cor, darrere l’altar. Dibuixa’n la forma.</p><p>Compara-la amb l’arc de baix de les plaques que et quedaven a <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://commons.wikimedia.org/wiki/File%3AMilano_-_Santa_Maria_presso_San_Satiro_-_Interno_e_finto_coro_del_Bramante.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons | Fotografia de la nau i del cor ↗</a><a class=\"font-externa\" href=\"https://www.yesmilano.it/esplora/luoghi/chiesa-di-santa-maria-presso-san-satiro\" target=\"_blank\" rel=\"noopener noreferrer\">Ajuntament de Milà | Santa Maria presso San Satiro ↗</a><details><summary>Necessites ajuda?</summary><p><b>Finto coro</b> vol dir cor fingit. <b>Volta a botte</b> és una volta amb forma de mig cilindre.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/luca-bellini\">Torna a la declaració de Luca →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Luca?</h2><p>«Si voleu entendre l’arc de San Satiro, pregunteu a Bramante.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/bramante\">Donato Bramante →</a></p><h2>Què hi pots mirar?</h2><p>Mira l’arc que hi ha darrere l’altar. Segueix-lo amb el dit d’una banda a l’altra.</p><p>L’arc és rodó o acaba en punxa? Dibuixa’l.</p><p>Busca a <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> quina de les plaques que et queden té aquest arc a baix.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://commons.wikimedia.org/wiki/File%3AMilano_-_Santa_Maria_presso_San_Satiro_-_Interno_e_finto_coro_del_Bramante.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons | Fotografia de la nau i del cor ↗</a><details><summary>Necessites ajuda?</summary><p><b>Altare</b> vol dir altar. Un <b>arc de mig punt</b> és rodó, com mitja circumferència.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/luca-bellini\">Torna a la declaració de Luca →</a></p></div>"
         },
         {
           "id": "satiro-caterina",
-          "nom": "Caterina Valli · F3 Santa Maria presso San Satiro",
+          "nom": "Caterina Valli · F3 El truc de Bramante",
           "autor": "Donato Bramante",
           "tipus": "obra",
           "paper": "antic",
           "imatges": [
-            {
-              "src": "imatges/f3-cor.webp",
-              "fitxer": "f3-cor.webp",
-              "proporcio": "3:4",
-              "alt": "Interior de Santa Maria presso San Satiro, de cara a l’altar",
-              "peu": "San Satiro · Vista de cara a l’altar",
-              "llest": false
-            },
             {
               "src": "imatges/f3-cor-costat.webp",
               "fitxer": "f3-cor-costat.webp",
@@ -915,60 +854,43 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Caterina?</h2><p>«Vaig aprendre copiant dibuixos.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/bramante\">Donato Bramante →</a></p><h2>Què hi pots mirar?</h2><p>Compara la vista de cara amb la de costat. Quants metres sembla que tingui el cor? Quants en té de veritat?</p><p>La pintura i el guix confirmen que Bramante dominava la perspectiva. Saber perspectiva demostra que el projecte de les roses era de Caterina? Mira <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a> i <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.yesmilano.it/esplora/luoghi/chiesa-di-santa-maria-presso-san-satiro\" target=\"_blank\" rel=\"noopener noreferrer\">Ajuntament de Milà | Santa Maria presso San Satiro ↗</a><a class=\"font-externa\" href=\"https://commons.wikimedia.org/wiki/File%3AMilano_-_Santa_Maria_presso_San_Satiro_-_Interno_e_finto_coro_del_Bramante.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons | Fotografia de la nau i del cor ↗</a><details><summary>Necessites ajuda?</summary><p>Busca a la fitxa <b>profondità</b> (profunditat) i <b>illusione ottica</b> (il·lusió òptica).</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/caterina-valli\">Torna a la declaració de Caterina →</a></p></div>"
-        },
-        {
-          "id": "vitrall",
-          "nom": "Pietro Bruni · F2 Un vitrall del Museu del Duomo",
-          "tipus": "obra",
-          "paper": "antic",
-          "imatges": [
-            {
-              "src": "imatges/f2-vitrall.webp",
-              "fitxer": "f2-vitrall.webp",
-              "proporcio": "3:4",
-              "alt": "Vitrall de la creació de les plantes",
-              "peu": "La creació de les plantes · Vitrall",
-              "llest": false
-            }
-          ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Pietro?</h2><p>«Jo mirava on desava la clau el meu oncle.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/amadeo\">Giovanni Antonio Amadeo →</a></p><h2>Què hi pots mirar?</h2><p>Mira com s’uneixen els trossos de vidre. Què passa amb la llum quan el travessa?</p><p>Busca de quin any és. Ja existia el 1500?</p><p>Aquesta font només aporta context sobre els finestrals. No dona cap pista sobre Pietro.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.duomomilano.it/cultura-e-arte/catalogo-opere/la-creazione-delle-piante/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Duomo | La creació de les plantes ↗</a><details><summary>Necessites ajuda?</summary><p><b>Vetrata</b> vol dir vitrall. Un vitrall és una finestra feta amb vidres de colors units amb plom.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/pietro-bruni\">Torna a la declaració de Pietro →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Caterina?</h2><p>«Vaig aprendre a dibuixar copiant obres de Bramante.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/bramante\">Donato Bramante →</a></p><h2>Què hi pots mirar?</h2><p>De cara, l’espai sembla que tingui gairebé deu metres de fons. De veritat no arriba a un metre. És un truc de perspectiva.</p><p>Dibuixar bé demostra que el projecte era de Caterina?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.yesmilano.it/esplora/luoghi/chiesa-di-santa-maria-presso-san-satiro\" target=\"_blank\" rel=\"noopener noreferrer\">Ajuntament de Milà | Santa Maria presso San Satiro ↗</a><details><summary>Necessites ajuda?</summary><p>La <b>perspectiva</b> és una manera de dibuixar que fa veure profunditat. La fitxa és en italià. <b>Illusione ottica</b> vol dir il·lusió òptica.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/caterina-valli\">Torna a la declaració de Caterina →</a></p></div>"
         }
       ],
       "fitxa": [
-        "Comprovació de les quatre versions",
+        "Comprovo què diuen",
         [
           [
-            "Comprovo les versions",
-            "Obre les entrades de cada sospitós. Al final tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Que un lloc existeixi no prova que la persona hi fos.",
+            "Miro una font per a cadascú",
+            "Obre l’entrada de cada sospitós. Ja saps què has de mirar. Escriu què hi veus. Després tria «És possible», «Es contradiu» o «No ho podem saber».",
             [
               [
                 "Sospitós",
-                "Obra o font",
-                "Què hem descobert?",
-                "És possible la seva versió?"
+                "Què he de mirar?",
+                "Què hi veig?",
+                "És possible el que diu?"
               ],
               [
                 "Pietro",
-                "…",
+                "El finestral",
                 "…",
                 "…"
               ],
               [
                 "Maddalena",
-                "…",
+                "Les tres regles",
                 "…",
                 "…"
               ],
               [
                 "Luca",
-                "…",
+                "L’arc de San Satiro",
                 "…",
                 "…"
               ],
               [
                 "Caterina",
-                "…",
+                "El truc de Bramante",
                 "…",
                 "…"
               ]
@@ -992,14 +914,14 @@ const CAS = {
           "numerada": true,
           "elements": [
             "<strong>Identifiqueu el cas.</strong> Número, títol, noms de la parella, ciutat i any. Resumiu el crim en una frase.",
-            "<strong>Situeu la ciutat.</strong> Mostreu Milà en un mapa. Qui pagava una catedral tan gran i què volia mostrar?",
-            "<strong>Ensenyeu el lloc.</strong> Mostreu el Duomo. Què ja existia el 1500 i què s’hi va afegir després? Què inventa el joc?",
-            "<strong>Presenteu tres figures reals.</strong> Giovanni Antonio Amadeo, Donato Bramante i Vitruvi. Digueu qui no era del seu temps i què els relaciona.",
-            "<strong>Obra A · Absis del Duomo.</strong> Parla un membre de la parella. Ressegueix l’arc del gran finestral. No el confonguis amb el cimbori.",
-            "<strong>Obra B · Cor de San Satiro.</strong> Parla l’altre membre. Marca l’arc i les línies que fan profunditat. Compareu els dos arcs amb les plaques.",
-            "<strong>Font escrita · Vitruvi.</strong> Llegiu les tres paraules. Apliqueu-ne una a un detall dels edificis. Què no ens diu el text?",
-            "<strong>Comproveu una declaració.</strong> Què diu un sospitós? Contrasteu-ho amb un edifici o un document. Què podeu confirmar i què és una deducció?",
-            "<strong>Defenseu l’acusació.</strong> Mostreu com heu descartat les plaques, primer amb el finestral i després amb el cor. Qui duia la placa que queda? Relacioneu mòbil, oportunitat i dues proves numerades. Descarteu una alternativa. Digueu en una frase quina prova us ha fet canviar o mantenir la primera hipòtesi.",
+            "<strong>Situeu la ciutat.</strong> Mostreu Milà en un mapa. Per què una ciutat volia una catedral tan gran?",
+            "<strong>Ensenyeu el lloc.</strong> Mostreu la catedral de Milà. Ja estava acabada el 1500?",
+            "<strong>Presenteu tres figures reals.</strong> Amadeo, Bramante i Vitruvi. Quan va viure cadascun i què feia?",
+            "<strong>Obra A · El finestral de la catedral.</strong> Parla un membre de la parella. Assenyala l’arc. Digues quina forma té.",
+            "<strong>Obra B · San Satiro.</strong> Parla l’altre membre. Assenyala l’arc. Explica el truc de Bramante.",
+            "<strong>Font escrita · Vitruvi.</strong> Digueu les tres paraules. Poseu un exemple d’una.",
+            "<strong>Comproveu què diu un sospitós.</strong> Trieu-ne un. Què diu? Què heu mirat? Té raó?",
+            "<strong>Defenseu l’acusació.</strong> Expliqueu com heu trobat la placa. Qui la duia? Per què ho va fer? Relacioneu mòbil, oportunitat i dues proves numerades. Descarteu una alternativa. Digueu en una frase quina prova us ha fet canviar o mantenir la primera hipòtesi.",
             "<strong>Acrediteu les fonts.</strong> Indiqueu autor o institució, títol i enllaç de cada imatge i text. Separeu les fonts reals de les proves inventades. Deixeu-ho en pantalla."
           ],
           "nota": "Canva de 4 minuts. Dediqueu 3 minuts als punts 1–7 i 1 minut als punts 8–9. Cadascú explica una obra amb títol, autoria, data, lloc, tècnica i un detall marcat. Les fitxes dels sospitosos es queden a la llibreta. Lliureu el Canva per Classroom."
@@ -1010,25 +932,25 @@ const CAS = {
         [
           [
             "Escric la meva acusació",
-            "Primer treballa individualment. Revisa les taules i les proves abans de parlar amb la parella.",
-            "Acuso … perquè …",
-            "Va tenir l’oportunitat de fer-ho quan …",
-            "La prova P… demostra …",
-            "La prova P… hi està relacionada perquè …",
-            "He descartat … perquè …"
+            "Primer treballa sol o sola. Torna a mirar les taules i completa les frases.",
+            "Acuso …",
+            "Ho va fer perquè volia …",
+            "Ho sé perquè la prova P… diu que …",
+            "També ho sé perquè la prova P… diu que …",
+            "No va ser … perquè …"
           ],
           [
-            "Reviso la meva primera hipòtesi",
-            "Rellegeix el pas 1, apartat 03. Compara’l amb la teva acusació sense esborrar la primera versió.",
+            "Reviso el que pensava",
+            "Rellegeix el pas 1, apartat 03.",
             "Al principi pensava que …",
-            "Ara mantinc o canvio la meva explicació perquè la prova P… mostra que …"
+            "Ara penso que … perquè la prova P… diu que …"
           ],
           [
-            "Preparo la meva intervenció",
-            "Ara compareu les conclusions i repartiu-vos les dues obres.",
-            "Jo explicaré …",
+            "Preparo el que diré",
+            "Repartiu-vos les dues obres.",
+            "Jo explicaré l’obra …",
             "A la imatge assenyalaré …",
-            "Això ens ajuda a entendre el cas perquè …"
+            "Això ens ajuda perquè …"
           ]
         ],
         "Obriu el guió del judici i feu un sol Canva de 10 diapositives per parella. Incloeu les tres figures reals, les dues obres amb detalls marcats i les tres paraules de Vitruvi. Cadascú explica una obra. Assageu 4 minuts i lliureu el Canva a Classroom."

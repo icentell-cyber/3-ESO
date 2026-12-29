@@ -127,16 +127,15 @@ const CAS = {
         [
           [
             "Identifico el cas",
-            "Llegeix l’informe i la fitxa de la víctima. Si falta alguna dada, escriu «pendent de confirmar».",
+            "Llegeix l’informe i la fitxa de la víctima.",
             "Ciutat i data → …",
             "Lloc exacte → …",
-            "Nom i edat de la víctima → …",
-            "La seva feina era …",
+            "Nom, edat i feina de la víctima → …",
             "Va morir perquè …"
           ],
           [
             "Observo l’escena del crim",
-            "Amplia la reconstrucció. Copia la taula amb tres files. Escriu primer què veus i després què creus que vol dir.",
+            "Amplia la reconstrucció. La primera fila és un exemple. Completa les altres dues.",
             [
               [
                 "Número",
@@ -150,8 +149,8 @@ const CAS = {
               ],
               [
                 "2 · Taula",
-                "…",
-                "…"
+                "Només queda una tira de paper",
+                "Algú s’ha endut el quadern"
               ],
               [
                 "3 · Finestra",
@@ -162,7 +161,7 @@ const CAS = {
           ],
           [
             "Formulo la meva primera hipòtesi",
-            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista i completa les dues frases. Encara no cal acusar ningú. Guarda la teva explicació per al judici.",
+            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista. Encara no cal acusar ningú.",
             "Crec que …",
             "Ho penso perquè …"
           ]
@@ -427,7 +426,7 @@ const CAS = {
         [
           [
             "Comparo les declaracions",
-            "Obre els quatre retrats. Clica les quatre preguntes. Busca què va passar, on era i com es pot comprovar. El mòbil és el motiu. Deixa espai per afegir-hi pistes.",
+            "Obre els quatre retrats i clica les preguntes. La primera fila és un exemple. El mòbil és el motiu.",
             [
               [
                 "Nom",
@@ -449,9 +448,9 @@ const CAS = {
               ],
               [
                 "Pietro",
-                "…",
-                "…",
-                "…"
+                "Un ninot de fusta li va prendre la feina",
+                "A la porta del castell",
+                "Si algú el va veure a la porta"
               ],
               [
                 "Isotta",
@@ -643,10 +642,9 @@ const CAS = {
         [
           [
             "Investigo tres persones reals",
-            "Obre els tres retrats i consulta els apunts. Busca a les fonts l’època de cadascú. Fes una fitxa curta per persona.",
+            "Obre els tres retrats i consulta les fonts. Fes una fitxa curta per persona.",
             "Nom i època → …",
             "Ofici o funció → …",
-            "Obra o text → …",
             "Va aportar …",
             "M’ajuda a entendre …",
             "Ho he trobat a …"
@@ -767,7 +765,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Cerqueu el quadern darrere la còpia on un sant posa la mà a l’espatlla del duc agenollat. Quan en tingueu la còpia, pagueu-me el que vam pactar.»</p><p>El missatge és anterior a l’assaig. La persona que va transmetre la dada no necessàriament és qui va dur el sobre.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Cerqueu el quadern darrere la còpia on un sant posa la mà a l’espatlla del duc agenollat. Quan en tingueu la còpia, pagueu-me el que vam pactar.»</p><p>El missatge és anterior a l’assaig. Qui va passar la informació i qui va portar el sobre poden ser dues persones diferents.</p></details>"
         },
         {
           "id": "p7",
@@ -789,30 +787,82 @@ const CAS = {
         }
       ],
       "fitxa": [
-        "Tres investigacions",
+        "La investigació",
         [
           [
-            "El missatge i el mecanisme",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a> i <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>. Gira les lletres de cada grup una sola vegada. Com es pot moure el patge?",
-            "El missatge diu …",
-            "El carro que hi encaixa és el … perquè …"
+            "El missatge",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>. Llegeix les lletres de cada grup de dreta a esquerra. El primer grup ja està fet.",
+            "EGTAP LE → EL PATGE",
+            "ATISSECEN ON → …",
+            "ADROC PAC → …"
           ],
           [
-            "Què va veure el públic",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> i <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>. Separa el que van veure del que es van imaginar. Hi havia d’haver una persona sota la tarima?",
-            "Què veu el públic? → …",
-            "Què demostra que hi havia una persona? → …"
+            "El mecanisme",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> i <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>. Quin carro hi havia sota la capa? La primera fila està feta.",
+            [
+              [
+                "Carro",
+                "Què necessita per moure’s?",
+                "Podia ser el de l’assaig?"
+              ],
+              [
+                "A",
+                "Algú que estiri una corda",
+                "No. La corda era en un cofre tancat (P4)"
+              ],
+              [
+                "B",
+                "…",
+                "…"
+              ],
+              [
+                "C",
+                "…",
+                "…"
+              ]
+            ],
+            "Per tant, durant la tercera estrofa calia que hi hagués algú estirant? → …"
+          ],
+          [
+            "Qui va passar la informació",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> i <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>. Mira el retaule a <a class=\"enllac-intern\" href=\"#arxiu/pala-pietro\">F2 i F3</a>.",
+            "L’amagatall que diu el sobre és … Només el sabia …"
           ],
           [
             "On era cadascú",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>, <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a> i <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Compara el puny amb la reina de <a class=\"enllac-intern\" href=\"#arxiu/carta-lucia\">F1</a>. Qui podia ser al taller durant la tercera estrofa?",
-            "La informació la va passar … Ho sé perquè …",
-            "Puc situar en un altre lloc … perquè …",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> i <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Compara el puny amb la reina de <a class=\"enllac-intern\" href=\"#arxiu/carta-lucia\">F1</a>. La primera fila està feta.",
+            [
+              [
+                "Nom",
+                "On era?",
+                "Qui ho confirma?"
+              ],
+              [
+                "Pietro",
+                "A la porta del castell",
+                "El cap de guàrdia (P7)"
+              ],
+              [
+                "Isotta",
+                "…",
+                "…"
+              ],
+              [
+                "Lucia",
+                "…",
+                "…"
+              ],
+              [
+                "Agostino",
+                "…",
+                "…"
+              ]
+            ],
             "Al taller hi podia ser …"
           ],
           [
             "La meva conclusió",
-            "Torna a la taula del pas 2. Afegeix-hi només el que ha canviat. Aquí escriu una sola frase.",
+            "Torna a la taula del pas 2 i afegeix-hi el que ha canviat. Aquí escriu una sola frase.",
             "Les proves P…, P… i P… juntes indiquen que …"
           ]
         ]
@@ -875,7 +925,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Lucia?</h2><p>«El dibuix del meu puny surt d’una altra banda, de la reina de la baralla.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/beatrice\">Beatrice d’Este →</a><br><a class=\"enllac-intern\" href=\"#testimonis/bembo\">Bonifacio Bembo →</a></p><h2>Què hi pots mirar?</h2><p>Busca l’objecte que indica el pal. Compara aquesta reina amb una altra de la mateixa baralla. Què es manté i què canvia?</p><p>Una corona no diu quin pal és. Què ho diu?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.themorgan.org/collection/tarot-cards/the-queen-of-coins\" target=\"_blank\" rel=\"noopener noreferrer\">Morgan Library & Museum | The Queen of Coins ↗</a><a class=\"font-externa\" href=\"https://www.themorgan.org/collection/tarot-cards\" target=\"_blank\" rel=\"noopener noreferrer\">Morgan Library & Museum | Baralla Visconti-Sforza ↗</a><details><summary>Necessites ajuda?</summary><p><b>Cups</b> vol dir copes, <b>swords</b> vol dir espases, <b>staves</b> vol dir bastons i <b>coins</b> vol dir ors.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/lucia-verri\">Torna a la declaració de Lucia →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Lucia?</h2><p>«El dibuix del meu puny surt d’una altra banda, de la reina de la baralla.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/beatrice\">Beatrice d’Este →</a><br><a class=\"enllac-intern\" href=\"#testimonis/bembo\">Bonifacio Bembo →</a></p><h2>Què hi pots mirar?</h2><p>Busca l’objecte que indica el pal. Compara aquesta reina amb una altra de la mateixa baralla. Què es manté i què canvia?</p><p>Una corona no diu quin pal és. Què ho diu? Dibuixa’n només el contorn.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.themorgan.org/collection/tarot-cards/the-queen-of-coins\" target=\"_blank\" rel=\"noopener noreferrer\">Morgan Library & Museum | The Queen of Coins ↗</a><a class=\"font-externa\" href=\"https://www.themorgan.org/collection/tarot-cards\" target=\"_blank\" rel=\"noopener noreferrer\">Morgan Library & Museum | Baralla Visconti-Sforza ↗</a><details><summary>Necessites ajuda?</summary><p><b>Cups</b> vol dir copes, <b>swords</b> vol dir espases, <b>staves</b> vol dir bastons i <b>coins</b> vol dir ors.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/lucia-verri\">Torna a la declaració de Lucia →</a></p></div>"
         },
         {
           "id": "pala-lucia",
@@ -944,7 +994,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Isotta?</h2><p>«A la porta, amb Pietro.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/ludovico\">Ludovico Sforza, el Moro →</a></p><h2>Què hi pots mirar?</h2><p>Busca els patis i les portes a la guia. Separa l’edifici real del taller i de la tarima inventats.</p><p>Aquesta font només aporta context. Per saber si Isotta era a la porta, mira <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.milanocastello.it/documents/d/castello-sforzesco/guida-musei-per-bimbi-al-castello-pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Castell dels Sforza | Guia de visita ↗</a><details><summary>Necessites ajuda?</summary><p><b>Cortile</b> vol dir pati. <b>Torre</b> vol dir torre. <b>Piazza d’Armi</b> és el pati gran.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/isotta-bellini\">Torna a la declaració d’Isotta →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Isotta?</h2><p>«A la porta, amb Pietro.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/ludovico\">Ludovico Sforza, el Moro →</a></p><h2>Què hi pots mirar?</h2><p>Busca els patis i les portes a la guia. Separa l’edifici real del taller i de la tarima inventats.</p><p>La guia no diu on era Isotta. Quina prova ho pot dir?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.milanocastello.it/documents/d/castello-sforzesco/guida-musei-per-bimbi-al-castello-pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Castell dels Sforza | Guia de visita ↗</a><details><summary>Necessites ajuda?</summary><p><b>Cortile</b> vol dir pati. <b>Torre</b> vol dir torre. <b>Piazza d’Armi</b> és el pati gran.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/isotta-bellini\">Torna a la declaració d’Isotta →</a></p></div>"
         }
       ],
       "fitxa": [
@@ -952,7 +1002,7 @@ const CAS = {
         [
           [
             "Comprovo les versions",
-            "Obre les entrades de cada sospitós. Al final tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Que un lloc existeixi no prova que la persona hi fos.",
+            "Obre les entrades de cada sospitós. Tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Hi ha una fila d’exemple.",
             [
               [
                 "Sospitós",
@@ -980,9 +1030,9 @@ const CAS = {
               ],
               [
                 "Isotta",
-                "…",
-                "…",
-                "…"
+                "F4 · El castell dels Sforza",
+                "El castell té patis i portes",
+                "És possible. El lloc existeix, però la guia no diu on era ella"
               ]
             ]
           ]
@@ -1022,7 +1072,7 @@ const CAS = {
         [
           [
             "Escric la meva acusació",
-            "Primer treballa individualment. Revisa les taules i les proves abans de parlar amb la parella.",
+            "Primer treballa individualment. Revisa les taules i les proves.",
             "Acuso … perquè …",
             "Va tenir l’oportunitat de fer-ho quan …",
             "La prova P… demostra …",
@@ -1031,13 +1081,13 @@ const CAS = {
           ],
           [
             "Reviso la meva primera hipòtesi",
-            "Rellegeix el pas 1, apartat 03. Compara’l amb la teva acusació sense esborrar la primera versió.",
+            "Rellegeix el pas 1, apartat 03, sense esborrar-lo.",
             "Al principi pensava que …",
             "Ara mantinc o canvio la meva explicació perquè la prova P… mostra que …"
           ],
           [
             "Preparo la meva intervenció",
-            "Ara compareu les conclusions i repartiu-vos les dues obres.",
+            "Compareu les conclusions i repartiu-vos les dues obres.",
             "Jo explicaré …",
             "A la imatge assenyalaré …",
             "Això ens ajuda a entendre el cas perquè …"

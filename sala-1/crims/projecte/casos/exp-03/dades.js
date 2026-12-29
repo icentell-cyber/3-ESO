@@ -128,16 +128,15 @@ const CAS = {
         [
           [
             "Identifico el cas",
-            "Llegeix l’informe i la fitxa de la víctima. Si falta alguna dada, escriu «pendent de confirmar».",
+            "Llegeix l’informe i la fitxa de la víctima.",
             "Ciutat i data → …",
             "Lloc exacte → …",
-            "Nom i edat de la víctima → …",
-            "La seva feina era …",
+            "Nom, edat i feina de la víctima → …",
             "Va morir perquè …"
           ],
           [
             "Observo l’escena del crim",
-            "Amplia la reconstrucció. Copia la taula amb tres files. Escriu primer què veus i després què creus que vol dir.",
+            "Amplia la reconstrucció. La primera fila és un exemple. Completa les altres dues.",
             [
               [
                 "Número",
@@ -146,8 +145,8 @@ const CAS = {
               ],
               [
                 "1 · Terra",
-                "…",
-                "…"
+                "Hi ha una daga",
+                "Podria ser l’arma del crim"
               ],
               [
                 "2 · Taula",
@@ -163,7 +162,7 @@ const CAS = {
           ],
           [
             "Formulo la meva primera hipòtesi",
-            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista i completa les dues frases. Encara no cal acusar ningú. Guarda la teva explicació per al judici.",
+            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista. Encara no cal acusar ningú.",
             "Crec que …",
             "Ho penso perquè …"
           ]
@@ -428,7 +427,7 @@ const CAS = {
         [
           [
             "Comparo les declaracions",
-            "Obre els quatre retrats. Clica les quatre preguntes. Busca què va passar, on era i com es pot comprovar. El mòbil és el motiu. Deixa espai per afegir-hi pistes.",
+            "Obre els quatre retrats i clica les preguntes. La primera fila és un exemple. El mòbil és el motiu.",
             [
               [
                 "Nom",
@@ -444,9 +443,9 @@ const CAS = {
               ],
               [
                 "Giulio",
-                "…",
-                "…",
-                "…"
+                "El poeta se’n reia en uns versos",
+                "No ho diu. Explica què feia a l’escena",
+                "El bastó i els núvols de la pintura"
               ],
               [
                 "Viola",
@@ -570,7 +569,7 @@ const CAS = {
             {
               "pregunta": "Una persona pot tenir dos noms?",
               "resposta": [
-                "En els mites, sí. Ovidi, un poeta romà, explica que una nimfa va canviar de nom quan es va casar amb el vent. Una nimfa és un esperit de la natura."
+                "En els mites, sí. Una nimfa és un esperit de la natura. Ovidi explica que la nimfa Cloris es va casar amb el vent. Des de llavors es diu Flora. Cloris i Flora són la mateixa persona."
               ]
             },
             {
@@ -646,10 +645,9 @@ const CAS = {
         [
           [
             "Investigo tres persones reals",
-            "Obre els tres retrats i consulta els apunts. Busca a les fonts l’època de cadascú. Fes una fitxa curta per persona.",
+            "Obre els tres retrats i consulta les fonts. Fes una fitxa curta per persona.",
             "Nom i època → …",
             "Ofici o funció → …",
-            "Obra o text → …",
             "Va aportar …",
             "M’ajuda a entendre …",
             "Ho he trobat a …"
@@ -680,7 +678,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Primera escena, el jardí. Quatre figures reprodueixen d’esquerra a dreta l’ordre amb què apareixen a La primavera. Suprimim els altres personatges i mantenim l’ordre dels quatre escollits. La posició 1 és la de més a l’esquerra per al públic.</p><p>Segona escena, el mar. Dues persones repeteixen personatge. Una arriba damunt les aigües i l’altra l’empeny amb l’alè.</p><p>Els actors només van arribar a representar el jardí.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Primera escena, el jardí. Quatre figures reprodueixen d’esquerra a dreta l’ordre amb què apareixen a La primavera. Suprimim els altres personatges i mantenim l’ordre dels quatre escollits. La posició 1 és la de més a l’esquerra per al públic.</p><p>Segona escena, el mar. Zèfir hi torna a sortir i empeny la petxina de Venus amb l’alè.</p><p>Els actors només van arribar a representar el jardí.</p></details>"
         },
         {
           "id": "p2",
@@ -770,7 +768,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Des del públic, la persona que acabava de sortir del gabinet va ocupar l’última marca de la dreta. Recordo un detall més. No tenia ningú a la seva dreta i, al seu costat, l’altra persona escampava flors.»</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Jo ho mirava des del públic. La persona que acabava de sortir del gabinet va ocupar l’última marca de la dreta. No hi havia ningú més enllà. Al seu costat, una altra persona escampava flors.»</p></details>"
         },
         {
           "id": "p7",
@@ -792,23 +790,23 @@ const CAS = {
         }
       ],
       "fitxa": [
-        "Tres investigacions",
+        "La investigació",
         [
           [
             "Els papers de la festa",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a> i <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>. Mira La primavera a <a class=\"enllac-intern\" href=\"#arxiu/jardi-livia\">F2</a>. Separa el personatge i la persona que duu la màscara. En quin ordre surten d’esquerra a dreta?",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a> i <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>. Mira La primavera a <a class=\"enllac-intern\" href=\"#arxiu/jardi-livia\">F2</a>. Separa el personatge i la persona que duu la màscara. En quin ordre surten d’esquerra a dreta? La primera fila és un exemple.",
             [
               [
                 "Figura",
                 "Objecte o gest",
                 "Lloc al quadre",
-                "Màscara possible"
+                "Qui duu la màscara?"
               ],
               [
                 "Mercuri",
-                "…",
-                "…",
-                "…"
+                "Alça un bastó cap als núvols",
+                "A l’esquerra del tot",
+                "Giulio"
               ],
               [
                 "Venus",
@@ -844,7 +842,7 @@ const CAS = {
           ],
           [
             "La meva conclusió",
-            "Torna a la taula del pas 2. Afegeix-hi només el que ha canviat. Aquí escriu una sola frase.",
+            "Torna a la taula del pas 2 i afegeix-hi el que ha canviat. Aquí escriu una sola frase.",
             "Les proves P…, P… i P… juntes indiquen que …"
           ]
         ]
@@ -881,7 +879,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Livia?</h2><p>«Duia la faldilla plena de flors.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/botticelli\">Sandro Botticelli →</a></p><h2>Què hi pots mirar?</h2><p>Obre la pintura sencera. Busca les quatre figures de <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>. No miris les altres. Qui queda a cada extrem?</p><p>Hi ha dues dones amb flors. A una li surten de la boca. L’altra les escampa des del vestit. Són dos noms de la mateixa història.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.uffizi.it/opere/botticelli-primavera\" target=\"_blank\" rel=\"noopener noreferrer\">Galeries dels Uffizi | La primavera de Botticelli ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en italià. <b>Mercurio</b> és Mercuri, <b>Zefiro</b> és Zèfir i <b>nuvole</b> vol dir núvols. Un atribut és l’objecte o el gest que identifica un personatge.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/livia-altoviti\">Torna a la declaració de Livia →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Livia?</h2><p>«Duia la faldilla plena de flors.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/botticelli\">Sandro Botticelli →</a></p><h2>Què hi pots mirar?</h2><p>Obre la pintura sencera. Busca les quatre figures de <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>. No miris les altres. Qui queda a cada extrem?</p><p>Hi ha dues dones amb flors. A Cloris li surten de la boca. Flora les escampa des del vestit. Són la mateixa, abans i després de casar-se amb el vent.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.uffizi.it/opere/botticelli-primavera\" target=\"_blank\" rel=\"noopener noreferrer\">Galeries dels Uffizi | La primavera de Botticelli ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en italià. <b>Mercurio</b> és Mercuri, <b>Zefiro</b> és Zèfir i <b>nuvole</b> vol dir núvols. Un atribut és l’objecte o el gest que identifica un personatge.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/livia-altoviti\">Torna a la declaració de Livia →</a></p></div>"
         },
         {
           "id": "jardi-giulio",
@@ -924,33 +922,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Viola?</h2><p>«Al primer quadre duia un vestit llarg.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/lorenzo\">Lorenzo di Pierfrancesco de’ Medici →</a></p><h2>Què hi pots mirar?</h2><p>Busca el cognom dels antics propietaris i el nom dels dos germans que van comprar la vil·la. Separa la casa del segle XV de les reformes i dels jardins posteriors.</p><p>Aquesta font només aporta context. La festa és inventada. No sabem si els dos quadres eren a la vil·la el 1490.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://villegiardinimedicei.it/wp-content/uploads/2024/09/ALLEGATI-Ville-Medicee.pdf#page=12\" target=\"_blank\" rel=\"noopener noreferrer\">Vil·les i jardins dels Medici | Fitxa de Castello, p. 12 del PDF ↗</a><details><summary>Necessites ajuda?</summary><p><b>Acquistata</b> vol dir comprada. <b>Fratelli</b> vol dir germans. <b>Giardino</b> vol dir jardí.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/viola-ridolfi\">Torna a la declaració de Viola →</a></p></div>"
-        },
-        {
-          "id": "mar-viola",
-          "nom": "Viola Ridolfi · F3 El mar",
-          "autor": "Sandro Botticelli",
-          "tipus": "obra",
-          "paper": "antic",
-          "imatges": [
-            {
-              "src": "imatges/f3-naixement.webp",
-              "fitxer": "f3-naixement.webp",
-              "proporcio": "557:345",
-              "alt": "El naixement de Venus, de Botticelli",
-              "peu": "El naixement de Venus · Vista general",
-              "llest": false
-            },
-            {
-              "src": "imatges/f3-naixement-detall.webp",
-              "fitxer": "f3-naixement-detall.webp",
-              "proporcio": "4:3",
-              "alt": "Detall d’El naixement de Venus",
-              "peu": "El naixement de Venus · Detall",
-              "llest": false
-            }
-          ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Viola?</h2><p>«Per al segon em van preparar una petxina de fusta.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/botticelli\">Sandro Botticelli →</a></p><h2>Què hi pots mirar?</h2><p>Busca qui arriba damunt la petxina. Compara-la amb la figura central del jardí. Quin detall evita confondre les dues pintures?</p><p>La fitxa del museu dona més d’un nom possible per a la dona que ofereix el mantell. Apunta’ls.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.uffizi.it/opere/nascita-di-venere\" target=\"_blank\" rel=\"noopener noreferrer\">Galeries dels Uffizi | El naixement de Venus ↗</a><a class=\"font-externa\" href=\"https://www.uffizi.it/opere/botticelli-primavera\" target=\"_blank\" rel=\"noopener noreferrer\">Galeries dels Uffizi | La primavera de Botticelli ↗</a><details><summary>Necessites ajuda?</summary><p><b>Conchiglia</b> vol dir petxina. <b>Mantello</b> vol dir mantell. <b>Forse</b> vol dir potser.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/viola-ridolfi\">Torna a la declaració de Viola →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Viola?</h2><p>«Al primer quadre duia un vestit llarg.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/lorenzo\">Lorenzo di Pierfrancesco de’ Medici →</a></p><h2>Què hi pots mirar?</h2><p>Busca el cognom dels antics propietaris i el nom dels dos germans que van comprar la vil·la. Separa la casa del segle XV de les reformes i dels jardins posteriors.</p><p>La festa és inventada. No sabem si els dos quadres eren a la vil·la el 1490.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://villegiardinimedicei.it/wp-content/uploads/2024/09/ALLEGATI-Ville-Medicee.pdf#page=12\" target=\"_blank\" rel=\"noopener noreferrer\">Vil·les i jardins dels Medici | Fitxa de Castello, p. 12 del PDF ↗</a><details><summary>Necessites ajuda?</summary><p><b>Acquistata</b> vol dir comprada. <b>Fratelli</b> vol dir germans. <b>Giardino</b> vol dir jardí.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/viola-ridolfi\">Torna a la declaració de Viola →</a></p></div>"
         },
         {
           "id": "mar-dario",
@@ -976,7 +948,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Dario?</h2><p>«Al segon quadre havia d’inflar les galtes.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/botticelli\">Sandro Botticelli →</a><br><a class=\"enllac-intern\" href=\"#testimonis/poliziano\">Angelo Poliziano →</a></p><h2>Què hi pots mirar?</h2><p>Busca qui bufa i mira cap a on empeny la petxina. Aquest personatge també surt al jardí. Ha canviat de costat?</p><p>Els versos i la pintura ajuden a saber quin paper feia. No diuen a quina hora era a cada lloc. Per a això, mira <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.uffizi.it/opere/nascita-di-venere\" target=\"_blank\" rel=\"noopener noreferrer\">Galeries dels Uffizi | El naixement de Venus ↗</a><details><summary>Necessites ajuda?</summary><p><b>Venti</b> vol dir vents. <b>Soffio</b> vol dir buf.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/dario-lanzi\">Torna a la declaració de Dario →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Dario?</h2><p>«Al segon quadre havia d’inflar les galtes.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/botticelli\">Sandro Botticelli →</a><br><a class=\"enllac-intern\" href=\"#testimonis/poliziano\">Angelo Poliziano →</a></p><h2>Què hi pots mirar?</h2><p>Busca qui bufa i mira cap a on empeny la petxina. Aquest personatge també surt al jardí. Ha canviat de costat?</p><p>Fixa’t en Venus, damunt la petxina. En què és diferent de la Venus del jardí?</p><p>Els versos i la pintura ajuden a saber quin paper feia. No diuen a quina hora era a cada lloc. Per a això, mira <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.uffizi.it/opere/nascita-di-venere\" target=\"_blank\" rel=\"noopener noreferrer\">Galeries dels Uffizi | El naixement de Venus ↗</a><details><summary>Necessites ajuda?</summary><p><b>Venti</b> vol dir vents. <b>Soffio</b> vol dir buf.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/dario-lanzi\">Torna a la declaració de Dario →</a></p></div>"
         },
         {
           "id": "versos",
@@ -991,7 +963,7 @@ const CAS = {
         [
           [
             "Comprovo les versions",
-            "Obre les entrades de cada sospitós. Al final tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Que un lloc existeixi no prova que la persona hi fos.",
+            "Obre les entrades de cada sospitós. Tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Hi ha una fila d’exemple.",
             [
               [
                 "Sospitós",
@@ -1013,9 +985,9 @@ const CAS = {
               ],
               [
                 "Viola",
-                "…",
-                "…",
-                "…"
+                "F1 · La vil·la de Castello",
+                "La van comprar dos germans Medici",
+                "És possible. La casa existeix, però la font no diu on era ella"
               ],
               [
                 "Dario",
@@ -1061,7 +1033,7 @@ const CAS = {
         [
           [
             "Escric la meva acusació",
-            "Primer treballa individualment. Revisa les taules i les proves abans de parlar amb la parella.",
+            "Primer treballa individualment. Revisa les taules i les proves.",
             "Acuso … perquè …",
             "Va tenir l’oportunitat de fer-ho quan …",
             "La prova P… demostra …",
@@ -1070,13 +1042,13 @@ const CAS = {
           ],
           [
             "Reviso la meva primera hipòtesi",
-            "Rellegeix el pas 1, apartat 03. Compara’l amb la teva acusació sense esborrar la primera versió.",
+            "Rellegeix el pas 1, apartat 03, sense esborrar-lo.",
             "Al principi pensava que …",
             "Ara mantinc o canvio la meva explicació perquè la prova P… mostra que …"
           ],
           [
             "Preparo la meva intervenció",
-            "Ara compareu les conclusions i repartiu-vos les dues obres.",
+            "Compareu les conclusions i repartiu-vos les dues obres.",
             "Jo explicaré …",
             "A la imatge assenyalaré …",
             "Això ens ajuda a entendre el cas perquè …"

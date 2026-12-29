@@ -55,7 +55,7 @@ const CAS = {
           "tipus": "document",
           "paper": "mecanografiat",
           "portada": "instruccions",
-          "text": "<div class=\"acta\"><p>Milà · 14 de desembre de 1498</p><h2>Què ha passat?</h2><p>Dotze benefactors sopaven al refectori, el menjador dels frares. Algú havia afegit un tretzè nom a la llista, el de Jacopo Neri. Al costat hi deia «Per a Judes, que no hi falti el pa».</p><p>Una hora després, Jacopo ha aparegut mort d’una ganivetada al rebost. El rebost és l’habitació on es guarda el menjar.</p><h2>Què hi havia?</h2><p>Dins la màniga duia un full amb els noms de sis famílies que havien de rebre blat. Ningú no les ha trobat mai. A terra hi havia una bossa amb trenta peces de llautó sense valor.</p><h2>Què va veure la testimoni?</h2><p>Va veure sortir l’agressor del rebost just després del cop. No li va veure la cara. El va seguir amb la mirada fins a una de les quatre cadires.</p><h2>Què donem per segur?</h2><p>La persona que va sortir és l’autora del crim. No es va canviar de lloc. Al final les quatre cadires estaven ocupades.</p><span>Investigació oberta</span></div>"
+          "text": "<div class=\"acta\"><p>Milà · 14 de desembre de 1498</p><h2>Què ha passat?</h2><p>Dotze benefactors sopaven al refectori, el menjador dels frares, sota la pintura que Leonardo da Vinci havia acabat feia poc. Algú havia afegit un tretzè nom a la llista, el de Jacopo Neri. Al costat hi deia «Per a Judes, que no hi falti el pa».</p><p>Una hora després, Jacopo ha aparegut mort d’una ganivetada al rebost. El rebost és l’habitació on es guarda el menjar.</p><h2>Què hi havia?</h2><p>Dins la màniga duia un full amb els noms de sis famílies que havien de rebre blat. Ningú no les ha trobat mai. A terra hi havia una bossa amb trenta peces de llautó sense valor.</p><h2>Què va veure la testimoni?</h2><p>Va veure sortir l’agressor del rebost just després del cop. La sala era fosca i no en va poder distingir la cara ni la roba, però el va seguir amb la mirada fins que es va asseure en una de les quatre cadires del centre.</p><h2>Què donem per segur?</h2><p>La persona que va sortir és l’autora del crim. No es va canviar de lloc. Al final les quatre cadires estaven ocupades.</p><span>Investigació oberta</span></div>"
         },
         {
           "id": "victima",
@@ -89,8 +89,8 @@ const CAS = {
             ]
           ],
           "text": [
-            "Jacopo portava els comptes del blat que els benefactors donaven al convent. Un benefactor és una persona que fa donatius.",
-            "Havia començat a revisar els lliuraments. Aquella nit volia denunciar algú. Al marge d’un full va escriure «Quan es tanqui la porta, mireu la pintura. Hi ha finestres que no deixen passar l’aire»."
+            "Jacopo administrava els donatius de blat que els benefactors feien al convent i vigilava que arribessin a les famílies pobres del barri. Al barri, però, corria el rumor que se’n quedava una part.",
+            "Feia setmanes que revisava els lliuraments en secret. Aquella nit, davant de tots els benefactors, volia denunciar algú. Al marge d’un full va escriure «Quan es tanqui la porta, mireu la pintura. Hi ha finestres que no deixen passar l’aire»."
           ]
         },
         {
@@ -119,52 +119,53 @@ const CAS = {
           "tipus": "document",
           "paper": "inspector",
           "portada": "elements",
-          "text": "<p class=\"dia\">Milà, 14 de desembre de 1498</p><p>Algú va afegir Jacopo a la llista. La broma no m’ha fet cap gràcia.</p><p>A la màniga duia sis noms de família. Ningú del barri no els coneix.</p><p>He comptat trenta peces de llautó a la bossa. No valen res.</p><p class=\"marge\"><s>Eren diners robats.</s><br>Rectifico. Són peces d’atrezzo, com les del teatre. No són diners del convent.</p>"
+          "text": "<p class=\"dia\">Milà, 14 de desembre de 1498</p><p>Algú va afegir Jacopo a la llista de convidats i el va comparar amb Judes. Si era una broma, no m’ha fet cap gràcia.</p><p>A la màniga duia sis noms de família. Ningú del barri no els coneix.</p><p>He comptat trenta peces de llautó a la bossa. No valen res.</p><p class=\"marge\"><s>Eren diners robats.</s><br>Rectifico. Són peces d’atrezzo, com les del teatre. No són diners del convent.</p>"
         }
       ],
       "fitxa": [
         "Estudi de l’escena del crim",
         [
           [
-            "Identifico el cas",
-            "Llegeix l’informe i la fitxa de la víctima. Si falta alguna dada, escriu «pendent de confirmar».",
-            "Ciutat i data → …",
-            "Lloc exacte → …",
-            "Nom i edat de la víctima → …",
-            "La seva feina era …",
-            "Va morir perquè …"
+            "Redacto l’informe",
+            "Llegeix tots els documents del pas. Escriu un informe de sis a vuit línies amb les teves paraules. Inclou-hi què se sap del cert, qui ho diu i què falta per saber.",
+            "El meu informe → …"
           ],
           [
-            "Observo l’escena del crim",
-            "Amplia la reconstrucció. Copia la taula amb tres files. Escriu primer què veus i després què creus que vol dir.",
+            "Observo i interpreto",
+            "Amplia la reconstrucció. Per a cada marcador, busca almenys dues explicacions possibles.",
             [
               [
-                "Número",
-                "Què hi veig?",
-                "Què em fa pensar?"
+                "Marcador",
+                "Observació",
+                "Una explicació",
+                "Una altra explicació"
               ],
               [
                 "1 · Terra",
+                "…",
                 "…",
                 "…"
               ],
               [
                 "2 · Màniga",
                 "…",
+                "…",
                 "…"
               ],
               [
                 "3 · Porta",
+                "…",
                 "…",
                 "…"
               ]
             ]
           ],
           [
-            "Formulo la meva primera hipòtesi",
-            "Llegeix les anotacions de l’inspector sense copiar-les. Tria una pista i completa les dues frases. Encara no cal acusar ningú. Guarda la teva explicació per al judici.",
-            "Crec que …",
-            "Ho penso perquè …"
+            "Formulo dues hipòtesis",
+            "Escriu dues explicacions diferents del crim. Digues quina prova necessitaries per descartar-ne una.",
+            "Hipòtesi A → …",
+            "Hipòtesi B → …",
+            "Per decidir entre totes dues necessitaria …"
           ]
         ]
       ]
@@ -215,7 +216,7 @@ const CAS = {
             {
               "pregunta": "Per què et deien lladre?",
               "resposta": [
-                "El pa pesava menys del que deia el rebut. Jacopo em feia pesar la massa abans de coure-la."
+                "El pa pesava menys del que deia el rebut, perquè la farina que m’arribava també en pesava. Jacopo em feia pesar la massa davant de tothom, com si la lladre fos jo."
               ]
             },
             {
@@ -227,7 +228,7 @@ const CAS = {
             {
               "pregunta": "I la bossa?",
               "resposta": [
-                "La vaig cosir jo. Era per a una representació."
+                "La vaig cosir jo. Era per a una representació, una mena de càstig públic. Quan vaig sentir el crit vaig pensar que la broma ja havia començat."
               ]
             },
             {
@@ -276,19 +277,19 @@ const CAS = {
             {
               "pregunta": "Qui va afegir el nom?",
               "resposta": [
-                "Jo. Tothom pensava que Jacopo es quedava el blat. Volia fer-lo passar vergonya."
+                "Jo. Tothom pensava que Jacopo es quedava el blat. Volia fer-lo passar vergonya davant dels benefactors i que confessés."
               ]
             },
             {
               "pregunta": "Per què trenta peces?",
               "resposta": [
-                "Busqueu a qui va vendre un amic. Jo volia que el missatge fos clar."
+                "Busqueu a qui va vendre un amic. Jo volia que el missatge fos clar. Qualsevol benefactor que hagués mirat la paret l’havia d’entendre de seguida."
               ]
             },
             {
               "pregunta": "I les famílies?",
               "resposta": [
-                "Vaig copiar la llista del proveïdor sense visitar-les. Ho hauria hagut de fer."
+                "Vaig copiar la llista del proveïdor sense visitar-les. Ho hauria hagut de fer, perquè la meva feina és saber qui passa gana en aquest barri i no en coneixia cap."
               ]
             },
             {
@@ -337,7 +338,7 @@ const CAS = {
             {
               "pregunta": "On era el blat?",
               "resposta": [
-                "Vaig fer sis lliuraments. Si les famílies han marxat, no és culpa meva."
+                "Vaig fer sis lliuraments, i en tinc els rebuts. Si les famílies han marxat del barri sense avisar, no és culpa meva."
               ]
             },
             {
@@ -349,7 +350,7 @@ const CAS = {
             {
               "pregunta": "Qui et podia reconèixer?",
               "resposta": [
-                "El meu germà, però fa mesos que no ens parlem."
+                "El meu germà, però fa mesos que no ens parlem i dubto que vulgui declarar a favor meu. Els negocis entre parents no acaben mai bé."
               ]
             },
             {
@@ -398,19 +399,19 @@ const CAS = {
             {
               "pregunta": "Per què els rebuts tenen la teva lletra?",
               "resposta": [
-                "Soc jo qui els passa a net. Bernardo és el meu cosí. Em va pagar perquè no fes preguntes sobre l’adreça repetida."
+                "Soc jo qui els passa a net. Bernardo és el meu cosí. Em va pagar perquè no fes preguntes sobre una adreça que es repetia, i vaig agafar els diners perquè em volia casar."
               ]
             },
             {
               "pregunta": "Què volies de Jacopo?",
               "resposta": [
-                "Que no expliqués al meu promès que havia acceptat diners."
+                "Que no expliqués al meu promès que havia acceptat diners. Li ho vaig demanar plorant i em va respondre que ja era massa tard."
               ]
             },
             {
               "pregunta": "Què va passar després del crit?",
               "resposta": [
-                "Em vaig quedar a la cadira. Algú va córrer per darrere meu."
+                "Em vaig quedar a la cadira. Algú va córrer per darrere meu. No em vaig girar perquè tothom cridava i no volia que em relacionessin amb res."
               ]
             },
             {
@@ -426,40 +427,15 @@ const CAS = {
         "Interrogatori dels sospitosos",
         [
           [
-            "Comparo les declaracions",
-            "Obre els quatre retrats. Clica les quatre preguntes. Busca què va passar, on era i com es pot comprovar. El mòbil és el motiu. Deixa espai per afegir-hi pistes.",
-            [
-              [
-                "Nom",
-                "Quin problema tenia amb la víctima?",
-                "On diu que era?",
-                "Quin detall puc comprovar?"
-              ],
-              [
-                "Marta",
-                "…",
-                "…",
-                "…"
-              ],
-              [
-                "Fra Leone",
-                "…",
-                "…",
-                "…"
-              ],
-              [
-                "Bernardo",
-                "…",
-                "…",
-                "…"
-              ],
-              [
-                "Bianca",
-                "…",
-                "…",
-                "…"
-              ]
-            ]
+            "Organitzo les declaracions",
+            "Interroga els quatre sospitosos. Dissenya una taula pròpia per comparar-los. Decideix tu quines columnes necessites.",
+            "Les meves columnes són …"
+          ],
+          [
+            "Busco què no lliga",
+            "Compara les declaracions entre elles i amb l’informe del pas 1. Què evita dir cadascú?",
+            "… diu que … En canvi, … diu que …",
+            "Hauria de comprovar …"
           ]
         ]
       ]
@@ -627,7 +603,7 @@ const CAS = {
             {
               "pregunta": "Per què s’ha de vigilar amb l’esquerra i la dreta?",
               "resposta": [
-                "Perquè canvien segons cap on mires. Si dues persones es miren de cara, l’esquerra d’una és la dreta de l’altra. Abans de llegir una llista, pregunteu cap on mirava qui la va escriure."
+                "Perquè canvien segons cap on mires. Si dues persones es miren de cara, l’esquerra d’una és la dreta de l’altra."
               ]
             }
           ],
@@ -640,17 +616,13 @@ const CAS = {
         }
       ],
       "fitxa": [
-        "Els personatges reals",
+        "Els testimonis històrics",
         [
           [
-            "Investigo tres persones reals",
-            "Obre els tres retrats i consulta els apunts. Busca a les fonts l’època de cadascú. Fes una fitxa curta per persona.",
-            "Nom i època → …",
-            "Ofici o funció → …",
-            "Obra o text → …",
-            "Va aportar …",
-            "M’ajuda a entendre …",
-            "Ho he trobat a …"
+            "Relaciono tres figures reals",
+            "Consulta els tres retrats i les fonts del pas 5. Escriu un text de vuit línies que les relacioni. Explica l’època de cadascuna, què va aportar i quin límit té com a testimoni.",
+            "El meu text → …",
+            "Fonts que he fet servir → …"
           ]
         ]
       ]
@@ -714,7 +686,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A la fila y = 4, les cadires estan a x = 1, 2, 3 i 4.</p><p>El notari va copiar l’ordre mirant des del mural del sopar cap a la Crucifixió. D’esquerra a dreta va escriure «Marta, Bianca, Bernardo, Leone».</p><p>Comproveu de quina banda ho mireu vosaltres.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A la fila y = 4, les cadires estan a x = 1, 2, 3 i 4.</p><p>El notari va copiar l’ordre mirant des del mural del sopar cap a la Crucifixió. D’esquerra a dreta va escriure «Marta, Bianca, Bernardo, Leone».</p></details>"
         },
         {
           "id": "p4",
@@ -750,7 +722,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El convent va pagar 18 sacs. Sis rebuts de tres sacs porten sis noms diferents.</p><p>Al revers de tots sis hi ha la mateixa adreça, un magatzem arrendat exclusivament per Bernardo. Arrendat vol dir llogat.</p><p>La inspecció hi troba els 18 sacs segellats.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El convent va pagar 18 sacs. Sis rebuts de tres sacs porten sis noms diferents.</p><p>Tots sis estan escrits amb la lletra de Bianca. Al revers hi ha la mateixa adreça, un magatzem arrendat pel proveïdor del convent. Arrendat vol dir llogat.</p><p>La inspecció hi troba els 18 sacs segellats.</p></details>"
         },
         {
           "id": "p6",
@@ -786,34 +758,53 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>L’ajudant del notari confirma l’ordre dels noms i que el notari tenia l’esquena tocant la paret del sopar.</p><p>Les quatre persones van ser identificades a les cadires.</p><p>No gireu la llista dues vegades.</p></details>"
+          "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>L’ajudant del notari confirma l’ordre dels noms i que el notari tenia l’esquena tocant la paret del sopar.</p><p>Les quatre persones van ser identificades a les cadires.</p></details>"
         }
       ],
       "fitxa": [
-        "Tres investigacions",
+        "La investigació",
         [
           [
-            "Línies de visió",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>, <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>, <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> i <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>. Dibuixa la quadrícula amb regle. Escriu-hi les dues pintures, la porta i la testimoni. A quina cadira va anar l’agressor?",
-            "El senyal és al punt (…, 8).",
-            "La línia passa per la cadira x = …",
-            "El notari mirava cap a … Per això llegeixo la llista …"
+            "La reconstrucció de la sala",
+            "Fes un plànol a escala amb <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>, <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>, <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> i <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Situa-hi els dos murals, la testimoni i les quatre persones. Justifica cada decisió, sobretot l’ordre de les cadires.",
+            "El meu plànol i el meu raonament → …"
           ],
           [
-            "El blat",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>. Compara els sis noms amb l’adreça. On eren els sacs?",
-            "Els 18 sacs eren a … Això vol dir que …"
+            "El recorregut de l’agressor",
+            "Traça la línia de visió. Quina cadira indica? Repassa el plànol des del punt de vista del notari abans de donar cap nom.",
+            "El meu raonament → …"
           ],
           [
-            "La broma i la rectificació",
-            "Obre <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a> i <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. La broma demostra qui va matar Jacopo?",
-            "La broma la van preparar … i … Això demostra … però no demostra …",
-            "La persona de la cadira és …"
+            "Els altres indicis",
+            "Examina <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>, <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> i <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>. Contra qui apunta cada document? Quins fets estan relacionats amb el crim i quins no?",
+            [
+              [
+                "Indici",
+                "Contra qui apunta?",
+                "Què demostra de debò?"
+              ],
+              [
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "…",
+                "…",
+                "…"
+              ]
+            ],
+            "Quina relació hi ha entre la bossa, el blat i la mort? …"
           ],
           [
             "La meva conclusió",
-            "Torna a la taula del pas 2. Afegeix-hi només el que ha canviat. Aquí escriu una sola frase.",
-            "Les proves P…, P… i P… juntes indiquen que …"
+            "Resumeix el raonament complet en tres frases encadenades. Cada frase ha de citar una prova.",
+            "Les meves tres frases → …"
           ]
         ]
       ]
@@ -849,7 +840,7 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Marta?</h2><p>«Des del meu lloc tenia el mural de les creus de cara.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/montorfano\">Giovanni Donato Montorfano →</a></p><h2>Què hi pots mirar?</h2><p>Busca les tres creus i el grup amb més gent. En quina paret de la sala és? Què té al davant?</p><p>Busca on va signar el pintor i quina data hi va posar.</p><p>La pintura diu què es veia des d’aquella banda. Per saber a quina cadira seia Marta, mira <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/en/museum/the-works/the-crucifixion-donato-montorfano-1460-ca-1502-ca/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | La Crucifixió ↗</a><a class=\"font-externa\" href=\"https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-SPA.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | Guia en castellà del refectori ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en anglès. <b>Signed and dated</b> vol dir signada i datada. <b>South wall</b> vol dir paret sud.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/marta-lodi\">Torna a la declaració de Marta →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Marta?</h2><p>«Des del meu lloc tenia el mural de les creus de cara.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/montorfano\">Giovanni Donato Montorfano →</a></p><h2>Què hi pots mirar?</h2><p>Busca les tres creus i el grup amb més gent. En quina paret de la sala és? Què té al davant?</p><p>Busca on va signar el pintor i quina data hi va posar.</p><p>Què pot confirmar aquesta pintura sobre el lloc on seia Marta? I què no?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/en/museum/the-works/the-crucifixion-donato-montorfano-1460-ca-1502-ca/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | La Crucifixió ↗</a><a class=\"font-externa\" href=\"https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-SPA.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | Guia en castellà del refectori ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en anglès. <b>Signed and dated</b> vol dir signada i datada. <b>South wall</b> vol dir paret sud.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/marta-lodi\">Torna a la declaració de Marta →</a></p></div>"
         },
         {
           "id": "sopar-leone",
@@ -875,14 +866,14 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Fra Leone?</h2><p>«Busqueu a qui va vendre un amic. Jo volia que el missatge fos clar.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/leonardo\">Leonardo da Vinci →</a></p><h2>Què hi pots mirar?</h2><p>Mira les mans dels dotze. Qui estreny una bossa? Compara-la amb la bossa de <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><p>Llegeix també el vers de <a class=\"enllac-intern\" href=\"#arxiu/joan\">F4</a>. La bossa de la pintura ens ajuda a entendre la broma. Ens diu qui va matar Jacopo?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | El Sant Sopar ↗</a><details><summary>Necessites ajuda?</summary><p>A la Bíblia, Judes ven Jesús per trenta monedes de plata. Per això la bossa i el número trenta el representen.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/fra-leone\">Torna a la declaració de Fra Leone →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Fra Leone?</h2><p>«Busqueu a qui va vendre un amic. Jo volia que el missatge fos clar.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/leonardo\">Leonardo da Vinci →</a></p><h2>Què hi pots mirar?</h2><p>Mira les mans dels dotze. Qui estreny una bossa? Compara-la amb la bossa de <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><p>Llegeix també el vers de <a class=\"enllac-intern\" href=\"#arxiu/joan\">F4</a>. Quina relació hi ha entre la pintura, el vers i l’objecte trobat a terra?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | El Sant Sopar ↗</a><details><summary>Necessites ajuda?</summary><p>A la Bíblia, Judes ven Jesús per trenta monedes de plata. Per això la bossa i el número trenta el representen.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/fra-leone\">Torna a la declaració de Fra Leone →</a></p></div>"
         },
         {
           "id": "joan",
           "nom": "Fra Leone · F4 Evangeli de Joan, 13,21",
           "tipus": "document",
           "paper": "antic",
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Fra Leone?</h2><p>«Tothom pensava que Jacopo es quedava el blat. Volia fer-lo passar vergonya.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/leonardo\">Leonardo da Vinci →</a></p><h2>Què hi pots mirar?</h2><p><em lang=\"la\">«Unus ex vobis tradet me.»</em><br>«Un de vosaltres em trairà.»</p><p>És la frase que acaba de dir Jesús a la pintura. Trair vol dir enganyar algú que confia en tu. Quins gestos provoca?</p><p>El vers diu qui el trairà? Què hauries de llegir a continuació?</p><p>El text és molt més antic que la pintura. Aquí es consulta en una edició moderna.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://press.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_evang-ioannem_lt.html\" target=\"_blank\" rel=\"noopener noreferrer\">Evangeli de Joan, 13,21 | Nova Vulgata ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina és en llatí. Busca el capítol <b>13</b> i el número <b>21</b>. <b>Tradet</b> ve del verb trair.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/fra-leone\">Torna a la declaració de Fra Leone →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Fra Leone?</h2><p>«Tothom pensava que Jacopo es quedava el blat.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/leonardo\">Leonardo da Vinci →</a></p><h2>Què hi pots mirar?</h2><p><em lang=\"la\">«Unus ex vobis tradet me.»</em><br>«Un de vosaltres em trairà.»</p><p>És la frase que acaba de dir Jesús a la pintura. Trair vol dir enganyar algú que confia en tu. Quins gestos provoca?</p><p>El vers diu qui el trairà? Què hauries de llegir a continuació?</p><p>El text és molt més antic que la pintura. Aquí es consulta en una edició moderna.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://press.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_evang-ioannem_lt.html\" target=\"_blank\" rel=\"noopener noreferrer\">Evangeli de Joan, 13,21 | Nova Vulgata ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina és en llatí. Busca el capítol <b>13</b> i el número <b>21</b>. <b>Tradet</b> ve del verb trair.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/fra-leone\">Torna a la declaració de Fra Leone →</a></p></div>"
         },
         {
           "id": "sopar-bernardo",
@@ -908,28 +899,28 @@ const CAS = {
               "llest": false
             }
           ],
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Bernardo?</h2><p>«Des del passadís vaig veure Jacopo creuar el pati per la finestra del mig, just darrere del cap de Crist.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/leonardo\">Leonardo da Vinci →</a><br><a class=\"enllac-intern\" href=\"#testimonis/pacioli\">Luca Pacioli →</a></p><h2>Què hi pots mirar?</h2><p>Busca la finestra que descriu Bernardo. És a la paret o dins la pintura? Compara-ho amb <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>.</p><p>Posa un regle damunt de dues línies del sostre. Allarga-les fins que es trobin. Apunta el lloc per a <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | El Sant Sopar ↗</a><a class=\"font-externa\" href=\"https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-SPA.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | Guia en castellà del refectori ↗</a><details><summary>Necessites ajuda?</summary><p>La <b>perspectiva</b> és la manera de dibuixar que fa veure profunditat. El <b>punt de fuga</b> és on es troben les línies que s’allunyen.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/bernardo-valli\">Torna a la declaració de Bernardo →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Bernardo?</h2><p>«Des del passadís vaig veure Jacopo creuar el pati per la finestra del mig, just darrere del cap de Crist.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/leonardo\">Leonardo da Vinci →</a><br><a class=\"enllac-intern\" href=\"#testimonis/pacioli\">Luca Pacioli →</a></p><h2>Què hi pots mirar?</h2><p>Reconstrueix el que Bernardo diu que va veure. És compatible amb el que hi ha en aquesta paret?</p><p>Localitza el punt de fuga amb un regle. Per què creus que Leonardo el va posar en aquell lloc?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | El Sant Sopar ↗</a><a class=\"font-externa\" href=\"https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-SPA.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | Guia en castellà del refectori ↗</a><details><summary>Necessites ajuda?</summary><p>La <b>perspectiva</b> és la manera de dibuixar que fa veure profunditat. El <b>punt de fuga</b> és on es troben les línies que s’allunyen.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/bernardo-valli\">Torna a la declaració de Bernardo →</a></p></div>"
         },
         {
           "id": "sala",
           "nom": "Bianca Valli · F3 El refectori i les seves parets",
           "tipus": "document",
           "paper": "antic",
-          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Bianca?</h2><p>«Em vaig quedar a la cadira. Algú va córrer per darrere meu.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/pacioli\">Luca Pacioli →</a></p><h2>Què hi pots mirar?</h2><p>Busca a la guia per a què servia la sala, qui va encarregar el Sant Sopar i quina tècnica té cada pintura.</p><p>Apunta quina paret és el nord i quina és el sud. Després compara la sala real amb la quadrícula inventada de <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>.</p><p>Aquesta font només aporta context. Per saber on seia Bianca, llegeix la llista de <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> i la nota de <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-SPA.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | Guia en castellà del refectori ↗</a><a class=\"font-externa\" href=\"https://mostre.museogalileo.it/bibliotecaleonardo/index.php/it/3-un-mondo-di-libri/3-7-il-sodalizio-con-luca-pacioli\" target=\"_blank\" rel=\"noopener noreferrer\">Museo Galileo | L’amistat amb Luca Pacioli ↗</a><details><summary>Necessites ajuda?</summary><p>La guia és en castellà. La pàgina de Pacioli és en italià. <b>Amico</b> vol dir amic i <b>maestro</b> vol dir mestre.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/bianca-valli\">Torna a la declaració de Bianca →</a></p></div>"
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Bianca?</h2><p>«Em vaig quedar a la cadira. Algú va córrer per darrere meu.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/pacioli\">Luca Pacioli →</a></p><h2>Què hi pots mirar?</h2><p>Busca a la guia per a què servia la sala, qui va encarregar el Sant Sopar i quina tècnica té cada pintura.</p><p>Apunta quina paret és el nord i quina és el sud. Després compara la sala real amb la quadrícula inventada de <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>.</p><p>Quins documents necessites per completar el que la guia no pot dir sobre Bianca?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-SPA.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | Guia en castellà del refectori ↗</a><a class=\"font-externa\" href=\"https://mostre.museogalileo.it/bibliotecaleonardo/index.php/it/3-un-mondo-di-libri/3-7-il-sodalizio-con-luca-pacioli\" target=\"_blank\" rel=\"noopener noreferrer\">Museo Galileo | L’amistat amb Luca Pacioli ↗</a><details><summary>Necessites ajuda?</summary><p>La guia és en castellà. La pàgina de Pacioli és en italià. <b>Amico</b> vol dir amic i <b>maestro</b> vol dir mestre.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/bianca-valli\">Torna a la declaració de Bianca →</a></p></div>"
         }
       ],
       "fitxa": [
-        "Comprovació de les quatre versions",
+        "Contrast de les quatre versions",
         [
           [
-            "Comprovo les versions",
-            "Obre les entrades de cada sospitós. Al final tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Que un lloc existeixi no prova que la persona hi fos.",
+            "Contrasto les versions",
+            "Consulta les fonts de cada sospitós. Valora cada versió i explica també què no pot demostrar la font.",
             [
               [
                 "Sospitós",
-                "Obra o font",
-                "Què hem descobert?",
-                "És possible la seva versió?"
+                "Font i dada concreta",
+                "Valoració raonada",
+                "Què no demostra?"
               ],
               [
                 "Marta",
@@ -956,6 +947,11 @@ const CAS = {
                 "…"
               ]
             ]
+          ],
+          [
+            "Interpreto les dues pintures",
+            "Leonardo i Montorfano van decorar la mateixa sala per als mateixos frares. Compara la tècnica, la composició i el moment que representen. Quina relació tenen amb la funció de la sala?",
+            "El meu text → …"
           ]
         ]
       ]
@@ -993,25 +989,25 @@ const CAS = {
         [
           [
             "Escric la meva acusació",
-            "Primer treballa individualment. Revisa les taules i les proves abans de parlar amb la parella.",
-            "Acuso … perquè …",
-            "Va tenir l’oportunitat de fer-ho quan …",
-            "La prova P… demostra …",
-            "La prova P… hi està relacionada perquè …",
-            "He descartat … perquè …"
+            "Treballa individualment. Escriu una argumentació de deu a dotze línies. Ha d’incloure el mòbil, l’oportunitat, almenys tres proves relacionades i el motiu pel qual descartes els altres tres sospitosos.",
+            "La meva argumentació → …"
           ],
           [
-            "Reviso la meva primera hipòtesi",
-            "Rellegeix el pas 1, apartat 03. Compara’l amb la teva acusació sense esborrar la primera versió.",
-            "Al principi pensava que …",
-            "Ara mantinc o canvio la meva explicació perquè la prova P… mostra que …"
+            "Em poso al lloc de la defensa",
+            "Quin és el punt més feble de la teva acusació? Escriu l’objecció i la teva resposta.",
+            "La defensa podria dir que …",
+            "Jo respondria que …"
+          ],
+          [
+            "Reviso les meves hipòtesis",
+            "Rellegeix el pas 1, apartat 03, sense esborrar-lo. Què t’ha fet canviar o mantenir l’explicació?",
+            "Ara penso que … perquè …"
           ],
           [
             "Preparo la meva intervenció",
-            "Ara compareu les conclusions i repartiu-vos les dues obres.",
+            "Compareu les argumentacions, trieu la més sòlida i repartiu-vos les dues obres.",
             "Jo explicaré …",
-            "A la imatge assenyalaré …",
-            "Això ens ajuda a entendre el cas perquè …"
+            "El detall que assenyalaré és … perquè …"
           ]
         ],
         "Obriu el guió del judici i feu un sol Canva de 10 diapositives per parella. Incloeu les tres figures reals, les dues obres amb detalls marcats i el vers de Joan. Cadascú explica una obra. Assageu 4 minuts i lliureu el Canva a Classroom."
