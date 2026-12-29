@@ -158,3 +158,23 @@ dialog{color:inherit;border:0;padding:0}dialog::backdrop{background:#0d0a07d9}
 [data-ploma="Santa Maria del Fiore"]{aspect-ratio:1024/169;background-size:100% auto;background-position:0% 97.36649597659108%}
 
 @media(forced-colors:none){.mini em[data-ploma],.tira em[data-ploma],.ma[data-ploma]{line-height:0}}
+
+.inicia,.tasques,.ordre,.continua{font:1.12rem/1.5 system-ui,sans-serif;color:#231f19;text-align:left}
+.inicia,.continua,.tasques li a{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 20px;background:#741c1c;color:#fff;padding:15px 20px;text-decoration:none}
+.inicia{width:min(1240px,100% - 56px);margin:12px auto 60px;border-left:10px solid #e6b24a}
+.inicia strong{font-size:1.4rem}.inicia:hover,.continua:hover,.tasques li a:hover{background:#391110}
+.tasques{padding:24px 0 54px}.tasques h1{font-size:clamp(28px,4vw,48px);margin-bottom:20px}
+.tasques ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin:26px 0}
+.tasques li,.ordre{background:#fffcf2;border-top:5px solid #ad7120;padding:20px;box-shadow:0 3px 8px #2c201525}
+.tasques li{display:flex;flex-direction:column;gap:14px}.tasques li a{align-self:start;margin-top:auto;padding:9px 16px}
+.tasques li h2{font-size:1.4rem;line-height:1.25}
+.ordre{margin:0 0 22px;overflow-wrap:anywhere}.ordre p{margin:10px 0 0}.ordre a{color:#75231b;font-weight:bold;text-decoration:underline}
+.ordre b{font-size:.87em;text-transform:uppercase;display:inline-block;background:#e8d6b2;padding:2px 6px;margin-right:5px}
+.ordre p:last-child b{background:#214e4a;color:white}
+.continua{margin:18px 0 40px}.barra{flex-wrap:wrap;gap:6px 20px}
+.arxiu .vista-peca .paperfoto img,.llibre .vista-peca .paperfoto img,.carpeta .vista-peca .paperfoto img[src$=".webp"],.figura .gira img{filter:none;object-fit:contain}
+.vista-peca .paperfoto:has(img[src$=".webp"]){width:min(100%,240px)}
+.vista-peca .paperfoto img[src$=".webp"]{aspect-ratio:3/2}
+.lectura .cos-doc details summary{cursor:pointer;font-weight:bold;color:#6b261b;padding:12px 0}
+.lectura .cos-doc details p{line-height:1.55}.lectura .cos-doc details{font:1.1rem/1.5 system-ui,sans-serif}
+@media(max-width:640px){.inicia{width:calc(100% - 32px)}.ordre{padding:14px}.barra{font-size:16px}.vista-peca .paperfoto:has(img[src$=".webp"]){max-width:100%}}

@@ -30,9 +30,17 @@
     tribunal: () => '<span class="cinta"></span><span class="lacre">Tribunal</span>'
   }
 
+  const ruta = !!CAS.passes
+  const primera = i => '#' + CAS.carpetes[i].id + '/' + CAS.carpetes[i].documents[0].id
+  const tasques = () => `<nav class="torna"><a href="#">← Expedient ${CAS.num}</a></nav><main class="tasques"><h1 id="titol" tabindex="-1">Què he de fer?</h1><p>Treballa amb la parella. Cadascú escriu a la seva llibreta. Copia només els títols i completa les frases. No copiïs les preguntes.</p><ol>${CAS.passes.map(([nom,ordre],i)=>`<li><h2>${i+1}. ${nom}</h2><p>${ordre}</p><a href="${primera(i)}">Obre el pas ${i+1} →</a></li>`).join('')}</ol><p><strong>Per acabar</strong> · Llibreta individual i un sol Canva per parella. Comproveu que hi apareixen tres persones reals, dues obres i una font escrita.</p></main>`
+  function missio(c,d){
+    if (!ruta || !d.feina) return ''
+    let i=CAS.carpetes.indexOf(c)
+    return `<section class="ordre"><a href="#tasques">Pas ${i+1} de 6 · Veure totes les tasques</a><p><b>${['Observa','Llegeix','Busca','Pista','Investiga','Llibreta'][i]}</b> ${d.feina[0]}</p><p><b>${i===5?'Canva':'Llibreta'}</b> ${d.feina[1]}</p></section>`
+  }
   function inici() {
     const fets = CAS.carpetes.reduce((n, c) => n + consultats(c), 0)
-    return `<nav class="torna"><a href="../../"><span aria-hidden="true">←</span> Torna a l’arxiu general</a></nav>
+    return `<nav class="torna"><a href="../../"><span aria-hidden="true">←</span> Torna a l’arxiu general</a></nav>${ruta?`<a class="inicia" href="#tasques"><strong>Comença aquí · Tasques</strong><span>6 passos · Què has de buscar i què has d’escriure →</span></a>`:""}
 <header class="cap"><div class="kraft"><span class="pestanya">Exp. ${CAS.num} · ${CAS.ciutat}</span><div class="full-cap">
 <p class="franja"><span>Arxiu d’Investigacions Històriques</span></p>
 <div class="cos-cap"><div class="esquerra"><span class="paperfoto"><img src="${CAS.foto.src}" alt="${CAS.foto.alt}"><span class="ma"${ploma(CAS.foto.nota)}>${CAS.foto.nota}</span></span></div>
@@ -46,14 +54,15 @@
 ${CAS.credits.length ? `<details><summary>Crèdits de les imatges</summary><ul>${CAS.credits.map(x => `<li>${x}</li>`).join('')}</ul></details>` : ''}</footer>`
   }
 
-  const barra = (c, d) => `<nav class="barra" aria-label="Navegació de l’expedient"><a href="#"><span aria-hidden="true">←</span> Expedient ${CAS.num}</a>${d && c.documents.length > 1 ? `<a href="#${c.id}">Carpeta ${c.num}</a>` : ''}<span class="on">${CAS.titol}</span></nav>`
+  const barra = (c, d) => `<nav class="barra" aria-label="Navegació de l’expedient"><a href="#"><span aria-hidden="true">←</span> Expedient ${CAS.num}</a>${d && c.documents.length > 1 ? `<a href="#${c.id}">Carpeta ${c.num}</a>` : ''}${ruta?`<a href="#tasques">Tasques</a>`:""}<span class="on">${CAS.titol}</span></nav>`
 
   function carpeta(c) {
     return `${barra(c)}<main class="espai ${c.objecte}"><header class="cap-carpeta"><p>Carpeta ${c.num}</p><h1 id="titol" tabindex="-1">${c.titol}</h1></header>
 ${c.avis ? `<p class="avis">${c.avis}</p>` : ''}
-<ul class="taula n${c.documents.length}">${c.documents.map(d => `<li><a class="peca ${d.tipus} ${d.paper || ''}" href="#${c.id}/${d.id}">${miniatura(d)}<span class="nom">${d.codi ? `<b>${d.codi}</b>` : ''}<span>${d.nom}${d.autor ? `<small>${d.autor}</small>` : ''}</span></span>${marca(vistos.has(clau(c, d)))}</a></li>`).join('')}</ul></main>`
+${ruta?`<p class="ordre"><b>Pas ${CAS.carpetes.indexOf(c)+1}</b> ${CAS.passes[CAS.carpetes.indexOf(c)][1]}</p>`:""}<ul class="taula n${c.documents.length}">${c.documents.map(d => `<li><a class="peca ${d.tipus} ${d.paper || ''}" href="#${c.id}/${d.id}">${miniatura(d)}<span class="nom">${d.codi ? `<b>${d.codi}</b>` : ''}<span>${d.nom}${d.autor ? `<small>${d.autor}</small>` : ''}</span></span>${marca(vistos.has(clau(c, d)))}</a></li>`).join('')}</ul></main>`
   }
   function miniatura(d) {
+    if(d.portada) return `<span class="vista-peca"><span class="paperfoto"><img alt="" src="${P}${d.portada}.webp"></span></span>`
     const m = d.retrat || (d.imatges && (d.tipus === 'obra' || d.imatges[0].llest) ? d.imatges[0] : null)
     if (m) return `<span class="vista-peca"><span class="paperfoto">${foto(m, false)}</span></span>`
     return `<span class="vista-peca"><span class="paperet ${d.paper}"></span></span>`
@@ -77,7 +86,7 @@ ${'text' in d ? `<section>${d.text ? text(d.text) : pendent('Informació')}</sec
     const i = c.documents.indexOf(d), ant = c.documents[i - 1], seg = c.documents[i + 1], un = c.documents.length === 1
     const enllac = (x, t, cl) => x ? `<a class="${cl}" href="#${c.id}/${x.id}"><small>${t}</small>${x.codi ? x.codi + '. ' : ''}${x.nom}</a>` : '<span></span>'
     return `${barra(c, d)}<main class="lectura ${c.objecte}${un ? ' sol' : ''}">${un ? '' : `<aside class="index"><h2>Carpeta ${c.num}<span>${c.titol}</span></h2><ul>${c.documents.map(x => `<li><a href="#${c.id}/${x.id}"${x === d ? ' aria-current="page"' : ''}>${x.codi ? `<b>${x.codi}</b>` : ''}<span>${x.nom}</span>${vistos.has(clau(c, x)) ? '<i title="Consultat"><span class="nomes-lector">Consultat</span></i>' : ''}</a></li>`).join('')}</ul></aside>`}
-<div class="columna">${contingut(c, d)}${un ? '' : `<nav class="passa" aria-label="Documents de la carpeta">${enllac(ant, 'Anterior', 'ant')}${enllac(seg, 'Següent', 'seg')}</nav>`}</div></main>`
+<div class="columna">${missio(c,d)}${contingut(c, d)}${un ? '' : `<nav class="passa" aria-label="Documents de la carpeta">${enllac(ant, 'Anterior', 'ant')}${enllac(seg, 'Següent', 'seg')}</nav>`}${ruta&&!seg?`<a class="continua" href="${CAS.carpetes.indexOf(c)<5 ? primera(CAS.carpetes.indexOf(c)+1) : '#tasques'}">${CAS.carpetes.indexOf(c)<5?'Pas '+(CAS.carpetes.indexOf(c)+2)+' · '+CAS.passes[CAS.carpetes.indexOf(c)+1][0]:'Revisa les tasques'} →</a>`:''}</div></main>`
   }
 
   let primer = true
@@ -87,9 +96,9 @@ ${'text' in d ? `<section>${d.text ? text(d.text) : pendent('Informació')}</sec
     const c = CAS.carpetes.find(x => x.id === idC)
     const d = c && (c.documents.find(x => x.id === idD) || (c.documents.length === 1 ? c.documents[0] : null))
     if (d) { vistos.add(clau(c, d)); desa() }
-    app.innerHTML = d ? document_(c, d) : c ? carpeta(c) : inici()
+    app.innerHTML = ruta && idC==='tasques' ? tasques() : d ? document_(c, d) : c ? carpeta(c) : inici()
     actual = d
-    document.title = (d ? (d.codi ? d.codi + '. ' : '') + d.nom + ' · ' : c ? c.titol + ' · ' : '') + `Expedient ${CAS.num} · ${CAS.titol}`
+    document.title = ruta && idC==='tasques' ? 'Tasques · '+CAS.titol : (d ? (d.codi ? d.codi + '. ' : '') + d.nom + ' · ' : c ? c.titol + ' · ' : '') + `Expedient ${CAS.num} · ${CAS.titol}`
     if (!primer) { scrollTo(0, 0); document.getElementById('titol').focus({ preventScroll: true }) }
     primer = false
   }
