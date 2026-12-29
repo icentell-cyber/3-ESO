@@ -650,18 +650,23 @@ const CAS = {
       "documents": [
         {
           "id": "preguntes",
-          "nom": "Preguntes per al judici",
+          "nom": "Guió del judici i preguntes",
           "tipus": "llista",
           "paper": "mecanografiat",
           "numerada": true,
           "elements": [
-            "Quan va morir Matteo? Reconstruïu els fets amb les hores del registre i les dades de l’informe policial.",
-            "Què heu comprovat de cada coartada? Quins detalls continuen sense confirmar?",
-            "Qui va entrar al magatzem després de Matteo? Quines proves permeten identificar aquesta persona?",
-            "Era possible haver acabat la feina facturada el 1438? Justifiqueu-ho amb la cronologia de l’obra i citeu les fonts.",
-            "A qui acuseu, quin motiu tenia i quina prova us permet descartar una altra hipòtesi?"
+            "<strong>Identifiqueu el cas.</strong> Número, títol, noms de la parella, ciutat i any. Resumiu el crim en una frase.",
+            "<strong>Situeu la ciutat.</strong> Situeu Florència el 1438. Expliqueu qui finançava les obres i quin prestigi donaven a la ciutat.",
+            "<strong>Ensenyeu el lloc.</strong> Mostreu Santa Maria del Fiore i distingiu-la del magatzem fictici.",
+            "<strong>Presenteu tres persones reals.</strong> Expliqueu qui eren Brunelleschi, Ghiberti i Alberti i què aporta cadascun a la investigació.",
+            "<strong>Analitzeu l’obra A.</strong> Obra A · Cúpula de Santa Maria del Fiore amb la llanterna. Separeu projecte i construcció. Què es podia veure el 1438? Marqueu la llanterna i contrasteu la cronologia amb la factura.",
+            "<strong>Analitzeu l’obra B.</strong> Obra B · Porta Nord del baptisteri. Compareu-ne els plafons amb els de la Porta del Paradís. Quina porta descriu cada declaració? Assenyaleu la forma dels plafons.",
+            "<strong>Llegiu una font real.</strong> F1 · Pròleg de Della pittura. Què elogia Alberti? Què no certifica? Llegiu-ne un fragment i expliqueu-lo.",
+            "<strong>Poseu a prova una coartada.</strong> Contrasteu una coartada amb les obres. Què heu comprovat? Què queda obert?",
+            "<strong>Defenseu l’acusació.</strong> Quan va morir Matteo? Qui hi va entrar després? Identifiqueu la persona acusada, el mòbil i dues proves numerades. Descarteu una alternativa.",
+            "<strong>Acrediteu les fonts.</strong> Indiqueu autor o institució, títol i enllaç de cada imatge i text. Separeu les fonts reals de les proves inventades. Deixeu-ho en pantalla."
           ],
-          "nota": "Responeu les preguntes a la llibreta i prepareu l’acusació amb Canva."
+          "nota": "Canva de 4 minuts. Dediqueu 3 minuts als punts 1–7 i 1 minut als punts 8–9. Cadascú explica una obra amb títol, autoria, data, lloc, tècnica i un detall marcat. Investigueu les quatre coartades a la llibreta. Lliureu el Canva per Classroom."
         }
       ]
     }
