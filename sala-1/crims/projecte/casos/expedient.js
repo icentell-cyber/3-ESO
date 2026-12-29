@@ -31,6 +31,7 @@
   }
 
   const pas = c => c.fitxa ? 'Pas '+(CAS.carpetes.indexOf(c)+1) : 'Carpeta '+c.num
+  const objectiu = c => c.objectiu ? '<span class="objectiu"><b>Objectiu.</b> '+c.objectiu+'</span>' : ''
   const nomPas = c => (c.fitxa ? pas(c)+'. ' : '') + c.titol
   const taulaFitxa = rows => '<div class="graella"><table>'+rows.map((row,i)=>'<tr>'+row.map(x=>i?'<td>'+x+'</td>':'<th scope="col">'+x+'</th>').join('')+'</tr>').join('')+'</table></div>'
   function quadern(c){
@@ -63,7 +64,7 @@
 <dl>${CAS.fitxa.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}<div class="nomes-lector"><dt>Estat</dt><dd>${CAS.estat}</dd></div></dl></div></div><i class="gota" aria-hidden="true"></i></div></div></header>
 <main><h2 class="nomes-lector">Carpetes de l’expedient</h2><ul class="carpetes">${CAS.carpetes.map(c => {
       const n = consultats(c), t = c.documents.length
-      return `<li><a class="obj ${c.objecte}" href="#${c.id}"><span class="llom" aria-hidden="true">${pas(c)}</span><span class="figura" aria-hidden="true">${OBJECTE[c.objecte](c)}</span><span class="placa"><strong>${nomPas(c)}</strong><span class="compta${n === t ? ' tot' : ''}">${n} de ${t} ${t === 1 ? 'document consultat' : 'consultats'}</span></span></a></li>`
+      return `<li><a class="obj ${c.objecte}" href="#${c.id}"><span class="llom" aria-hidden="true">${pas(c)}</span><span class="figura" aria-hidden="true">${OBJECTE[c.objecte](c)}</span><span class="placa"><strong>${nomPas(c)}</strong>${objectiu(c)}<span class="compta${n === t ? ' tot' : ''}">${n} de ${t} ${t === 1 ? 'document consultat' : 'consultats'}</span></span></a></li>`
     }).join('')}</ul></main>
 <footer><p>Heu consultat <strong>${fets} de ${total}</strong> documents. Les marques es desen només en aquest navegador.</p><button type="button" id="reinicia"${fets ? '' : ' disabled'}>Reinicia les marques</button>
 ${CAS.credits.length ? `<details><summary>Crèdits de les imatges</summary><ul>${CAS.credits.map(x => `<li>${x}</li>`).join('')}</ul></details>` : ''}</footer>`
@@ -72,7 +73,7 @@ ${CAS.credits.length ? `<details><summary>Crèdits de les imatges</summary><ul>$
   const barra = (c, d) => `<nav class="barra" aria-label="Navegació de l’expedient"><a href="#"><span aria-hidden="true">←</span> Expedient ${CAS.num}</a>${d && (c.fitxa || c.documents.length > 1) ? `<a href="#${c.id}">${pas(c)}</a>` : ''}${c.fitxa?`<a href="#${c.id}/fitxa">Tasques del ${pas(c)}</a>`:""}<span class="on">${CAS.titol}</span></nav>`
 
   function carpeta(c) {
-    return `${barra(c)}<main class="espai ${c.objecte}"><header class="cap-carpeta"><h1 id="titol" tabindex="-1">${nomPas(c)}</h1></header>
+    return `${barra(c)}<main class="espai ${c.objecte}"><header class="cap-carpeta"><h1 id="titol" tabindex="-1">${nomPas(c)}</h1>${objectiu(c)}</header>
 
 <ul class="taula n${c.documents.length}">${c.documents.map(d => `<li><a class="peca ${d.tipus} ${d.paper || ''}" href="#${c.id}/${d.id}">${miniatura(d)}<span class="nom">${d.codi ? `<b>${d.codi}</b>` : ''}<span>${d.nom}${d.autor ? `<small>${d.autor}</small>` : ''}</span></span>${marca(vistos.has(clau(c, d)))}</a></li>`).join('')}</ul>${quadern(c)}</main>`
   }

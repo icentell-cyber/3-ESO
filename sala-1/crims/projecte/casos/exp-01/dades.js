@@ -158,7 +158,8 @@ const CAS = {
             "Ho penso perquè …"
           ]
         ]
-      ]
+      ],
+      "objectiu": "Entendre què ha passat."
     },
     {
       "id": "sospitosos",
@@ -403,7 +404,8 @@ const CAS = {
             "De moment sospito de … perquè …"
           ]
         ]
-      ]
+      ],
+      "objectiu": "Saber quin motiu tenia cadascú i on diu que era."
     },
     {
       "id": "testimonis",
@@ -551,7 +553,8 @@ const CAS = {
             "Una diferència és …"
           ]
         ]
-      ]
+      ],
+      "objectiu": "Descobrir qui ens pot ajudar a comprovar cada coartada."
     },
     {
       "id": "proves",
@@ -707,7 +710,8 @@ const CAS = {
             "Això em fa pensar que …"
           ]
         ]
-      ]
+      ],
+      "objectiu": "Relacionar les proves per saber qui va entrar al magatzem."
     },
     {
       "id": "arxiu",
@@ -875,7 +879,8 @@ const CAS = {
             "Font consultada → …"
           ]
         ]
-      ]
+      ],
+      "objectiu": "Comprovar les coartades amb l’art de la Florència de 1438."
     },
     {
       "id": "acusacio",
@@ -932,7 +937,8 @@ const CAS = {
           ]
         ],
         "Obriu el guió del judici i feu un sol Canva de 10 diapositives per parella. Incloeu les tres persones reals, les dues obres amb detalls marcats i una frase d’Alberti. Cadascú explica una obra. Assageu 4 minuts i lliureu el Canva a Classroom."
-      ]
+      ],
+      "objectiu": "Defensar l’acusació amb proves i explicar què hem après del Renaixement."
     }
   ],
   "credits": [

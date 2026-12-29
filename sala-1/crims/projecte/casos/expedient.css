@@ -217,3 +217,8 @@ dialog{color:inherit;border:0;padding:0}dialog::backdrop{background:#0d0a07d9}
 
 .ref-camp span{font-size:19px;line-height:1.04;top:-20px;transform:rotate(-5deg);text-align:center}
 @media(max-width:520px){.ref-camp span{position:static;display:block;width:fit-content;margin:14px 0 0 auto;font-size:17px;padding:6px 10px 3px}.ref-camp{padding-bottom:8px}}
+
+.placa .objectiu,.cap-carpeta .objectiu{display:block;color:var(--tinta);font:400 17px/1.28 Informe,'Courier New',monospace;margin:8px 0}
+.objectiu b{color:var(--vermell)}
+.cap-carpeta .objectiu{font-size:clamp(18px,2vw,22px);margin:12px 0 0}
+.placa .objectiu+.compta{border-top:1px dotted var(--ratlla);padding-top:6px;font-size:15px}
