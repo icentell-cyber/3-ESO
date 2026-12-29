@@ -47,5 +47,6 @@ Els conceptes dominats, les llistes marcades i les preguntes fallades es guarden
 
 ## Imatges
 
+- Els quadres dels temes són a `imatges/` i surten de les presentacions de la sala. L'autor i el museu de cada obra són a `sala.js`. Per canviar-ne un, posa la imatge nova a la carpeta i canvia `imatge`, `obra` i `peu`.
 - *Sant Jeroni al seu estudi*, Antonello da Messina, cap a 1475, National Gallery, Londres. Domini públic. És la mateixa imatge de la presentació de l'humanisme.
 - Els set objectes i la textura de noguera s'han dibuixat expressament per al taller.

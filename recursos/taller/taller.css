@@ -56,15 +56,27 @@
 .tl-etiqueta small{font-size:15px;color:#2f4a3f;font-weight:500;margin-top:auto;padding-top:6px}
 .es-buit .tl-etiqueta small{font-weight:400;color:#5f4a3c}
 
-.tl-calaixos{margin-top:26px;padding-top:20px;border-top:2px solid #2d1c13;box-shadow:inset 0 1px 0 #ffffff24}
-.tl-calaixos h2{font-size:clamp(24px,2.3vw,30px);color:#fbf5e6}
-.tl-calaixos>div{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin-top:12px}
-.tl-calaixos h3{font:500 17px/1.4 TallerSans,Arial,sans-serif;color:var(--llauto-clar);margin-bottom:8px}
-.tl-calaixos ul{display:grid;gap:8px}
-.tl-calaixos a{position:relative;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px;padding:9px 16px 9px 58px;text-decoration:none;background:#0002;box-shadow:inset 0 0 0 2px #2d1c13,inset 0 3px 0 #ffffff1f;border-radius:2px;transition:background .15s}
-.tl-calaixos a::before{content:"";position:absolute;left:20px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3e2b4,#B3985B 45%,#6b5327);box-shadow:0 2px 3px #000a}
-.tl-calaixos a:hover{background:#ffffff1c}.tl-calaixos span{font-weight:500;line-height:1.25}
-.tl-calaixos small{font-size:15px;color:var(--ivori);white-space:nowrap}
+/* Els temes: llibres enquadernats, de cara, en una lleixa per a cada bloc */
+.tl-calaixos{margin:26px -22px -22px;padding:24px 22px 22px;border-top:2px solid #2d1c13;box-shadow:inset 0 1px 0 #ffffff24}
+.tl-calaixos h2{font-size:clamp(25px,2.7vw,36px);color:#fbf5e6;text-align:center;margin-bottom:20px}
+.tl-calaixos>div{display:grid;grid-template-columns:4fr 3fr;gap:22px}
+.tl-lleixa{display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 30%,#3a5a4c,#1f342b 62%,#14221c);box-shadow:inset 0 16px 22px -6px #000b,inset 12px 0 16px -8px #0009,inset -12px 0 16px -8px #0009,0 0 0 2px #2d1c13}
+.tl-lleixa h3{order:2;align-self:stretch;padding:11px 16px 12px;text-align:center;font-size:21px;color:var(--tinta);background:linear-gradient(100deg,#a88a4c,#ecd9a6 32%,#cfb273 60%,#a88a4c);box-shadow:0 -5px 0 #6d4a34,0 -7px 0 #2d1c13,inset 0 1px 0 #fff8,inset 0 -1px 0 #0004}
+.tl-lleixa ul{flex:1;display:grid;grid-template-columns:repeat(var(--llibres),minmax(0,1fr));gap:12px;padding:24px 16px 7px 12px}
+.tl-lleixa li{display:flex}
+.tl-llibre{--pell:#74303e;position:relative;display:flex;flex-direction:column;align-items:center;width:100%;padding:24px 14px 20px 26px;text-align:center;text-decoration:none;color:#fbf0d6;border-radius:3px 6px 6px 3px;
+  background:linear-gradient(90deg,#0007,#fff2 4px,#0000 9px,#0006 12px,#fff1 15px,#0000 22px),radial-gradient(ellipse at 60% 25%,#ffffff24,#0000 60%),url(imatges/pell.webp),var(--pell);background-blend-mode:normal,normal,soft-light,normal;
+  box-shadow:4px 0 0 -1px #e9dfc8,5px 0 0 -1px #a8926a,7px 0 0 -1px #e9dfc8,8px 1px 0 -1px #3b1820,12px 8px 14px #000a;transition:transform .25s ease,box-shadow .25s ease;transform-origin:50% 100%}
+.tl-llibre::before{content:"";position:absolute;inset:5px 4px 5px 16px;border:26px solid;border-image:url(imatges/filet.svg) 60/26px stretch;pointer-events:none}
+.tl-pell-1 li:nth-child(even) .tl-llibre{--pell:#5f2834}.tl-pell-2 .tl-llibre{--pell:#2f5b63}.tl-pell-2 li:nth-child(even) .tl-llibre{--pell:#274d55}.tl-pell-3 .tl-llibre{--pell:#6d4c33}
+.tl-llibre img{position:relative;display:block;width:calc(100% - 14px);max-width:170px;aspect-ratio:13/16;object-fit:cover;border:3px solid #d9bb74;outline:1px solid #2b1c14;box-shadow:0 0 0 5px #0004,inset 0 0 8px #000,0 3px 8px #0009}
+.tl-llibre span{position:relative;flex:1;display:flex;align-items:center;margin:14px 0 8px;font:600 16.5px/1.22 var(--titol);text-wrap:balance;text-shadow:0 1px 2px #000a}
+.tl-llibre small{position:relative;font-size:15px;line-height:1.35;color:#f4e4ba}
+.tl-llibre:hover{transform:translateY(-6px) scale(1.035);z-index:1}
+.tl-quadre{flex:none;display:flex;align-items:flex-end;gap:16px}
+.tl-quadre img{display:block;width:138px;aspect-ratio:13/16;object-fit:cover;border:8px solid var(--noguera);outline:2px solid var(--llauto);outline-offset:-10px;box-shadow:0 0 0 1px #17100b,0 10px 18px -6px #000a}
+.tl-quadre figcaption{width:150px;font-size:15px;line-height:1.35}.tl-quadre i{display:block;font:italic 500 17px/1.25 var(--titol)}
+.tl-cap-seccio>div:has(.tl-quadre)>div{order:-1;flex:1}
 
 /* ---------- Interior ---------- */
 .tl-cap-seccio>div{display:flex;align-items:center;gap:clamp(18px,3vw,40px);width:100%;max-width:calc(var(--ample) + 2*var(--marge));margin:0 auto;padding:6px var(--marge) 30px}
@@ -187,6 +199,7 @@
   .tl-ninxols li,.tl-ninxols li:nth-child(n+5){grid-column:span 6}.tl-ninxols li:last-child{grid-column:1/-1}
   .tl-ninxol img{height:170px}.tl-obra figcaption{display:none}
 }
+@media(max-width:1060px){.tl-calaixos>div{grid-template-columns:1fr}.tl-lleixa ul{justify-content:center;grid-template-columns:repeat(var(--llibres),minmax(0,190px))}.tl-llibre span{font-size:18px}}
 @media(max-width:680px){
   .tl-portada{grid-template-columns:minmax(0,1fr) 112px;gap:14px;align-items:start;padding-bottom:26px}.tl-portada>div{display:contents}
   .tl-portada h1{grid-area:1/1;font-size:clamp(38px,11.5vw,56px)}.tl-subtitol{grid-area:2/1;margin:0!important}.tl-entrada{grid-area:3/1/4/3;margin:4px 0 0!important}
@@ -194,7 +207,8 @@
   .tl-moble{width:100%;padding:16px 14px 26px;margin-bottom:0;border-radius:0}.tl-moble::before{margin:-16px -14px 16px}
   .tl-ninxols{gap:12px}.tl-ninxols li:nth-child(n){grid-column:1/-1}
   .tl-ninxols a{flex-direction:row}.tl-ninxol{flex:none;width:118px;padding:10px 6px 4px;align-items:center}.tl-ninxols .tl-ninxol img{height:auto;width:104px}.tl-etiqueta{margin:0 0 0 2px}
-  .tl-calaixos>div{grid-template-columns:1fr}
+  .tl-calaixos{margin:16px -14px -26px;padding:22px 14px 26px}.tl-lleixa ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;padding:18px 16px 9px 12px}.tl-lleixa li:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 8px);justify-self:center}.tl-llibre{padding:22px 12px 18px 24px}.tl-llibre span{font-size:17px;margin-inline:0}
+  .tl-quadre figcaption{display:none}.tl-quadre img{width:92px;border-width:5px;outline-offset:-7px}
   .tl-cap-seccio>div{align-items:flex-start;padding-bottom:22px}.tl-cap-seccio .tl-ninxol{width:auto;padding:6px 6px 2px;border-width:6px}.tl-cap-seccio .tl-ninxol img{height:62px}
   .tl-buit{grid-template-columns:1fr}.tl-prestatge{min-height:130px}
   .tl-camp{flex:1 1 100%}.tl-altres ul{grid-template-columns:1fr 1fr}.tl-glossari section{grid-template-columns:46px minmax(0,1fr)}.tl-lletra{font-size:38px}

@@ -374,8 +374,9 @@ function portada() {
       h('nav', { 'aria-label': 'Apartats del taller' }, h('ul', { class: 'tl-ninxols' }, SECCIONS.map(x => { const n = elements(x.id)
         return h('li', {}, h('a', { href: '#' + x.id, class: n.length ? null : 'es-buit' }, h('span', { class: 'tl-ninxol' }, imatge(x)),
           h('span', { class: 'tl-etiqueta' }, h('b', {}, h('i', {}, num(x)), ' ', x.nom), h('span', {}, x.necessitat), h('small', {}, etiquetaCompte(n)), x.obligatori && h('em', {}, 'Obligatori'))) ) }))),
-      h('nav', { class: 'tl-calaixos', 'aria-labelledby': 'tl-temes' }, h('h2', { id: 'tl-temes' }, 'O busca per tema'),
-        h('div', {}, s.blocs.map(b => h('section', {}, h('h3', {}, b.nom), h('ul', {}, b.temes.map(t => h('li', {}, h('a', { href: '#tema/' + t.id }, h('span', {}, t.nom), h('small', {}, etiquetaCompte(tots().filter(x => deTema(x, t.id))))))))))))) ]
+      h('nav', { class: 'tl-calaixos', 'aria-labelledby': 'tl-temes' }, h('h2', { id: 'tl-temes' }, 'O busca per tema i escull què vols repassar'),
+        h('div', {}, s.blocs.map((b, i) => h('section', { class: 'tl-lleixa tl-pell-' + (i % 3 + 1), style: '--llibres:' + b.temes.length }, h('h3', {}, b.nom), h('ul', {}, b.temes.map(t => h('li', {}, h('a', { class: 'tl-llibre', href: '#tema/' + t.id },
+          t.imatge && h('img', { src: t.imatge, alt: '', loading: 'lazy' }), h('span', {}, t.nom), h('small', {}, etiquetaCompte(tots().filter(x => deTema(x, t.id))))))))))))) ]
 }
 const tots = () => SECCIONS.flatMap(s => elements(s.id))
 
@@ -401,7 +402,9 @@ function paginaTema(id) {
     ? h('div', { class: 'tl-buit' }, h('div', { class: 'tl-prestatge', 'aria-hidden': 'true' }, h('span')), h('div', {}, h('h2', {}, 'Encara no hi ha res d’aquest tema'), h('p', {}, 'La professora hi anirà posant els materials durant el curs. Mentrestant, pots mirar un altre tema.'),
         h('div', { class: 'tl-accions' }, [...temes.values()].filter(t => tots().some(x => deTema(x, t.id))).map(t => h('a', { class: 'tl-boto', href: '#tema/' + t.id }, t.nom)))))
     : [(c > 0 || d > 0) && h('div', { class: 'tl-dreceres' }, c > 0 && drecera('diccionari', compta(c, 'concepte', 'conceptes')), d > 0 && drecera('sos', compta(d, 'dubte resolt', 'dubtes resolts'))), h('div', { class: 'tl-fitxes' }, r.map(x => fitxa(x, true)))]
-  return interior(null, nomTema(id), 'Tot el que hi ha al taller sobre aquest tema.', cos)
+  const t = temes.get(id), pag = interior(null, t.nom, 'Tot el que hi ha al taller sobre aquest tema.', cos)
+  if (t.imatge) pag[0].firstChild.prepend(h('figure', { class: 'tl-quadre' }, h('img', { src: t.imatge, alt: '' }), h('figcaption', {}, h('i', {}, t.obra), ' ', t.peu)))
+  return pag
 }
 
 function peu() {
