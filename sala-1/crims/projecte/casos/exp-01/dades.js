@@ -107,16 +107,10 @@ const CAS = {
         {
           "id": "elements",
           "nom": "Anotacions de l’inspector",
-          "tipus": "llista",
+          "tipus": "document",
           "paper": "inspector",
-          "elements": [
-            "Què va veure el vigilant?",
-            "Què va suposar sense comprovar-ho?",
-            "Què et fa dubtar que busquessin diners?"
-          ],
           "portada": "elements",
-          "numerada": true,
-          "nota": "No copiïs les preguntes. Escriu només les tres respostes breus a l’apartat 03."
+          "text": "<p class=\"dia\">Florència, 17 d’octubre de 1438</p><p>Al costat de la mà de Matteo he trobat <u>un tros de rebut</u>. Em falta l’altra part.</p><p>Els diners encara eren a terra. En canvi, el llibre dels pagaments no era al seu lloc.</p><p>He tornat a parlar amb el vigilant. L’última persona que va sortir duia un paquet embolicat amb roba. Quan havia entrat, anava amb les mans buides.</p><p class=\"marge\"><s>El magatzem va quedar buit.</s><br>Rectifico. El vigilant ho va donar per fet. No m’ha dit que ho comprovés.</p>"
         }
       ],
       "fitxa": [
@@ -158,20 +152,10 @@ const CAS = {
             ]
           ],
           [
-            "Analitzo les pistes",
-            "Torna a l’informe i mira la taula del 02. Escriu només el número i les paraules que falten. No copiïs les frases.",
-            "1. El vigilant va veure …",
-            "2. Va suposar que …",
-            "3. Dubto que busquessin diners perquè …"
-          ],
-          [
             "Formulo la meva primera hipòtesi",
-            "Una hipòtesi és una possible explicació. Copia i completa les cinc frases amb les pistes del 03. Encara no cal acusar ningú. Guarda aquesta primera versió per al judici.",
-            "Crec que Matteo va ser assassinat perquè …",
-            "Penso que l’assassí buscava … perquè …",
-            "El paquet que va veure el vigilant podria contenir …",
-            "La pista que considero més important és … perquè …",
-            "Per poder resoldre el crim encara necessito descobrir …"
+            "Llegeix les «Anotacions de l’inspector» sense copiar-les. Tria una pista i completa les dues frases. Encara no cal acusar ningú. Guarda la teva explicació per al judici.",
+            "Crec que …",
+            "Ho penso perquè …"
           ]
         ]
       ]
@@ -935,7 +919,7 @@ const CAS = {
           ],
           [
             "Reviso la meva primera hipòtesi",
-            "Rellegeix el pas 1, apartat 04. Compara’l amb la teva acusació sense esborrar la primera versió.",
+            "Rellegeix el pas 1, apartat 03. Compara’l amb la teva acusació sense esborrar la primera versió.",
             "Al principi pensava que …",
             "Ara mantinc o canvio la meva explicació perquè la prova P… mostra que …"
           ],
