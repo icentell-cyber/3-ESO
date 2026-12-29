@@ -1,3 +1,9 @@
+/* EXPEDIENT 01 — MORT SOTA LA CÚPULA
+   Imatges pendents: deseu el fitxer a exp-01/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
+   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   ATENCIÓ: aquest fitxer és públic. */
+const IMATGES_LLESTES = []
+
 const CAS = {
   "num": "01",
   "titol": "Mort sota la cúpula",
@@ -118,7 +124,7 @@ const CAS = {
         [
           [
             "Identifico el cas",
-            "Llegeix l’informe i la fitxa de la víctima.",
+            "Llegeix l’informe i la fitxa de la víctima. Si falta alguna dada, escriu «pendent de confirmar».",
             "Ciutat i data de la troballa → …",
             "Lloc exacte → …",
             "Nom i edat de la víctima → …",
@@ -191,6 +197,14 @@ const CAS = {
             [
               "Relació amb la víctima",
               "Esposa"
+            ],
+            [
+              "Possible mòbil",
+              "La doble vida de Matteo"
+            ],
+            [
+              "Coartada",
+              "<span class=\"coartada\">A l’església de Santa Maria Novella, amb la dona del rebut</span>"
             ]
           ],
           "interrogatori": [
@@ -210,6 +224,12 @@ const CAS = {
               "pregunta": "Què vas dir al vigilant sobre aquella dona?",
               "resposta": [
                 "Li vaig dir que no la coneixia. Em feia vergonya que la gent ho sabés."
+              ]
+            },
+            {
+              "pregunta": "Com podem comprovar el que dius?",
+              "resposta": [
+                "Mireu la pintura que teníem al davant. Fa temps vaig sentir l’explicació d’un home que es deia Alberti. Deia per què una paret plana pot semblar una capella."
               ]
             }
           ]
@@ -238,6 +258,14 @@ const CAS = {
             [
               "Relació amb la víctima",
               "Germà i mercader de marbre"
+            ],
+            [
+              "Possible mòbil",
+              "Els diners de l’herència"
+            ],
+            [
+              "Coartada",
+              "<span class=\"coartada\">Al baptisteri, amb un client. No diu a quina hora</span>"
             ]
           ],
           "interrogatori": [
@@ -257,6 +285,12 @@ const CAS = {
               "pregunta": "Què obria la clau que vas agafar a Matteo?",
               "resposta": [
                 "L’armari de casa seva. Hi buscava el testament, el paper que diu qui rep l’herència."
+              ]
+            },
+            {
+              "pregunta": "Com podem comprovar el que dius?",
+              "resposta": [
+                "Pregunteu al mestre Ghiberti quines portes ja podíem ensenyar als clients."
               ]
             }
           ]
@@ -285,6 +319,14 @@ const CAS = {
             [
               "Relació amb la víctima",
               "Feia obres i enviava factures a Matteo"
+            ],
+            [
+              "Possible mòbil",
+              "La revisió d’una factura seva"
+            ],
+            [
+              "Coartada",
+              "<span class=\"coartada\">A dalt de la cúpula. Diu que no va entrar al magatzem</span>"
             ]
           ],
           "interrogatori": [
@@ -304,6 +346,12 @@ const CAS = {
               "pregunta": "Vas sortir del magatzem amb un paquet?",
               "resposta": [
                 "No. Si algú diu que em va veure, em confon amb una altra persona."
+              ]
+            },
+            {
+              "pregunta": "Com podem comprovar el que dius?",
+              "resposta": [
+                "El mestre Brunelleschi sap en quin punt eren les obres. Pregunteu-li per la llanterna."
               ]
             }
           ]
@@ -332,6 +380,14 @@ const CAS = {
             [
               "Relació amb la víctima",
               "Aprenent acomiadat"
+            ],
+            [
+              "Possible mòbil",
+              "La pèrdua de la feina"
+            ],
+            [
+              "Coartada",
+              "<span class=\"coartada\">En un altre taller, on feien unes portes noves</span>"
             ]
           ],
           "interrogatori": [
@@ -352,21 +408,27 @@ const CAS = {
               "resposta": [
                 "No tenia permís del meu antic mestre per treballar allà. Necessitava diners."
               ]
+            },
+            {
+              "pregunta": "Com podem comprovar el que dius?",
+              "resposta": [
+                "Pregunteu al mestre Ghiberti. El taller preparava unes altres portes. Encara hi treballàvem."
+              ]
             }
           ]
         }
       ],
-      "avis": "Una coartada és el que explica una persona per demostrar que era en un altre lloc. Cal comprovar-la.",
+      "avis": "Una coartada és el que explica una persona per demostrar que era en un altre lloc a l’hora del crim. Per exemple, «Aquella tarda era al mercat amb la meva cosina». Sempre s’ha de comprovar.",
       "fitxa": [
         "Interrogatori dels sospitosos",
         [
           [
             "Comparo les declaracions",
-            "Obre els quatre retrats i clica les tres preguntes de cada persona. Copia la taula una vegada. Deixa espai per afegir pistes més endavant.",
+            "Obre els quatre retrats. Clica les quatre preguntes. Busca què va passar, on era i com es pot comprovar. El mòbil és el motiu. Deixa espai per afegir-hi pistes.",
             [
               [
                 "Nom",
-                "Quin problema tenia amb Matteo?",
+                "Quin problema tenia amb la víctima?",
                 "On diu que era?",
                 "Quin detall puc comprovar?"
               ],
@@ -395,24 +457,17 @@ const CAS = {
                 "…"
               ]
             ]
-          ],
-          [
-            "Trio una coartada per comprovar",
-            "Una coartada és l’explicació que dona algú per demostrar que era en un altre lloc.",
-            "Vull comprovar què diu …",
-            "Per fer-ho, buscaré …",
-            "De moment sospito de … perquè …"
           ]
         ]
       ],
-      "objectiu": "Saber quin motiu tenia cadascú i on diu que era."
+      "objectiu": "Descobrir quin motiu tenia cadascú i on diu que era."
     },
     {
       "id": "testimonis",
       "num": "03",
       "titol": "Els testimonis històrics",
       "objecte": "retrats",
-      "avis": "Aquestes persones van existir. Hem inventat les respostes per ajudar-te a investigar. No van veure el crim.",
+      "avis": "Aquesta persona va existir. L’entrevista és una recreació amb finalitat educativa. No va veure el crim.",
       "documents": [
         {
           "id": "brunelleschi",
@@ -430,27 +485,42 @@ const CAS = {
             [
               "Nom",
               "Filippo Brunelleschi"
+            ],
+            [
+              "Ens hi envia…",
+              "Giuliano Ferri <span class=\"cita\">«El mestre Brunelleschi sap en quin punt eren les obres.»</span>"
+            ],
+            [
+              "Volem comprovar…",
+              "Si els blocs de la llanterna podien estar col·locats el 1438"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Com podem veure la cúpula per dins?",
+              "pregunta": "Com vas construir la cúpula?",
               "resposta": [
-                "Busqueu un dibuix que la mostri tallada per la meitat. Compteu les capes."
+                "La vaig fer amb dues capes, una dins de l’altra. No vaig posar una gran estructura de fusta a sota per aguantar-la. Molta gent creia que cauria."
               ]
             },
             {
               "pregunta": "Què és la llanterna?",
               "resposta": [
-                "És la construcció petita que corona la cúpula. Mireu la foto de la part de dalt."
+                "És la torre petita de marbre blanc que corona la cúpula. El seu pes ajuda a aguantar l’estructura. No és el mateix parlar de la cúpula que parlar de la llanterna."
               ]
             },
             {
-              "pregunta": "Una foto d’avui ens diu què hi havia el 1438?",
+              "pregunta": "Si un projecte està aprovat, l’obra ja està feta?",
               "resposta": [
-                "Cal comprovar les dates. Una cosa és dibuixar un projecte i una altra és construir-lo."
+                "No. Primer es presenta un model i els responsables l’aproven. Després cal portar el marbre, pujar-lo i col·locar-lo. Compareu l’any de l’aprovació amb l’any de la primera pedra."
               ]
             }
+          ],
+          "text": [
+            "És l’arquitecte que va dirigir la construcció de la cúpula de Florència. Coneix de primera mà els plans i les obres. No pot dir qui va pujar a la cúpula la tarda del crim."
+          ],
+          "recerca": [
+            "<a class=\"enllac-intern\" href=\"#arxiu/cupula\">Obre F2 i busca els dos anys de la llanterna →</a>",
+            "<a class=\"enllac-intern\" href=\"#sospitosos/giuliano-ferri\">Torna a la declaració de Giuliano →</a>"
           ]
         },
         {
@@ -469,27 +539,44 @@ const CAS = {
             [
               "Nom",
               "Lorenzo Ghiberti"
+            ],
+            [
+              "Ens hi envia…",
+              "Lorenzo Bellandi <span class=\"cita\">«Pregunteu al mestre Ghiberti quines portes ja podíem ensenyar als clients.»</span><br>Tommaso Ricci <span class=\"cita\">«El taller preparava unes altres portes. Encara hi treballàvem.»</span>"
+            ],
+            [
+              "Volem comprovar…",
+              "Quines portes descriu cadascú i si estaven acabades el 1438"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Com podem distingir les dues portes?",
+              "pregunta": "Quantes portes has fet per al baptisteri?",
               "resposta": [
-                "Mireu la forma dels requadres de bronze. Compteu-los."
+                "Dues, amb l’ajuda del meu taller. L’any 1438 una ja és al seu lloc, a la vista de tothom. L’altra encara és al taller i hi falta feina."
               ]
             },
             {
-              "pregunta": "Quines històries expliquen?",
+              "pregunta": "Com les podem distingir?",
               "resposta": [
-                "Unes mostren la vida de Jesús. Les altres expliquen històries de l’Antic Testament."
+                "Mireu els requadres de bronze. En una porta n’hi ha vint-i-vuit i tenen forma de flor de quatre pètals. A l’altra n’hi ha deu, grans i quadrats. Les figures surten del fons i això s’anomena relleu."
               ]
             },
             {
-              "pregunta": "Es pot veure una porta abans que estigui acabada?",
+              "pregunta": "Pots dir-nos qui va veure les portes la tarda del 16?",
               "resposta": [
-                "Penseu on treballen els artistes abans de portar una porta al baptisteri."
+                "No. Per la plaça passa molta gent i al taller tampoc no apunto qui entra. Us puc explicar quines escenes hi ha a cada porta. Que algú les descrigui bé no vol dir que hi fos aquella tarda."
               ]
             }
+          ],
+          "text": [
+            "És escultor i orfebre. Un orfebre treballa els metalls preciosos. Dirigeix un taller que fa portes de bronze per al baptisteri. El baptisteri és l’edifici on es bategen els cristians, davant de la catedral."
+          ],
+          "recerca": [
+            "<a class=\"enllac-intern\" href=\"#arxiu/portes\">Obre F3 i comprova les portes de Lorenzo →</a>",
+            "<a class=\"enllac-intern\" href=\"#arxiu/portes-taller\">Obre F3 i comprova les portes de Tommaso →</a>",
+            "<a class=\"enllac-intern\" href=\"#sospitosos/lorenzo-bellandi\">Torna a la declaració de Lorenzo →</a>",
+            "<a class=\"enllac-intern\" href=\"#sospitosos/tommaso-ricci\">Torna a la declaració de Tommaso →</a>"
           ]
         },
         {
@@ -508,27 +595,42 @@ const CAS = {
             [
               "Nom",
               "Leon Battista Alberti"
+            ],
+            [
+              "Ens hi envia…",
+              "Beatrice Neri <span class=\"cita\">«Fa temps vaig sentir l’explicació d’un home que es deia Alberti. Deia per què una paret plana pot semblar una capella.»</span>"
+            ],
+            [
+              "Volem comprovar…",
+              "Si la pintura que descriu Beatrice existeix i com és"
             ]
           ],
           "interrogatori": [
             {
-              "pregunta": "Per què escrius sobre altres artistes?",
+              "pregunta": "Com pot semblar fonda una paret plana?",
               "resposta": [
-                "Vull comparar els artistes del meu temps amb els de Grècia i Roma."
+                "Amb la perspectiva. És una manera de dibuixar que fa veure profunditat on no n’hi ha. Les línies que s’allunyen s’acosten fins que es troben en un punt."
               ]
             },
             {
-              "pregunta": "Com pot una paret plana semblar una capella?",
+              "pregunta": "On ho podem veure a la pintura de Beatrice?",
               "resposta": [
-                "Mireu les línies del sostre pintat. Seguiu-les amb el dit. Sembla que es trobin al fons."
+                "Mireu el sostre pintat, que té forma de volta. Seguiu les línies amb el dit. Després baixeu la mirada fins a la part de sota i compareu-la amb el que ha dit Beatrice."
               ]
             },
             {
-              "pregunta": "Dir que una obra és magnífica vol dir que està acabada?",
+              "pregunta": "La vas pintar tu?",
               "resposta": [
-                "Busqueu les meves paraules. Dic que és gran. Dic també quan van acabar cada part?"
+                "No. La va pintar Masaccio, un pintor que admiro. L’anomeno al començament del meu llibre, al costat de Brunelleschi i Ghiberti. Jo explico com es crea aquest efecte, però no sé qui va seure davant del fresc el dia 16."
               ]
             }
+          ],
+          "text": [
+            "És escriptor i humanista. Els humanistes estudiaven els textos de Grècia i Roma. Va escriure «Della pittura», un llibre sobre com es pinta. No consta que fos a Florència el dia del crim. Les respostes parteixen de les idees del seu llibre."
+          ],
+          "recerca": [
+            "<a class=\"enllac-intern\" href=\"#arxiu/trinitat\">Obre F4 i busca els detalls que diu Beatrice →</a>",
+            "<a class=\"enllac-intern\" href=\"#sospitosos/beatrice-neri\">Torna a la declaració de Beatrice →</a>"
           ]
         }
       ],
@@ -537,24 +639,17 @@ const CAS = {
         [
           [
             "Investigo tres persones reals",
-            "Copia aquest model tres vegades. Fes una fitxa per a Brunelleschi, una per a Ghiberti i una per a Alberti. Consulta els apunts i les fonts del pas 5.",
+            "Obre els tres retrats i consulta els apunts. Busca a les fonts l’època de cadascú. Fes una fitxa curta per persona.",
             "Nom i època → …",
-            "Ofici → …",
-            "Una obra o un text seu → …",
+            "Ofici o funció → …",
+            "Obra o text → …",
             "Va aportar …",
             "M’ajuda a entendre …",
             "Ho he trobat a …"
-          ],
-          [
-            "Relaciono les seves idees",
-            "Compara dues de les tres fitxes. Les entrevistes del joc són inventades.",
-            "He triat … i …",
-            "Tenen en comú …",
-            "Una diferència és …"
           ]
         ]
       ],
-      "objectiu": "Descobrir qui ens pot ajudar a comprovar cada coartada."
+      "objectiu": "Saber qui ens pot ajudar a comprovar les declaracions."
     },
     {
       "id": "proves",
@@ -668,7 +763,7 @@ const CAS = {
               "llest": true
             }
           ],
-          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>16 d’octubre</p><p>17.30 · Matteo entra sol.</p><p>17.40 em demana llum.</p><p>17.45 entra el titular del compàs de dues ratlles. Li reconec la cara i comprovo el segell.</p><p>18.05 surt amb un paquet.</p><p>18.10 tanco. No ha passat ningú més. Conservo l’única clau fins a l’obertura de l’endemà.</p></details>"
+          "text": "<details class=\"transcripcio-prova\"><summary>Si et costa llegir la imatge, obre el text</summary><p>16 d’octubre</p><p>17.30 · Matteo entra sol.</p><p>17.40 em demana llum.</p><p>17.45 entra el titular del compàs de dues ratlles. Li reconec la cara i comprovo el segell.</p><p>18.05 surt amb un paquet.</p><p>18.10 tanco. No ha passat ningú més. Conservo l’única clau fins a l’obertura de l’endemà.</p></details><p class=\"mateixa-peca\">Aquest registre surt al pas 1 i al pas 4. És la mateixa peça.</p>"
         },
         {
           "id": "p7",
@@ -690,28 +785,35 @@ const CAS = {
         }
       ],
       "fitxa": [
-        "Anàlisi de les set proves",
+        "Tres investigacions",
         [
           [
-            "Estudio els documents",
-            "Obre les proves d’una en una. Si et costa llegir la lletra, desplega el text. Copia i completa una línia per prova.",
-            "P1 · Lucia escriu a … El nen li vol dir …",
-            "P2 · Matteo demana … florins. Parla del rebut del dia …",
-            "P3 · El 12 d’octubre es van pagar … florins per … Dibuixo la marca → …",
-            "P4 · La marca que he dibuixat correspon a … Ho sé perquè …",
-            "P5 · Un tros del rebut era a … i l’altre a … La signatura diu …",
-            "P6 · A les 17.40 … A les 17.45 … A les 18.05 …",
-            "P7 · El llibre era a … Hi faltava el full del dia …"
+            "El secret de Matteo",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a>. A qui podia fer mal aquest secret?",
+            "Matteo amagava que …",
+            "Això podia fer mal a … perquè …"
           ],
           [
-            "Comparo dues proves",
-            "Torna a la taula del pas 2. Al costat de cada nom escriu «coincideix», «es contradiu» o «falta informació». Podràs revisar-ho al pas 5.",
-            "La prova P… i la prova P… tenen en comú …",
-            "Això em fa pensar que …"
+            "Qui cobrava i per què",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>, <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a>, <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a> i <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>. Compara les marques i els dos trossos del rebut. Qui va cobrar els 84 florins i per quina feina?",
+            "Va cobrar … per …",
+            "Ho sé perquè la prova P… i la prova P… coincideixen en …"
+          ],
+          [
+            "Qui va entrar i què es va endur",
+            "Obre <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>, <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a> i <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Compara el registre del vigilant amb l’inventari. Què va passar entre l’entrada de Matteo i el tancament?",
+            "Quan podia haver mort? → Entre les … i les …",
+            "Qui hi va entrar després? → …",
+            "Què es va endur? → …"
+          ],
+          [
+            "La meva conclusió",
+            "Torna a la taula del pas 2. Afegeix-hi només el que ha canviat. Aquí escriu una sola frase.",
+            "Les proves P…, P… i P… juntes indiquen que …"
           ]
         ]
       ],
-      "objectiu": "Relacionar les proves per saber qui va entrar al magatzem."
+      "objectiu": "Relacionar les proves per reconstruir què va passar al magatzem."
     },
     {
       "id": "arxiu",
@@ -720,38 +822,84 @@ const CAS = {
       "objecte": "llibre",
       "documents": [
         {
-          "id": "della-pittura",
-          "nom": "F1 · El pròleg de «Della pittura»",
-          "autor": "Leon Battista Alberti",
-          "tipus": "document",
+          "id": "trinitat",
+          "nom": "Beatrice Neri · F4 La Trinitat",
+          "autor": "Masaccio",
+          "tipus": "obra",
           "paper": "antic",
-          "text": [
-            "Alberti escriu sobre la cúpula. En català, diu «… una construcció tan gran, alçada per damunt dels cels, prou ampla per cobrir amb la seva ombra tots els pobles toscans …»",
-            "Leon Battista Alberti, Della pittura, pròleg dedicat a Filippo Brunelleschi. Transcripció italiana.",
-            "<em lang=\"it\">«… struttura sì grande, erta sopra e’ cieli, ampla da coprire con sua ombra tutti e’ popoli toscani …»</em>",
-            "<a class=\"font-externa\" href=\"https://it.wikisource.org/wiki/Della_pittura_(Alberti)/Prologo\" target=\"_blank\" rel=\"noopener noreferrer\">Llegiu el pròleg a Wikisource ↗</a>"
-          ],
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Beatrice?</h2><p>«Vam seure davant d’una pintura. Semblava una capella de veritat i a baix hi havia un esquelet.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/alberti\">Leon Battista Alberti →</a></p><h2>Què hi pots mirar?</h2><p>És un fresc. Vol dir que es va pintar sobre el guix humit de la paret. Amplia la imatge. Segueix amb el dit les línies del sostre. Després mira la part de baix.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.smn.it/it/opere/la-trinita-del-masaccio/\" target=\"_blank\" rel=\"noopener noreferrer\">Santa Maria Novella | La Trinitat de Masaccio ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa del museu és en italià. Busca <b>scheletro</b> (esquelet), <b>prospettiva</b> (perspectiva) i <b>affresco</b> (fresc).</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/beatrice-neri\">Torna a la declaració de Beatrice →</a></p></div>",
           "imatges": [
             {
-              "src": "../../imatges/alberti.jpg",
-              "proporcio": "9:16",
-              "alt": "Alberti · Inici del primer llibre en una edició de 1547. El fragment del pròleg és a sota.",
-              "peu": "Alberti · Inici del primer llibre en una edició de 1547. El fragment del pròleg és a sota.",
+              "src": "../../imatges/trinitat.jpg",
+              "proporcio": "1:2",
+              "alt": "Masaccio · La Trinitat, Santa Maria Novella",
+              "peu": "Masaccio · La Trinitat, Santa Maria Novella",
               "llest": true
+            },
+            {
+              "src": "imatges/f4-trinitat-volta.webp",
+              "fitxer": "f4-trinitat-volta.webp",
+              "proporcio": "4:3",
+              "alt": "Detall de la part alta de La Trinitat de Masaccio",
+              "peu": "La Trinitat · Detall de la part alta",
+              "llest": false
+            },
+            {
+              "src": "imatges/f4-trinitat-base.webp",
+              "fitxer": "f4-trinitat-base.webp",
+              "proporcio": "3:1",
+              "alt": "Detall de la part baixa de La Trinitat de Masaccio",
+              "peu": "La Trinitat · Detall de la part baixa",
+              "llest": false
+            }
+          ]
+        },
+        {
+          "id": "portes",
+          "nom": "Lorenzo Bellandi · F3 Les portes del baptisteri",
+          "autor": "Lorenzo Ghiberti",
+          "tipus": "obra",
+          "paper": "antic",
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Lorenzo?</h2><p>«Li vaig ensenyar unes portes de bronze amb escenes de la vida de Jesús. Feia anys que estaven acabades.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/ghiberti\">Lorenzo Ghiberti →</a></p><h2>Què hi pots mirar?</h2><p>Compara les dues portes. Compta els requadres i mira’n la forma. Busca quines històries expliquen. Després comprova quina estava acabada el 1438.</p><p>El nom «Porta Nord» és d’avui. El 1438 aquella porta era a l’entrada que mira a la catedral. La van canviar de lloc el 1452, quan van posar-hi la nova.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8623/lorenzo-ghiberti-porta-nord-del-battistero-1403-1424\" target=\"_blank\" rel=\"noopener noreferrer\">Museo dell’Opera del Duomo | Porta Nord ↗</a><a class=\"font-externa\" href=\"https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8622/lorenzo-ghiberti-porta-del-paradiso-del-battistero-1425-1452\" target=\"_blank\" rel=\"noopener noreferrer\">Museo dell’Opera del Duomo | Porta del Paradiso ↗</a><details><summary>Necessites ajuda?</summary><p><b>Christ</b> vol dir Crist i <b>Old Testament</b> vol dir Antic Testament. Els anys són al títol de cada fitxa. El primer és l’inici i el segon és el final. L’any del crim és el 1438.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/lorenzo-bellandi\">Torna a la declaració de Lorenzo →</a></p></div>",
+          "imatges": [
+            {
+              "src": "../../imatges/nord.jpg",
+              "proporcio": "3:4",
+              "alt": "Porta Nord · Detall dels requadres",
+              "peu": "Porta Nord · Detall dels requadres",
+              "llest": true
+            },
+            {
+              "src": "../../imatges/paradis.jpg",
+              "proporcio": "2:3",
+              "alt": "Porta del Paradís · Vista de conjunt",
+              "peu": "Porta del Paradís · Vista de conjunt",
+              "llest": true
+            },
+            {
+              "src": "imatges/f3-porta-nord-conjunt.webp",
+              "fitxer": "f3-porta-nord-conjunt.webp",
+              "proporcio": "31:51",
+              "alt": "Porta Nord del baptisteri de Florència, vista de conjunt",
+              "peu": "Porta Nord · Vista de conjunt",
+              "llest": false
+            },
+            {
+              "src": "imatges/f3-paradis-detall.webp",
+              "fitxer": "f3-paradis-detall.webp",
+              "proporcio": "1:1",
+              "alt": "Detall d’un requadre de la Porta del Paradís",
+              "peu": "Porta del Paradís · Detall d’un requadre",
+              "llest": false
             }
           ]
         },
         {
           "id": "cupula",
-          "nom": "F2 · La cúpula de Santa Maria del Fiore i la seva llanterna",
+          "nom": "Giuliano Ferri · F2 La cúpula i la llanterna",
           "tipus": "obra",
           "paper": "antic",
-          "text": [
-            "La llanterna és la torre blanca que hi ha al cim. A la segona font, busca <b>project was approved</b> (van aprovar el projecte) i <b>first stone</b> (primera pedra).",
-            "<a class=\"font-externa\" href=\"https://duomo.firenze.it/en/40/dome\" target=\"_blank\" rel=\"noopener noreferrer\">Opera di Santa Maria del Fiore | La cúpula ↗</a>",
-            "<a class=\"font-externa\" href=\"https://duomo.firenze.it/en/opera-magazine/post/4459/topping-the-dome-from-the-lantern-to-the-verrocchio-s-ball-part-1\" target=\"_blank\" rel=\"noopener noreferrer\">Opera di Santa Maria del Fiore | De la llanterna a l’esfera de Verrocchio ↗</a>",
-            "<details><summary>Necessites ajuda amb les dates?</summary><p>El 1436 es va acabar la cúpula i es va aprovar el projecte de la llanterna. La primera pedra de la llanterna es va posar el 1446. Situa ara el 1438 entre aquestes dates.</p></details>"
-          ],
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Giuliano?</h2><p>«Vaig revisar els blocs de marbre blanc de la llanterna. Ja estaven tots col·locats.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/brunelleschi\">Filippo Brunelleschi →</a></p><h2>Què hi pots mirar?</h2><p>Localitza la llanterna a les dues fotografies. És la torre blanca del cim. Les fotos són d’avui. Busca a la segona font <b>project was approved</b> (van aprovar el projecte) i <b>first stone</b> (primera pedra). Compara aquests anys amb <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a> i <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://duomo.firenze.it/en/40/dome\" target=\"_blank\" rel=\"noopener noreferrer\">Opera di Santa Maria del Fiore | La cúpula ↗</a><a class=\"font-externa\" href=\"https://duomo.firenze.it/en/opera-magazine/post/4459/topping-the-dome-from-the-lantern-to-the-verrocchio-s-ball-part-1\" target=\"_blank\" rel=\"noopener noreferrer\">Opera di Santa Maria del Fiore | De la llanterna a l’esfera de Verrocchio ↗</a><details><summary>Necessites ajuda?</summary><p>El 1436 es va acabar la cúpula i es va aprovar el projecte de la llanterna. La primera pedra de la llanterna es va posar el 1446. Situa ara el 1438 entre aquestes dates.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/giuliano-ferri\">Torna a la declaració de Giuliano →</a></p></div>",
           "imatges": [
             {
               "src": "../../imatges/cupula.jpg",
@@ -770,17 +918,29 @@ const CAS = {
           ]
         },
         {
-          "id": "portes",
-          "nom": "F3 · Les portes del baptisteri de Florència",
+          "id": "della-pittura",
+          "nom": "Giuliano Ferri · F1 El pròleg de «Della pittura»",
+          "autor": "Leon Battista Alberti",
+          "tipus": "document",
+          "paper": "antic",
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Giuliano?</h2><p>«Ja estaven tots col·locats.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/alberti\">Leon Battista Alberti →</a></p><h2>Què hi pots mirar?</h2><p>Alberti dedica el pròleg a Brunelleschi i li diu «Pippo». Fixa’t en què admira i en què no diu.</p><p>En català. «… una construcció tan gran, alçada per damunt dels cels, prou ampla per cobrir amb la seva ombra tots els pobles toscans …»</p><p><em lang=\"it\">«… struttura sì grande, erta sopra e’ cieli, ampla da coprire con sua ombra tutti e’ popoli toscani …»</em></p><p>Al mateix pròleg elogia Donato, Nencio, Luca i Masaccio. Nencio és Lorenzo Ghiberti. Aquesta font ens dona context sobre els artistes de l’època.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://it.wikisource.org/wiki/Della_pittura_(Alberti)/Prologo\" target=\"_blank\" rel=\"noopener noreferrer\">Llegiu el pròleg a Wikisource ↗</a><details><summary>Necessites ajuda?</summary><p>Alberti exagera per mostrar admiració. Pregunta’t si això és un elogi o un rebut.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/giuliano-ferri\">Torna a la declaració de Giuliano →</a></p></div>",
+          "imatges": [
+            {
+              "src": "../../imatges/alberti.jpg",
+              "proporcio": "9:16",
+              "alt": "Alberti · Inici del primer llibre en una edició de 1547. El fragment del pròleg és a sota.",
+              "peu": "Alberti · Inici del primer llibre en una edició de 1547. El fragment del pròleg és a sota.",
+              "llest": true
+            }
+          ]
+        },
+        {
+          "id": "portes-taller",
+          "nom": "Tommaso Ricci · F3 Les portes del baptisteri",
           "autor": "Lorenzo Ghiberti",
           "tipus": "obra",
           "paper": "antic",
-          "text": [
-            "Ghiberti i el seu taller van fer dues portes de bronze. Busca les dates a les fitxes del museu. La Porta Nord té escenes de la vida de Jesús. La del Paradís explica històries de l’Antic Testament.",
-            "<a class=\"font-externa\" href=\"https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8623/lorenzo-ghiberti-porta-nord-del-battistero-1403-1424\" target=\"_blank\" rel=\"noopener noreferrer\">Museo dell’Opera del Duomo | Porta Nord ↗</a>",
-            "<a class=\"font-externa\" href=\"https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8622/lorenzo-ghiberti-porta-del-paradiso-del-battistero-1425-1452\" target=\"_blank\" rel=\"noopener noreferrer\">Museo dell’Opera del Duomo | Porta del Paradiso ↗</a>",
-            "<details><summary>Necessites ajuda amb les dates?</summary><p>Porta Nord · 1403–1424. Porta del Paradís · 1425–1452. Quin any es va acabar cadascuna?</p></details>"
-          ],
+          "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Tommaso?</h2><p>«Hi feien unes portes noves amb històries de l’Antic Testament. Encara no estaven acabades.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/ghiberti\">Lorenzo Ghiberti →</a></p><h2>Què hi pots mirar?</h2><p>Compara les dues portes. Compta els requadres i mira’n la forma. Busca quines històries expliquen. Després comprova quina estava acabada el 1438.</p><p>El nom «Porta Nord» és d’avui. El 1438 aquella porta era a l’entrada que mira a la catedral. La van canviar de lloc el 1452, quan van posar-hi la nova.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8623/lorenzo-ghiberti-porta-nord-del-battistero-1403-1424\" target=\"_blank\" rel=\"noopener noreferrer\">Museo dell’Opera del Duomo | Porta Nord ↗</a><a class=\"font-externa\" href=\"https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8622/lorenzo-ghiberti-porta-del-paradiso-del-battistero-1425-1452\" target=\"_blank\" rel=\"noopener noreferrer\">Museo dell’Opera del Duomo | Porta del Paradiso ↗</a><details><summary>Necessites ajuda?</summary><p><b>Christ</b> vol dir Crist i <b>Old Testament</b> vol dir Antic Testament. Els anys són al títol de cada fitxa. El primer és l’inici i el segon és el final. L’any del crim és el 1438.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/tommaso-ricci\">Torna a la declaració de Tommaso →</a></p></div>",
           "imatges": [
             {
               "src": "../../imatges/nord.jpg",
@@ -795,92 +955,68 @@ const CAS = {
               "alt": "Porta del Paradís · Vista de conjunt",
               "peu": "Porta del Paradís · Vista de conjunt",
               "llest": true
-            }
-          ]
-        },
-        {
-          "id": "trinitat",
-          "nom": "F4 · La Trinitat",
-          "autor": "Masaccio",
-          "tipus": "obra",
-          "paper": "antic",
-          "text": [
-            "És una pintura sobre una paret plana. Segueix amb el dit les línies del sostre. Sembla que la paret tingui profunditat. Aquest efecte s’anomena perspectiva.",
-            "<a class=\"font-externa\" href=\"https://www.smn.it/it/opere/la-trinita-del-masaccio/\" target=\"_blank\" rel=\"noopener noreferrer\">Santa Maria Novella | La Trinitat de Masaccio ↗</a>"
-          ],
-          "imatges": [
+            },
             {
-              "src": "../../imatges/trinitat.jpg",
-              "proporcio": "1:2",
-              "alt": "Masaccio · La Trinitat, Santa Maria Novella",
-              "peu": "Masaccio · La Trinitat, Santa Maria Novella",
-              "llest": true
+              "src": "imatges/f3-porta-nord-conjunt.webp",
+              "fitxer": "f3-porta-nord-conjunt.webp",
+              "proporcio": "31:51",
+              "alt": "Porta Nord del baptisteri de Florència, vista de conjunt",
+              "peu": "Porta Nord · Vista de conjunt",
+              "llest": false
+            },
+            {
+              "src": "imatges/f3-paradis-detall.webp",
+              "fitxer": "f3-paradis-detall.webp",
+              "proporcio": "1:1",
+              "alt": "Detall d’un requadre de la Porta del Paradís",
+              "peu": "Porta del Paradís · Detall d’un requadre",
+              "llest": false
             }
           ]
         }
       ],
       "fitxa": [
-        "Les obres d’art i les fonts històriques",
+        "Comprovació de les quatre versions",
         [
           [
-            "F1 · Llegeixo Alberti",
-            "Llegeix la traducció del pròleg.",
-            "Quatre paraules del fragment → «…»",
-            "Alberti admira … El text no demostra …"
-          ],
-          [
-            "F2 · La cúpula i la llanterna",
-            "Mira les dues fotografies. Consulta les dates i ordena els fets en una línia del temps.",
-            "Final de la cúpula → …",
-            "Aprovació del projecte de la llanterna → …",
-            "Factura P3 → …",
-            "Primera pedra de la llanterna → …",
-            "L’any del crim, la feina de la factura era possible / impossible perquè …"
-          ],
-          [
-            "F3 · Les portes de Ghiberti",
-            "Compara els requadres de bronze i les escenes. Revisa què van dir Lorenzo i Tommaso.",
+            "Comprovo les versions",
+            "Obre les entrades de cada sospitós. Al final tria «És possible», «Es contradiu» o «No ho podem saber» i escriu per què. Que un lloc existeixi no prova que la persona hi fos.",
             [
               [
-                "Porta",
-                "Forma dels requadres",
-                "Què expliquen?",
-                "Estava acabada el 1438?"
+                "Sospitós",
+                "Obra o font",
+                "Què hem descobert?",
+                "És possible la seva versió?"
               ],
               [
-                "Nord",
+                "Beatrice",
                 "…",
                 "…",
                 "…"
               ],
               [
-                "Paradís",
+                "Lorenzo",
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "Giuliano",
+                "…",
+                "…",
+                "…"
+              ],
+              [
+                "Tommaso",
                 "…",
                 "…",
                 "…"
               ]
-            ],
-            "Lorenzo descriu … Ho sé perquè …",
-            "Tommaso descriu … Ho sé perquè …"
-          ],
-          [
-            "F4 · La Trinitat de Masaccio",
-            "Amplia el fresc. Compara’l amb la declaració de Beatrice.",
-            "Els dos detalls que coincideixen són … i …",
-            "Això demostra … però no demostra …"
-          ],
-          [
-            "Preparo les dues obres del judici",
-            "Copia el model dues vegades. Una per a la cúpula i una per a la Porta Nord. Consulta les fitxes dels museus i els apunts.",
-            "Títol i autor → …",
-            "Lloc, dates i material → …",
-            "Detall que assenyalaré a la imatge → …",
-            "Aquest detall és important perquè …",
-            "Font consultada → …"
+            ]
           ]
         ]
       ],
-      "objectiu": "Comprovar les coartades amb l’art de la Florència de 1438."
+      "objectiu": "Comprovar les quatre versions amb les obres i les fonts de Florència."
     },
     {
       "id": "acusacio",
@@ -899,8 +1035,8 @@ const CAS = {
             "<strong>Situeu la ciutat.</strong> Situeu Florència el 1438. Expliqueu qui finançava les obres i quin prestigi donaven a la ciutat.",
             "<strong>Ensenyeu el lloc.</strong> Mostreu Santa Maria del Fiore i distingiu-la del magatzem fictici.",
             "<strong>Presenteu tres persones reals.</strong> Expliqueu qui eren Brunelleschi, Ghiberti i Alberti i què aporta cadascun a la investigació.",
-            "<strong>Obra A · Cúpula.</strong> Marca la torre blanca. Explica què estava construït el 1438. Compara-ho amb P3.",
-            "<strong>Obra B · Porta Nord.</strong> Marca un requadre. Compara’l amb un de la Porta del Paradís. Qui descriu cada porta?",
+            "<strong>Obra A · Cúpula amb la llanterna.</strong> Parla un membre de la parella. Marca la llanterna amb una fletxa. Separa projecte i construcció en una línia del temps. Què es podia veure el 1438? Compara-ho amb P3.",
+            "<strong>Obra B · Porta Nord.</strong> Parla l’altre membre. Marca un requadre. Compara’l amb un de la Porta del Paradís. Quina porta descriu cada declaració? Compareu també la cúpula i la porta.",
             "<strong>Font escrita · Alberti.</strong> Llegeix una frase de F1 en català. Què admira? Què no ens diu?",
             "<strong>Comproveu una coartada.</strong> Què diu un sospitós? Ensenyeu quina obra us ha ajudat a comprovar-ho.",
             "<strong>Defenseu l’acusació.</strong> Quan va morir Matteo? Qui hi va entrar després? Identifiqueu la persona acusada, el mòbil i dues proves numerades. Descarteu una alternativa. Digueu en una frase quina prova us ha fet canviar o mantenir la primera hipòtesi.",
@@ -938,7 +1074,7 @@ const CAS = {
         ],
         "Obriu el guió del judici i feu un sol Canva de 10 diapositives per parella. Incloeu les tres persones reals, les dues obres amb detalls marcats i una frase d’Alberti. Cadascú explica una obra. Assageu 4 minuts i lliureu el Canva a Classroom."
       ],
-      "objectiu": "Defensar l’acusació amb proves i explicar què hem après del Renaixement."
+      "objectiu": "Defensar l’acusació amb proves i explicar el Renaixement."
     }
   ],
   "credits": [
@@ -951,3 +1087,8 @@ const CAS = {
     "<a href=\"https://commons.wikimedia.org/wiki/File%3ALorenzo_ghiberti%2C_porta_del_paradiso%2C_1425-52%2C_00.JPG\">F3 · Porta del Paradís · Sailko</a> · Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · Mida reduïda."
   ]
 }
+
+// El registre del vigilant (P6) és el mateix objecte al pas 1 i al pas 4
+CAS.carpetes[0].documents.push(CAS.carpetes[3].documents.find(d => d.id === 'p6'))
+// Activa les imatges pendents que ja s'han desat
+CAS.carpetes.forEach(c => c.documents.forEach(d => (d.imatges || []).forEach(m => { if (IMATGES_LLESTES.includes(m.fitxer)) m.llest = true })))
