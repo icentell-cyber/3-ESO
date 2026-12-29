@@ -106,15 +106,20 @@ const CAS = {
         },
         {
           "id": "elements",
-          "nom": "Elements que cal investigar",
+          "nom": "Anotacions de l’inspector",
           "tipus": "llista",
-          "paper": "mecanografiat",
+          "paper": "inspector",
           "elements": [
-            "1 · Què hi ha al costat de la mà? Què en falta per poder llegir-ho tot?",
-            "2 · Si algú buscava diners, com expliques que la bossa encara sigui aquí?",
-            "3 · Per què algú es voldria endur el llibre dels pagaments?"
+            "Per què creus que Matteo tenia un tros de rebut al costat de la mà?",
+            "Si l’assassí buscava diners, per què creus que els va deixar a terra?",
+            "Quina informació podia contenir el llibre desaparegut?",
+            "Què va veure exactament el vigilant?",
+            "El vigilant va comprovar que el magatzem estava buit després que en sortís l’última persona o només ho va suposar?",
+            "Què podia contenir el paquet que el vigilant va veure sortir del magatzem?"
           ],
-          "portada": "elements"
+          "portada": "elements",
+          "numerada": true,
+          "nota": "Torna a la fitxa del pas 1. Copia i respon aquestes preguntes una sola vegada, a l’apartat 03."
         }
       ],
       "fitxa": [
@@ -130,7 +135,7 @@ const CAS = {
             "Va morir perquè …"
           ],
           [
-            "Observo la fotografia",
+            "Observo l’escena del crim",
             "Amplia la reconstrucció. Copia la taula amb tres files. Escriu primer què veus i després què creus que vol dir.",
             [
               [
@@ -156,11 +161,23 @@ const CAS = {
             ]
           ],
           [
-            "Formulo una hipòtesi",
-            "Consulta «Elements que cal investigar». Una hipòtesi és una possible explicació.",
-            "El vigilant va veure …",
-            "El vigilant va donar per fet que …",
-            "Crec que algú buscava … perquè …"
+            "Analitzo les pistes",
+            "Llegeix les «Anotacions de l’inspector» i torna a l’informe policial. Copia cada pregunta i respon-la a sota. Si no ho saps segur, digues què et fa pensar això.",
+            "1. Per què creus que Matteo tenia un tros de rebut al costat de la mà?",
+            "2. Si l’assassí buscava diners, per què creus que els va deixar a terra?",
+            "3. Quina informació podia contenir el llibre desaparegut?",
+            "4. Què va veure exactament el vigilant?",
+            "5. El vigilant va comprovar que el magatzem estava buit després que en sortís l’última persona o només ho va suposar?",
+            "6. Què podia contenir el paquet que el vigilant va veure sortir del magatzem?"
+          ],
+          [
+            "Formulo la meva primera hipòtesi",
+            "Una hipòtesi és una possible explicació. Copia i completa les cinc frases amb les pistes del 03. Encara no cal acusar ningú. Guarda aquesta primera versió per al judici.",
+            "Crec que Matteo va ser assassinat perquè …",
+            "Penso que l’assassí buscava … perquè …",
+            "El paquet que va veure el vigilant podria contenir …",
+            "La pista que considero més important és … perquè …",
+            "Per poder resoldre el crim encara necessito descobrir …"
           ]
         ]
       ]
@@ -903,7 +920,7 @@ const CAS = {
             "<strong>Obra B · Porta Nord.</strong> Marca un requadre. Compara’l amb un de la Porta del Paradís. Qui descriu cada porta?",
             "<strong>Font escrita · Alberti.</strong> Llegeix una frase de F1 en català. Què admira? Què no ens diu?",
             "<strong>Comproveu una coartada.</strong> Què diu un sospitós? Ensenyeu quina obra us ha ajudat a comprovar-ho.",
-            "<strong>Defenseu l’acusació.</strong> Quan va morir Matteo? Qui hi va entrar després? Identifiqueu la persona acusada, el mòbil i dues proves numerades. Descarteu una alternativa.",
+            "<strong>Defenseu l’acusació.</strong> Quan va morir Matteo? Qui hi va entrar després? Identifiqueu la persona acusada, el mòbil i dues proves numerades. Descarteu una alternativa. Digueu en una frase quina prova us ha fet canviar o mantenir la primera hipòtesi.",
             "<strong>Acrediteu les fonts.</strong> Indiqueu autor o institució, títol i enllaç de cada imatge i text. Separeu les fonts reals de les proves inventades. Deixeu-ho en pantalla."
           ],
           "nota": "Canva de 4 minuts. Dediqueu 3 minuts als punts 1–7 i 1 minut als punts 8–9. Cadascú explica una obra amb títol, autoria, data, lloc, tècnica i un detall marcat. Investigueu les quatre coartades a la llibreta. Lliureu el Canva per Classroom."
@@ -921,6 +938,12 @@ const CAS = {
             "La prova P… demostra …",
             "La prova P… també indica …",
             "He descartat … perquè …"
+          ],
+          [
+            "Reviso la meva primera hipòtesi",
+            "Rellegeix el pas 1, apartat 04. Compara’l amb la teva acusació sense esborrar la primera versió.",
+            "Al principi pensava que …",
+            "Ara mantinc o canvio la meva explicació perquè la prova P… mostra que …"
           ],
           [
             "Preparo la meva intervenció",
