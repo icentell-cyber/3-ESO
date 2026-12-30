@@ -34,7 +34,7 @@ verge:{t:"La Mare de Déu dels Reis Catòlics",a:"Autor desconegut",d:"1491-1493
 
 /* Diapositives: {i:imatge, alt, peu} o {x:text gran, e:emoji, c:color, g:personatge} */
 const BLOCS=[
-{n:1,t:"Qui són aquestes dues?",min:10,e:"👀",c:"groc",tags:["TeamIsabel","TeamJoana","RoyalFamily","GuerraPelTron"],
+{n:1,t:"Qui són aquestes dues?",min:7,e:"👀",c:"groc",tags:["TeamIsabel","TeamJoana","RoyalFamily","GuerraPelTron"],
  q:"Qui eren Isabel i Joana, i per què volien el tron?",taula:[["","Isabel","Joana"],["Pares","Què era d’Enric IV?","Per què vol el tron?"]],
  posts:[
  {id:"arbre",de:"news",data:"Desembre de 1474",fix:1,clau:1,w:"arbre",txt:"🚨 El rei @enric.iv ha mort i hi ha DUES candidates al tron. A Castella hereten primer els fills del rei. Després, les filles. I si no n’hi ha, els germans.",tags:["RoyalFamily"],lk:48210,com:[["castella_addicta","Una germana i una filla. Quin sopar de Nadal més tens 😬"],["check","Aquest arbre està simplificat. Només hi ha les persones que necessites."]]},
@@ -44,7 +44,7 @@ const BLOCS=[
  {id:"hola-joana",de:"joana",data:"Maig de 1475",clau:1,med:[{i:"joana-miniatura.webp",alt:"Miniatura de Joana amb corona i vel blanc",peu:"Joana, en una miniatura portuguesa pintada cap al 1530."},{x:"Pares: Enric IV i Joana de Portugal",e:"👨‍👩‍👧",c:"lila",g:"joana"},{x:"Única filla del rei. Jurada hereva el 1462",e:"👑",c:"rosa"}],txt:"Hola. Soc la Joana i tinc 13 anys. El meu pare, el rei, va jurar que soc filla seva. Em van reconèixer com a hereva quan era un nadó i un altre cop el 1470. No demano un favor: demano el que és meu.",tags:["TeamJoana","GuerraPelTron"],lk:71230,f:"cartaA",com:[["alfons","Tens tot el suport del teu oncle. #TeamJoana"],["noble_indecis","També té raons, eh…"],["palencia","Jo tinc una altra versió. 🪶"]]},
  {id:"equips",de:"news",data:"Primavera de 1475",clau:1,w:"equips",txt:"📊 La noblesa es divideix. Qui va amb qui? Alguns fins i tot han canviat d’equip!",tags:["TeamIsabel","TeamJoana"],lk:33400,com:[["mercader_de_burgos","L’arquebisbe de Toledo ha canviat d’equip?! 😱"],["news","Sí. Abans ajudava Isabel. Ara va amb Joana."],["beltran","Jo vaig amb @isabel.trastamara."],["tafanera_de_madrid","En Beltrán amb Isabel? Això és un gir de guió 🤯"]]}
  ]},
-{n:2,t:"Els documents que ho canvien tot",min:12,e:"📜",c:"rosa",tags:["DocumentFiltrat","RoyalLeaks","QuiÉsLHereva","ÚltimaHora"],
+{n:2,t:"Els documents que ho canvien tot",min:10,e:"📜",c:"rosa",tags:["DocumentFiltrat","RoyalLeaks","QuiÉsLHereva","ÚltimaHora"],
  q:"A quina candidata afavoreix cada document? Per què?",taula:[["Document","Afavoreix…","Perquè…"],["1462 · Joana, hereva","1468 · Toros de Guisando","1470 · Valdelozoya"]],
  posts:[
  {id:"d1462",de:"enric",data:"Maig de 1462",lloc:"Madrid",clau:1,ep:"1462",med:[{x:"Oficial: Joana és l’hereva",e:"📣",c:"lila",g:"enric"},{x:"Ho han jurat bisbes, nobles i ciutats",e:"✋",c:"groc"}],txt:"#ÚltimaHora La meva filla Joana és princesa i hereva de Castella. A les Corts ho ha jurat tothom. Fins i tot els meus germans, @isabel.trastamara i Alfons.",tags:["ÚltimaHora","QuiÉsLHereva"],lk:88012,f:"carta1462",com:[["isabel","Hi era. Tenia 11 anys."],["noble_1462","Jo també ho juro! 🙌"],["tafanera_de_madrid","Quant de temps creieu que durarà?"]]},
@@ -55,7 +55,7 @@ const BLOCS=[
  {id:"d1471",de:"isabel",data:"1 de març de 1471",lloc:"Valladolid",med:[{x:"La meva resposta",e:"✍️",c:"groc",g:"isabel"},{i:"doc-1471.webp",alt:"Pàgina impresa amb la carta d’Isabel de 1471",peu:"La carta d’Isabel a les ciutats, impresa."}],txt:"No em quedo callada. He escrit a les ciutats. A mi també em van prometre coses i no les van complir. Aquí teniu la meva versió.",tags:["DocumentFiltrat"],lk:67900,f:"isabel1471",com:[["ferran","Bravo. 👏"],["enric","El que vas signar, ho vas signar."],["check","Pots fer servir aquesta carta com a prova a l’informe."]]},
  {id:"tres",de:"check",data:"Pista",clau:1,med:[{x:"Mira cada document amb aquestes tres preguntes",e:"🔎",c:"blau"},{x:"1. Qui el fa?",e:"✍️",c:"menta"},{x:"2. Qui hi surt com a hereva?",e:"👑",c:"groc"},{x:"3. Quin motiu dona?",e:"💬",c:"rosa"}],txt:"Tres documents en vuit anys. Tots tres són reals. No et preguntis només «qui guanya?». Pregunta’t què diu cadascun.",tags:["RoyalLeaks"],lk:18700,com:[["mercader_de_burgos","Ho copio a la llibreta ✏️"]]}
  ]},
-{n:3,t:"La guerra dels rumors",min:10,e:"🗣️",c:"lila",tags:["LaBeltraneja","FakeNews","RumorViral","RoyalFactCheck"],
+{n:3,t:"La guerra dels rumors",min:8,e:"🗣️",c:"lila",tags:["LaBeltraneja","FakeNews","RumorViral","RoyalFactCheck"],
  q:"Per què anomenaven Joana «la Beltraneja»? Era un fet demostrat o una acusació?",
  posts:[
  {id:"r-festa",de:"castillo",data:"Sobre l’any 1462",clau:1,med:[{x:"Una princesa! I tot el regne de festa",e:"🎉",c:"menta"},{i:"doc-castillo.webp",alt:"Pàgina de la crònica d’Enríquez del Castillo",peu:"La crònica de Castillo, impresa el 1878."}],txt:"Quan va néixer la princesa, hi va haver jocs, toros i alegria per tot arreu. El rei estava molt content. És el que escric a la meva crònica.",tags:["RoyalFactCheck"],lk:9120,f:"baptisme",com:[["palencia","T’has deixat una part… 🙄"],["enric","Així m’agrada. Un bon cronista."]]},
@@ -66,7 +66,7 @@ const BLOCS=[
  {id:"r-etiquetes",de:"check",data:"Guia ràpida",clau:1,w:"etiquetes",txt:"No tot el que corre per la xarxa val igual. Toca cada etiqueta. Després decideix: on posaries el que diuen de Joana?",tags:["RoyalFactCheck"],lk:45020,com:[["castella_addicta","Això ho necessito per a la vida 😂"]]},
  {id:"r-cronistes",de:"check",data:"Qui parla?",clau:1,med:[{x:"Palencia: amb Alfons i després amb Isabel",e:"🪶",c:"groc",g:"palencia"},{x:"Castillo: capellà i cronista d’Enric IV",e:"🪶",c:"lila"},{x:"Mateixos fets. Dos caps. Dues històries",e:"⚖️",c:"menta"}],txt:"Abans de creure un cronista, mira per a qui treballa. Cap dels dos no era neutral.",tags:["RoyalFactCheck"],lk:38800,f:"dosbandols",com:[["palencia","Jo escric la veritat."],["castillo","No, la veritat l’escric jo."],["mercader_de_burgos","Doncs estem bé 😂"]]}
  ]},
-{n:4,t:"Del feed al camp de batalla",min:12,e:"⚔️",c:"coral",tags:["GuerraPelTron","PortugalEntraEnJoc","ÚltimaHora","BatallaDeToro"],
+{n:4,t:"Del feed al camp de batalla",min:10,e:"⚔️",c:"coral",tags:["GuerraPelTron","PortugalEntraEnJoc","ÚltimaHora","BatallaDeToro"],
  q:"Fes un eix cronològic amb 1474, 1475, 1476 i 1479. Qui va acabar governant Castella?",
  posts:[
  {id:"g-mapa",de:"news",data:"1474-1479",fix:1,clau:1,w:"eix",txt:"🗺️ La guerra en quatre dates i quatre llocs. ",tags:["GuerraPelTron"],lk:51200,com:[["check","Un mapa i quatre dates. No cal res més."]]},
@@ -81,7 +81,7 @@ const BLOCS=[
  {id:"g1479",de:"news",data:"4 de setembre de 1479",lloc:"Alcáçovas, Portugal",clau:1,med:[{x:"S’ha acabat la guerra",e:"🕊️",c:"menta"},{x:"Isabel es queda el tron. Alfons V hi renuncia",e:"👑",c:"groc"},{x:"Canàries per a Castella. Guinea per a Portugal",e:"⛵",c:"blau"},{i:"alcacovas.webp",alt:"Document signat per Isabel amb un segell",peu:"La signatura d’Isabel («Yo la Reyna»). Archivo General de Simancas."}],txt:"#ÚltimaHora Castella i Portugal signen la pau. També pacten un casament entre les dues famílies per ser aliats: la filla d’Isabel i el net d’Alfons V. I Joana? Ha d’escollir entre dos camins, i cap porta al tron.",tags:["ÚltimaHora"],lk:220000,f:"alcacovas",com:[["mercader_de_burgos","Pau! Per fi podré tornar a vendre 🙌"],["castella_addicta","I a Joana, algú li ha preguntat res?"]]},
  {id:"g1480",de:"joana",data:"1480",lloc:"Coïmbra, Portugal",clau:1,med:[{x:"Opció 1: esperar i casar-se amb el fill d’Isabel",e:"⏳",c:"coral"},{x:"Opció 2: el convent",e:"🕊️",c:"lila",g:"joana"}],txt:"El fill d’Isabel és un nen petit i jo ja tinc 18 anys. Trio el convent. A Portugal em diuen «l’Excel·lent Senyora». Jo continuo dient que soc la reina.",tags:["TeamJoana"],lk:115000,f:"despres",com:[["alfons","Ho sento, neboda."],["castella_addicta","La història també és teva. 💜"]]}
  ]},
-{n:5,t:"Qui controla el relat?",min:8,e:"🖼️",c:"menta",tags:["ImatgeDelPoder","RoyalBranding","QuiEscriuLaHistòria"],
+{n:5,t:"Qui controla el relat?",min:5,e:"🖼️",c:"menta",tags:["ImatgeDelPoder","RoyalBranding","QuiEscriuLaHistòria"],
  q:"Quina imatge dels reis dona aquest quadre? Per què pot ser propaganda?",
  posts:[
  {id:"v-pista",de:"check",data:"Guia ràpida",clau:1,med:[{x:"Com es mira un quadre de reis?",e:"👁️",c:"blau"},{x:"Qui és al costat de qui?",e:"↔️",c:"groc"},{x:"Què fan amb les mans i cap a on miren?",e:"🙏",c:"rosa"},{x:"Qui NO hi surt?",e:"❓",c:"lila"}],txt:"Un quadre també parla. Abans de llegir res, mira. Un minut sencer. Sense fer trampes.",tags:["ImatgeDelPoder"],lk:22000,com:[["castella_addicta","Un minut sense mòbil? Impossible 😂"]]},
@@ -104,8 +104,8 @@ const RUBRICA=[["Drets de les dues candidates",2,[["2","Explico bé la família 
 /* L'informe: tres apartats, una pàgina. b: on és la informació a la llibreta */
 const INFORME=[
 {t:"Les dues candidates",p:"50-70 paraules",min:12,b:["Activitat 1: la taula d’Isabel i Joana.","Activitat 2: la taula dels documents."],f:["Què eren Isabel i Joana d’Enric IV?","Per què cadascuna volia el tron?"],i:["Isabel era… d’Enric IV. Joana era…","Isabel deia que el tron era seu perquè…","En canvi, Joana deia que…"]},
-{t:"La guerra i els rumors",p:"50-70 paraules",min:12,b:["Activitat 3: el rumor.","Activitat 4: l’eix cronològic.","Activitat 5: el quadre."],f:["Quan comença i quan acaba la guerra? Qui guanya?","Com van ajudar Isabel el rumor i el quadre?"],i:["La guerra va començar el… i va acabar el…","Va guanyar…","El rumor sobre Joana ajudava Isabel perquè…","El quadre fa pensar que…"]},
-{t:"El meu veredicte",p:"70-90 paraules",min:20,b:["Activitat 2: a qui afavoreix cada document.","Activitat 3: fet o acusació."],proves:1,f:["Qui tenia arguments més sòlids?","Guanyar la guerra vol dir tenir raó?"],i:["Penso que… tenia arguments més sòlids perquè…","Ho demostren dues proves: … i …","També és veritat que l’altra candidata…","Guanyar una guerra (no) vol dir tenir raó, perquè…"],nota:"No hi ha una resposta única. Compta com la defenses."}
+{t:"La guerra i els rumors",p:"50-70 paraules",min:10,b:["Activitat 3: el rumor.","Activitat 4: l’eix cronològic.","Activitat 5: el quadre."],f:["Quan comença i quan acaba la guerra? Qui guanya?","Com van ajudar Isabel el rumor i el quadre?"],i:["La guerra va començar el… i va acabar el…","Va guanyar…","El rumor sobre Joana ajudava Isabel perquè…","El quadre fa pensar que…"]},
+{t:"El meu veredicte",p:"70-90 paraules",min:18,b:["Activitat 2: a qui afavoreix cada document.","Activitat 3: fet o acusació."],proves:1,f:["Qui tenia arguments més sòlids?","Guanyar la guerra vol dir tenir raó?"],i:["Penso que… tenia arguments més sòlids perquè…","Ho demostren dues proves: … i …","També és veritat que l’altra candidata…","Guanyar una guerra (no) vol dir tenir raó, perquè…"],nota:"No hi ha una resposta única. Compta com la defenses."}
 ];
 /* EL CAMÍ: una activitat per bloc. v: les publicacions, amb la instrucció de cadascuna · ini: com començar la resposta */
 const PASSOS=[

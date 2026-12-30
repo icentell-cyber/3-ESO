@@ -75,6 +75,15 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 .tema-llibre .cap-act{display:flex;align-items:center;gap:10px 20px;margin:30px 0 10px}#wall .tema-llibre .cap-act h3{margin:0;flex:none}
 #wall .tema-llibre .cap-act p{margin:0;max-width:none;padding-left:20px;border-left:1px solid #f0cc8a;font:italic 500 17px/1.4 Playfair,Georgia,serif;color:#fae3c9;text-wrap:pretty}
 @media(max-width:760px){.tema-llibre .cap-act{flex-direction:column;align-items:flex-start}#wall .tema-llibre .cap-act p{padding-left:14px}}
+/* Cartel·la: la fitxa de l'obra i, a sota, una frase per mirar-la millor */
+.frames .anys{white-space:nowrap}.frames .note .mira{display:block;margin-top:9px;color:#fae3c9;text-wrap:balance}#wall .porta-ritme .mira{color:#fff}
+/* Final de bloc: continua el recorregut o torna a la sala */
+.recorregut{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 32px;padding:32px 0 40px;margin-top:clamp(20px,4vh,40px);border-top:1px solid #ffffff2e;text-align:left}
+#wall:has(>.cas) .recorregut,#wall:has(>.premsa) .recorregut,#wall:has(>.escalinata) .recorregut,#wall:has(>.viral) .recorregut{margin-top:0;border-top:0}
+.recorregut a{color:var(--suau);font-size:16px;line-height:1.4}.recorregut a:hover{text-decoration:underline;text-underline-offset:4px}
+.recorregut .segueix{color:#fae3c9;font:italic 500 clamp(18px,1.5vw,22px)/1.35 Playfair,Georgia,serif}
+.recorregut a:focus-visible{outline:2px solid #f0cc8a;outline-offset:6px;border-radius:2px}
+@media(max-width:600px){.recorregut{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -119,18 +128,18 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 <script>
 /* PER OMPLIR UN TEMA: puja els fitxers a sala-2/reis-catolics/ i escriu-ne el nom aquí. Mentre no hi hagi nom, hi surt «Properament».
    pdf: la presentació · portada: la primera diapositiva, en JPG · pagines: quantes diapositives té · text: una frase de presentació
-   activitats: ['Títol','fitxer.pdf'], tantes com calgui */
+   activitats: ['Títol','fitxer.pdf'], tantes com calgui · primera: el número de la primera activitat (la numeració és seguida a tota la sala) */
 const reis=[
 {titol:'Dues corones, moltes intrigues',text:'Germans enfrontats, testaments impossibles, matrimonis inesperats i reis sense descendència. Descobreix com els Trastàmara van aconseguir governar dues de les corones més importants de la península Ibèrica.',pdf:'01-presentacio-dues-corones.pdf',pagines:40,portada:'portada-01.jpg',activitats:[['Joc de trons: Castella contra Aragó','01-activitat-1-joc-de-trons.pdf'],['Una mateixa família, dos camins cap al poder','01-activitat-2-dos-camins.pdf']]},
-{titol:'Dos hereus inesperats',text:'Germans enfrontats, pares que empresonen els seus fills, morts sospitoses, rumors d’infidelitat i nobles que destronen reis. Descobreix les històries familiars dels futurs Reis Catòlics.',pdf:'02-presentacio-dos-hereus.pdf',pagines:24,portada:'portada-02.jpg',activitats:[['Embolics de família','02-activitat-1-embolics-de-familia.pdf'],['Fets, rumors i interessos','02-activitat-2-fets-i-rumors.pdf']]},
-{titol:'Un casament que ho canvia tot',text:'Un casament clandestí, una dispensa papal problemàtica, un contracte matrimonial i dues corones que comparteixen monarques, però no institucions. Descobreix com Isabel i Ferran van construir el seu poder i van transformar la península Ibèrica.',pdf:'03-presentacio-un-casament.pdf',pagines:25,portada:'portada-03.jpg',activitats:[['Casats, però no fusionats','03-activitat-1-casats-no-fusionats.pdf'],['Una corona, una fe?','03-activitat-2-una-corona-una-fe.pdf']]}]
+{titol:'Dos hereus inesperats',text:'Germans enfrontats, pares que empresonen els seus fills, morts sospitoses, rumors d’infidelitat i nobles que destronen reis. Descobreix les històries familiars dels futurs Reis Catòlics.',pdf:'02-presentacio-dos-hereus.pdf',pagines:24,portada:'portada-02.jpg',primera:3,activitats:[['Embolics de família','02-activitat-1-embolics-de-familia.pdf'],['Fets, rumors i interessos','02-activitat-2-fets-i-rumors.pdf']]},
+{titol:'Un casament que ho canvia tot',text:'Un casament clandestí, una dispensa papal problemàtica, un contracte matrimonial i dues corones que comparteixen monarques, però no institucions. Descobreix com Isabel i Ferran van construir el seu poder i van transformar la península Ibèrica.',pdf:'03-presentacio-un-casament.pdf',pagines:25,portada:'portada-03.jpg',primera:5,activitats:[['Casats, però no fusionats','03-activitat-1-casats-no-fusionats.pdf'],['Una corona, una fe?','03-activitat-2-una-corona-una-fe.pdf']]}]
 
 const el=id=>document.getElementById(id)
 const rooms={
-top:['Sala 2','Qui té dret a governar?','',[
-['reis-catolics','mare','mare-de-deu-reis-catolics','Una corona, dues reines','','<i>La Mare de Déu dels Reis Catòlics</i>, anònim, cap al 1490. Museu del Prado, Madrid.'],
-['taller','agusti','visio-sant-agusti','Taller de repàs','','<i>La visió de sant Agustí</i>, Vittore Carpaccio, 1502. Scuola di San Giorgio degli Schiavoni, Venècia.'],
-['ritme','jeroni','sant-jeroni','Al teu ritme','','<i>Sant Jeroni al seu estudi</i>, Antonello da Messina, cap al 1475. National Gallery, Londres.<b>Entra →</b>']]],
+top:['Sala 2','Qui té dret a governar?','Què pesa més a l’hora de decidir qui ocupa un tron: la sang, les lleis, els diners o les armes?',[
+['reis-catolics','mare','mare-de-deu-reis-catolics','Una corona, dues reines','','<i>La Mare de Déu dels Reis Catòlics</i>, autoria desconeguda, <span class="anys">1491-1493</span>. Museu del Prado, Madrid.<span class="mira">Els reis resen de genolls davant de la Mare de Déu. Quina imatge volien donar d’ells mateixos?</span>'],
+['taller','agusti','visio-sant-agusti','Taller de repàs','','<i>La visió de sant Agustí</i>, Vittore Carpaccio, cap al <span class="anys">1502-1507</span>. Scuola di San Giorgio degli Schiavoni, Venècia.<span class="mira">El sant deixa d’escriure i mira cap a la finestra. Què li deu haver cridat l’atenció?</span>'],
+['ritme','jeroni','sant-jeroni','Al teu ritme','','<i>Sant Jeroni al seu estudi</i>, Antonello da Messina, cap al 1475. National Gallery, Londres.<span class="mira">Un lleó s’amaga a l’ombra de l’estudi. El saps trobar?</span><b>Entra →</b>']]],
 'reis-catolics':['Sala 2','Una corona, dues reines','',[]],
 ritme:['Sala 2','Al teu ritme','',[]]}
 const titles={top:'Sala 2'};for(const item of rooms.top[3])titles[item[0]]=item[3]
@@ -139,7 +148,7 @@ const enllac=f=>f?' href="reis-catolics/'+f+'" target="_blank" rel="noopener"':'
 const tema=(t,i)=>{const n='0'+(i+1)
 return '<article class="tema-llibre"><a class="coberta"'+(t.pdf?enllac(t.pdf):'')+' tabindex="-1" aria-hidden="true"><span class="marc">'+(t.portada?'<img src="reis-catolics/'+t.portada+'" alt="">':'<span class="tela"><b>'+n+'</b>Portada de la presentació</span>')+'</span></a><div><h2><span class="num">'+n+'</span>'+t.titol+'</h2>'+(t.text?'<p class="de-que">'+t.text+'</p>':'<p class="de-que" hidden></p>')
 +'<a class="obre"'+enllac(t.pdf)+'><span>Obre la presentació<small>'+(t.pdf?'PDF · '+t.pagines+' diapositives':'Properament')+'</small></span><b aria-hidden="true">→</b></a>'
-+'<div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p></div><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+(k+1):'Properament')+'</small></span></a></li>').join('')+'</ul>'+'</div></article>'}
++'<div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom. Hi trobaràs també les solucions quan les publiqui la professora.</p></div><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+((t.primera||1)+k):'Properament')+'</small></span></a></li>').join('')+'</ul>'+'</div></article>'}
 
 function visit(){
 let id=location.hash.slice(1);if(id==='taller')return location.replace('taller/') // el taller té pàgina pròpia: sala-2/taller/
@@ -152,6 +161,9 @@ wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(r[2]?'<p class=
 if(id==='reis-catolics'){wall.insertAdjacentHTML('beforeend',reis.map(tema).join(''));wall.append(el('tpl-producte').content.cloneNode(true))
 const v=wall.querySelector('.viral');if('IntersectionObserver' in window)new IntersectionObserver(e=>v.classList.toggle('viu',e[0].isIntersecting),{threshold:.15}).observe(v)}
 if(id==='ritme')wall.append(el('tpl-ritme').content.cloneNode(true))
+// final de bloc: d'aquí es passa a l'altre bloc de la sala o es torna a la galeria
+const recorregut={'reis-catolics':'<a href="#top">Torna a la sala 2</a>'}
+if(recorregut[id])wall.insertAdjacentHTML('beforeend','<div class="recorregut" role="navigation" aria-label="Final del bloc">'+recorregut[id]+'</div>')
 wall.tabIndex=-1;wall.focus({preventScroll:true});window.scrollTo(0,0)
 }
 window.addEventListener('hashchange',visit);visit()
