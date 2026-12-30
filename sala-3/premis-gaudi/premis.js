@@ -14,7 +14,7 @@ async function crida(dades) {
 const falla = e => e.clar ? e.message : 'No s’ha pogut connectar. Comproveu la connexió i torneu-ho a provar.'
 
 if ($('.festival')) {
-  const pes = EDICIO.jurat, llorer = '<svg class="llorer" viewBox="0 0 400 300" role="img" aria-label="Selecció oficial"><use href="#ll"/><g fill="currentColor" text-anchor="middle" font-family="Alfa"><text x="200" y="128" font-size="31">SELECCIÓ</text><text x="200" y="168" font-size="31">OFICIAL</text><text x="200" y="200" font-size="17">Premis Gaudí</text></g></svg>'
+  const pes = EDICIO.jurat, llorer = '<svg class="llorer" viewBox="0 0 400 300" role="img" aria-label="Selecció oficial"><use href="#ll"/><g fill="currentColor" text-anchor="middle" font-family="Limelight"><text x="200" y="128" font-size="31">SELECCIÓ</text><text x="200" y="168" font-size="31">OFICIAL</text><text x="200" y="200" font-size="17">Premis Gaudí</text></g></svg>'
   /* Selecció oficial */
   const fr = EDICIO.produccions
   $('#films').innerHTML = fr.length ? '<div class="films">' + fr.map(f => '<article class="film ombra"><div class="tk">' + (f.cartell ? '<img src="' + net(f.cartell) + '" alt="Cartell de ' + net(f.titol) + '" loading="lazy">' : '') + '<div>' + llorer + '<h3>' + net(f.titol) + '</h3><p>' + net(f.productora) + ' · ' + net(f.genere) + '</p><p>' + net(f.sinopsi) + '</p>' + (f.video ? '<p><a class="boto" href="' + net(f.video) + '" target="_blank" rel="noopener">Mira el tràiler</a></p>' : '') + '</div></div></article>').join('') + '</div>'
@@ -31,23 +31,24 @@ if ($('.festival')) {
   $('#arxiu').innerHTML = !PALMARES.length ? '<article style="display:block"><p class="entrada">Encara no hi ha cap guardó. Aquí quedaran les pel·lícules premiades de cada edició.</p></article>' : PALMARES.map(p => '<article><div><p class="any" style="font-size:44px">' + net(p.edicio) + '</p></div>' + (p.guardons.length ? '<table><thead><tr><th>Categoria</th><th>Pel·lícula</th><th>Productora</th><th><span class="ocult">Distintiu</span></th></tr></thead><tbody>' + p.guardons.map(g => '<tr><td>' + net(g.categoria) + '</td><td>' + net(g.titol) + '</td><td>' + net(g.productora) + '</td><td>' + (g.distintiu ? '<img src="' + net(g.distintiu) + '" alt="Distintiu del premi">' : '') + '</td></tr>').join('') + '</tbody></table>' : '<p class="entrada">' + 'Els guardons es coneixeran el dia de la gala.</p>') + '</article>').join('')
 
   /* Pantalles: només se'n veu una */
-  const pantalles = $$('main > section'), inici = $('#inici'), torna = $('#torna'); let origen = {}, ara = ''
+  const pantalles = $$('main > section'), torna = $('#torna'); let origen = {}, ara = ''
   const mostra = () => {
-    let id = location.hash.slice(1); if (!pantalles.some(p => p.id === id)) id = 'inici'
+    let id = location.hash.slice(1); if (!pantalles.some(p => p.id === id)) id = !marques.intro && !Object.values(marques).some(Boolean) ? 'intro-1' : 'passos'
     const p = $('#' + id)
     // una pantalla d'ajuda torna al pas des d'on s'ha obert
-    if (ara && ara !== id && p.dataset.pare && !p.dataset.pas && /^pas-/.test(ara)) origen[id] = ara
+    if (ara && ara !== id && p.dataset.pare && !p.dataset.pas && !p.dataset.intro && (/^pas-/.test(ara) || ara === 'prova')) origen[id] = ara
     else if (ara === 'consulta') delete origen[id]
     pantalles.forEach(x => x.hidden = x !== p); const abans = ara; ara = id
-    const dalt = id === 'inici', pare = origen[id] || p.dataset.pare
+    if (p.dataset.intro === '4') { marques.intro = true; desa(); pinta() }
+    const dalt = id === 'passos' || !!p.dataset.intro, pare = origen[id] || p.dataset.pare
     torna.href = dalt ? '../#cultures-precolombines' : '#' + pare
-    const nomPare = dalt ? '' : pare === 'consulta' ? 'Consulta' : /^pas-/.test(pare) ? 'Torna al pas ' + pare.slice(4) : pare === 'inici' ? 'Inici del festival' : $('h2', $('#' + pare))?.textContent
+    const nomPare = dalt ? '' : pare === 'consulta' ? 'Consulta' : /^pas-/.test(pare) ? 'Torna al pas ' + pare.slice(4) : pare === 'prova' ? 'Torna a les preguntes' : pare === 'passos' ? 'Els nou passos' : $('h2', $('#' + pare))?.textContent
     torna.textContent = '← ' + (dalt ? 'Torna a la sala 3' : nomPare)
     $('.retorn', p)?.remove()   // a les pantalles d'ajuda, un botó ben visible per tornar al pas
-    if (id !== 'fitxa' && !p.dataset.pas && /^pas-/.test(pare)) $('.ample', p).insertAdjacentHTML('beforeend', '<nav class="anar retorn"><a class="boto llest" href="#' + pare + '">← ' + nomPare + '</a></nav>')
-    $('#taquilla-link').hidden = dalt || pare === 'inici'
-    document.title = (dalt ? '' : $('h2', p).textContent + ' · ') + 'Premis Gaudí IE Coma Ruga'
-    scrollTo(0, 0); if (abans) $('h1,h2', p).focus({ preventScroll: true })
+    if (id !== 'fitxa' && !p.dataset.pas && /^(pas-|prova)/.test(pare)) $('.ample', p).insertAdjacentHTML('beforeend', '<nav class="anar retorn"><a class="boto llest" href="#' + pare + '">← ' + nomPare + '</a></nav>')
+    $('#v-passos').hidden = id === 'passos' || !!p.dataset.intro || pare === 'passos'; $('#v-consulta').hidden = id === 'consulta' || !!p.dataset.intro || pare === 'consulta'
+    document.title = $('h2', p).textContent + ' · ' + 'Premis Gaudí IE Coma Ruga'
+    scrollTo(0, 0); if (abans) $('h2', p).focus({ preventScroll: true })
   }
   addEventListener('hashchange', mostra)
 
@@ -55,19 +56,41 @@ if ($('.festival')) {
   const CLAU = 'premis-gaudi-passos', passos = $$('[data-pas]'); let marques = {}
   try { marques = JSON.parse(localStorage.getItem(CLAU)) || {} } catch {}
   const fet = n => { const c = $$('input[type=checkbox]', $('#pas-' + n)); return c.every(x => x.checked) }
+  const desa = () => { try { localStorage.setItem(CLAU, JSON.stringify(marques)) } catch {} }
   const pinta = () => {
     const f = passos.map((_, i) => fet(i + 1)), seg = f.indexOf(false) + 1
     $$('[data-fet]').forEach(a => { a.classList.toggle('fet', f[a.dataset.fet - 1]); a.classList.toggle('ara', +a.dataset.fet === seg) })
     passos.forEach((p, i) => { $('.segell', p).hidden = !f[i]; $('.anar .boto:last-child', p).classList.toggle('llest', f[i]) })
     const n = f.filter(Boolean).length, b = $('#seguent')
-    b.href = seg ? '#pas-' + seg : '#passos'; b.textContent = !seg ? 'Mireu els passos →' : n || seg > 1 ? 'Continueu pel pas ' + seg + ' →' : 'Comenceu pel pas 1 →'
-    $('#on-sou').textContent = !seg ? 'Heu acabat tots els passos!' : n ? 'Teniu ' + n + (n === 1 ? ' pas fet' : ' passos fets') + ' de ' + f.length + '.' : 'Us guiarem pas a pas.'
+    b.href = '#pas-' + (seg || f.length); b.textContent = !seg ? 'Aneu a la gala →' : n || seg > 1 ? 'Continueu pel pas ' + seg + ' →' : 'Comenceu pel pas 1 →'
+    $('#on-sou').textContent = !seg ? 'Heu acabat tots els passos!' : n ? 'Teniu ' + n + (n === 1 ? ' pas fet' : ' passos fets') + ' de ' + f.length + '.' : 'Aneu per ordre. Quan acabeu un pas, passeu al següent.'
   }
   passos.forEach((p, i) => $$('input[type=checkbox]', p).forEach((c, k) => {
     c.checked = !!marques[i + 1 + '.' + k]
-    c.onchange = () => { marques[i + 1 + '.' + k] = c.checked; try { localStorage.setItem(CLAU, JSON.stringify(marques)) } catch {} pinta() }
+    c.onchange = () => { marques[i + 1 + '.' + k] = c.checked; desa(); pinta() }
   }))
   pinta(); mostra()
+
+  /* Comprovació del pas 1: una pregunta cada vegada */
+  const PREG = [
+    ['Quant ha de durar el tràiler?', ['1 minut', 'Entre 3 i 5 minuts', '10 minuts'], 1, 'Mireu el tiquet «Un tràiler».'],
+    ['De què ha d’anar?', ['Del que vulguem', 'D’un tema de la Sala III', 'De l’edat mitjana'], 1, 'Mireu el tiquet «Un tema».'],
+    ['Podem inventar-nos personatges?', ['Sí, però el context històric ha de ser correcte', 'Sí, i també podem inventar fets i dir que són reals', 'No, està prohibit'], 0, 'Mireu el tiquet «Història de debò».'],
+    ['Què hi ha d’haver al final del vídeo?', ['Res', 'Un resum de la pel·lícula', 'Els crèdits: noms, fonts i ús de la IA'], 2, 'Mireu el tiquet «Crèdits finals».'],
+    ['On lliurem el tràiler?', ['Al Classroom', 'A les xarxes socials', 'En un paper'], 0, 'Mireu el tiquet «Lliurament».']]
+  const caixa = $('#preguntes')
+  const pregunta = i => {
+    if (i === PREG.length) { caixa.innerHTML = '<p class="gros">Molt bé! Ja sabeu què heu de fer.</p><p>Torneu al pas 1 i marqueu les caselles.</p>'; return }
+    const [q, o, ok, pista] = PREG[i]
+    caixa.innerHTML = '<p class="on">Pregunta ' + (i + 1) + ' de ' + PREG.length + '</p><h3 class="gros" tabindex="-1">' + q + '</h3><div class="opcions">' + o.map(x => '<button type="button">' + x + '</button>').join('') + '</div><p class="resposta"></p>'
+    const r = $('.resposta', caixa), bs = $$('.opcions button', caixa)
+    bs.forEach((b, k) => b.onclick = () => {
+      if (k !== ok) { b.classList.add('mal'); b.disabled = true; r.innerHTML = '<strong>No és aquesta.</strong> Torneu-ho a provar. Pista: ' + pista + ' <a href="#essencial">Obriu l’essencial</a>'; return }
+      b.classList.add('be'); bs.forEach(x => x.disabled = true); r.innerHTML = '<strong>Correcte!</strong> <button type="button" class="boto">' + (i + 1 < PREG.length ? 'Pregunta següent →' : 'Acabeu →') + '</button>'
+      const s = $('button', r); s.onclick = () => { pregunta(i + 1); $('.gros', caixa).focus() }; s.focus()
+    })
+  }
+  pregunta(0)
 
   /* Fitxa d'inscripció: cinc fulls, d'un en un */
   const f = $('form'), con = !!EDICIO.connexio, ms = $('#missatge'), ints = $('#integrants'), fulls = $$('.full', f); let brut = false, full = 0
