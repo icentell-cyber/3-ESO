@@ -150,3 +150,4 @@ mark{color:inherit;background:none;padding:0 .18em;margin:0 -.1em;box-decoration
 @media(min-width:481px) and (max-width:820px){.album{grid-template-columns:1fr 1fr}.album>*{min-width:0}.int:not(.int-atles) .ample{width:66%;margin-inline:auto}.apartats{grid-template-columns:1fr 1fr}}
 .portada .dreta{justify-content:flex-start}.portada .tema{flex:1;align-content:space-evenly}.cercle path{vector-effect:non-scaling-stroke}.nota:has(b){height:auto;align-content:start}.nota:has(b) .cercle{inset:-10px 4px auto;width:calc(100% - 8px);height:78px}.nota small{margin-top:16px}
 @media(max-width:820px){.te-espiral .espiral{overflow:hidden}}
+.boli-vermell{font-size:24px;width:fit-content;padding-bottom:4px;background:linear-gradient(var(--vermell),var(--vermell)) 0 100%/100% 2.5px no-repeat;border-radius:0 0 40% 0/0 0 4px 0}.cap-ap .boli-vermell,.cap-ex .boli-vermell{font-size:27px;margin:8px 0}
