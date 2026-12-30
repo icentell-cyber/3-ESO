@@ -56,9 +56,9 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 @media(max-width:1000px){#wall .tema-llibre{grid-template-columns:1fr}.coberta{max-width:460px}}
 @media(max-width:600px){.tema-llibre .materials{grid-template-columns:1fr;gap:20px}}
 /* Pròpies de la Sala 3: quatre obres senceres. Els dos blocs tenen la mateixa mida; el marc s'ajusta a cada obra */
-#wall .portes{grid-template-columns:1.5fr 1.5fr 1.24fr .8fr;grid-template-rows:auto auto auto auto;gap:0 clamp(26px,2.9vw,46px);max-width:1340px;margin-left:auto;margin-right:auto}
+#wall .portes{grid-template-columns:1.5fr 1.5fr 1.24fr .9fr;grid-template-rows:auto auto auto;gap:0 clamp(26px,2.9vw,46px);max-width:1340px;margin-left:auto;margin-right:auto}
 #wall:has(.portes){max-width:1500px}
-#wall .portes a{display:grid;grid-row:span 4;grid-template-rows:subgrid;align-content:start}#wall .portes .marc{align-self:end}#wall .portes .note{max-width:320px;margin:0 auto}
+#wall .portes a{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}#wall .portes .marc{align-self:end}#wall .portes .note{max-width:320px;margin:0 auto}
 .frames .marc-colom,.frames .marc-serp{padding:8.73% 8.333%}.frames .marc-mapa{padding:9.02% 8.333%}.frames .marc-durer,.benvinguda .marc-durer{padding:11.75% 10.94%}
 .marc-colom::after,.marc-serp::after{background-image:url(../recursos/imatges/marc-venus.webp)}.marc-durer::after{background-image:url(../recursos/imatges/marc-carles.webp)}
 .frames .marc-colom img,.frames .marc-serp img{aspect-ratio:1189/786}.frames .marc-mapa img{aspect-ratio:1406/787}.frames .marc-durer img,.benvinguda .marc-durer img{aspect-ratio:602/788}
@@ -79,8 +79,10 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 .tela b{display:block;font:600 clamp(46px,5vw,76px)/1 Cinzel,serif;color:#f0cc8a;margin-bottom:8px}
 @media(max-width:1080px){#wall .portes{grid-template-columns:1fr 1fr;grid-template-rows:none;gap:0 44px;max-width:820px}#wall .portes a:nth-child(n+3){margin-top:52px}#wall .portes .marc-durer{width:70%;margin-inline:auto}.frames .marc-durer{padding:8.225% 7.658%}}
 @media(max-width:640px){#wall .portes{grid-template-columns:minmax(0,1fr);max-width:370px}#wall .portes a{display:block}#wall .portes a+a{margin-top:52px}#wall .porta-ritme{order:0}}
-/* Lliurament */
-#wall .tema-llibre .lliurament{margin:0;max-width:none;padding:14px 18px;border-left:4px solid #f0cc8a;background:#0000002e;border-radius:0 10px 10px 0;font-size:18px;text-wrap:pretty}
+/* Activitats: el títol i, al costat, com es lliuren */
+.tema-llibre .cap-act{display:flex;align-items:center;gap:10px 20px;margin:30px 0 10px}#wall .tema-llibre .cap-act h3{margin:0;flex:none}
+#wall .tema-llibre .cap-act p{margin:0;max-width:none;padding-left:20px;border-left:1px solid #f0cc8a;font:italic 500 17px/1.4 Playfair,Georgia,serif;color:#fae3c9;text-wrap:pretty}
+@media(max-width:760px){.tema-llibre .cap-act{flex-direction:column;align-items:flex-start}#wall .tema-llibre .cap-act p{padding-left:14px}}
 </style>
 </head>
 <body>
@@ -105,31 +107,30 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 const buides=()=>[['',''],['','']]
 const blocs={
 'conquesta-america':[
-{num:1,titol:'Les grans exploracions marítimes',text:'',pdf:'',pagines:0,portada:'',activitats:buides()},
-{num:2,titol:'La conquesta de Mèxic i del Perú',text:'',pdf:'',pagines:0,portada:'',activitats:buides()},
-{num:3,titol:'La colonització d’Amèrica',text:'',pdf:'',pagines:0,portada:'',activitats:buides()}],
+{num:1,titol:'Mar endins, cap al desconegut',text:'Les grans exploracions marítimes.',pdf:'',pagines:0,portada:'',activitats:buides()},
+{num:2,titol:'La caiguda de dos imperis',text:'La conquesta de Mèxic i del Perú.',pdf:'',pagines:0,portada:'',activitats:buides()},
+{num:3,titol:'Un continent amb nous amos',text:'La colonització d’Amèrica.',pdf:'',pagines:0,portada:'',activitats:buides()}],
 'cultures-precolombines':[
-{num:4,titol:'Les cultures maia i mexica',text:'',pdf:'',pagines:0,portada:'',activitats:buides()},
-{num:5,titol:'La cultura inca i el llegat indígena',text:'',pdf:'',pagines:0,portada:'',activitats:buides()}]}
+{num:4,titol:'Les ciutats que miraven el cel',text:'Les cultures maia i mexica.',pdf:'',pagines:0,portada:'',activitats:buides()},
+{num:5,titol:'Els fills del Sol i la memòria viva',text:'La cultura inca i el llegat indígena.',pdf:'',pagines:0,portada:'',activitats:buides()}]}
 
 const el=id=>document.getElementById(id)
 const rooms={
 top:['Sala 3','Qui explica la conquesta?','',[
-['conquesta-america','colom','desembarcament-colom','La conquesta d’Amèrica','Exploradors, conqueridors, imperis i ambicions. Descobreix com els europeus van arribar a Amèrica i van transformar la història del continent.','<i>El desembarcament de Colom</i>, John Vanderlyn, 1847. Oli sobre tela. Capitoli dels Estats Units, Washington. És una interpretació del segle XIX: el pintor no va viure els fets del 1492.','Colom, amb una espasa i un estendard, trepitja una platja amb els seus homes; uns indígenes s’ho miren entre els arbres'],
-['cultures-precolombines','serp','serp-bicefala','Les cultures precolombines','Abans de l’arribada dels europeus, Amèrica ja era un continent ple d’història. Descobreix les societats, les creences i els coneixements dels pobles que l’habitaven.','<i>Serp bicèfala</i>, autoria desconeguda, cap al 1400-1521. Mosaic de turquesa, art mexica i mixteca. British Museum, Londres.','Serp de mosaic de turquesa amb un cap a cada extrem i la boca oberta'],
-['taller-repas','mapa','mapa-juan-de-la-cosa','Taller de repàs','Reconstrueix les rutes, relaciona els personatges i posa a prova tot allò que has descobert durant el recorregut per aquesta sala.','<i>Carta mapamundi</i>, Juan de la Cosa, 1500. Manuscrit sobre pergamí. Museu Naval, Madrid.','Mapa del món antic, amb Amèrica en verd a l’esquerra'],
-['al-teu-ritme','durer','sant-jeroni-durer','Al teu ritme','Explora els continguts essencials de la sala amb materials visuals, activitats guiades i recursos adaptats al teu ritme d’aprenentatge.','<i>Sant Jeroni al seu estudi</i>, Albrecht Dürer, 1514. Gravat. The Metropolitan Museum of Art, Nova York.<b>Entra →</b>','Sant Jeroni escriu al seu estudi, amb un lleó i un gos adormits a terra']]],
-'conquesta-america':['Sala 3','La conquesta d’Amèrica','',[]],
-'cultures-precolombines':['Sala 3','Les cultures precolombines','',[]],
+['conquesta-america','colom','desembarcament-colom','L’or, la creu i l’espasa','','<i>El desembarcament de Colom</i>, John Vanderlyn, 1847. Oli sobre tela. Capitoli dels Estats Units, Washington. És una interpretació del segle XIX: el pintor no va viure els fets del 1492.','Colom, amb una espasa i un estendard, trepitja una platja amb els seus homes; uns indígenes s’ho miren entre els arbres'],
+['cultures-precolombines','serp','serp-bicefala','Abans que arribessin les naus','','<i>Serp bicèfala</i>, autoria desconeguda, cap al 1400-1521. Mosaic de turquesa, art mexica i mixteca. British Museum, Londres.','Serp de mosaic de turquesa amb un cap a cada extrem i la boca oberta'],
+['taller-repas','mapa','mapa-juan-de-la-cosa','Taller de repàs','','<i>Carta mapamundi</i>, Juan de la Cosa, 1500. Manuscrit sobre pergamí. Museu Naval, Madrid.','Mapa del món antic, amb Amèrica en verd a l’esquerra'],
+['al-teu-ritme','durer','sant-jeroni-durer','Al teu ritme','','<i>Sant Jeroni al seu estudi</i>, Albrecht Dürer, 1514. Gravat. The Metropolitan Museum of Art, Nova York.<b>Entra →</b>','Sant Jeroni escriu al seu estudi, amb un lleó i un gos adormits a terra']]],
+'conquesta-america':['Sala 3','L’or, la creu i l’espasa','La conquesta d’Amèrica',[]],
+'cultures-precolombines':['Sala 3','Abans que arribessin les naus','Les cultures precolombines',[]],
 'al-teu-ritme':['Sala 3','Al teu ritme','',[]]}
 const titles={top:'Sala 3'};for(const item of rooms.top[3])titles[item[0]]=item[3]
 
 const enllac=(bloc,f)=>f?' href="'+bloc+'/'+f+'" target="_blank" rel="noopener"':' role="link" aria-disabled="true"'
-const lliurament='<h3>Lliurament</h3><p class="lliurament"><b>Treball individual.</b> Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p>'
 const tema=(bloc,t)=>{const n='0'+t.num
 return '<article class="tema-llibre"><a class="coberta"'+(t.pdf?enllac(bloc,t.pdf):'')+' tabindex="-1" aria-hidden="true"><span class="marc">'+(t.portada?'<img src="'+bloc+'/'+t.portada+'" alt="">':'<span class="tela"><b>'+n+'</b>Portada de la presentació</span>')+'</span></a><div><h2><span class="num">'+n+'</span>'+t.titol+'</h2>'+(t.text?'<p class="de-que">'+t.text+'</p>':'<p class="de-que" hidden></p>')
 +'<a class="obre"'+enllac(bloc,t.pdf)+'><span>Obre la presentació<small>'+(t.pdf?'PDF · '+t.pagines+' diapositives':'Properament')+'</small></span><b aria-hidden="true">→</b></a>'
-+'<h3>Activitats per a la llibreta</h3><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(bloc,f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+(k+1):'Properament')+'</small></span></a></li>').join('')+'</ul>'+(t.activitats.some(a=>a[1])?lliurament:'')+'</div></article>'}
++'<div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p></div><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(bloc,f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+(k+1):'Properament')+'</small></span></a></li>').join('')+'</ul>'+'</div></article>'}
 const credits='<p class="credits">Imatges: Wikimedia Commons. Vanderlyn i Juan de la Cosa, domini públic. Dürer, The Metropolitan Museum of Art (CC0). Serp bicèfala, fotografia de <a href="https://commons.wikimedia.org/wiki/File:Double_headed_turquoise_serpentAztecbritish_museum.jpg" target="_blank" rel="noopener">Geni</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca" target="_blank" rel="noopener">CC BY-SA 4.0</a>, amb el fons ampliat.</p>'
 
 function visit(){
@@ -139,7 +140,7 @@ const r=rooms[id],wall=el('wall'),top=id==='top'
 document.title=(top?r[1]:titles[id])+' · Sala 3'
 document.body.classList.toggle('es-ritme',id==='al-teu-ritme')
 el('bar').innerHTML=top?'<a href="../">Torna al museu</a><span>Idees, imperis i fronteres</span>':'<a href="#top">Torna a la sala 3</a><a href="../">Museu</a>'
-wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(top?'<div class="frames portes">'+r[3].map(([key,marc,img,title,sub,note,alt])=>'<a href="'+(key==='taller-repas'?'taller/':'#'+key)+'"'+(key==='al-teu-ritme'?' class="porta-ritme"':'')+'><span class="marc marc-'+marc+'"><img alt="'+alt+'" src="imatges/'+img+'.jpg"></span><strong>'+title+'</strong><span class="sub">'+sub+'</span><span class="note">'+note+'</span></a>').join('')+'</div>'+credits:'')
+wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(r[2]?'<p class="intro">'+r[2]+'</p>':'')+(top?'<div class="frames portes">'+r[3].map(([key,marc,img,title,sub,note,alt])=>'<a href="'+(key==='taller-repas'?'taller/':'#'+key)+'"'+(key==='al-teu-ritme'?' class="porta-ritme"':'')+'><span class="marc marc-'+marc+'"><img alt="'+alt+'" src="imatges/'+img+'.jpg"></span><strong>'+title+'</strong>'+(sub?'<span class="sub">'+sub+'</span>':'')+'<span class="note">'+note+'</span></a>').join('')+'</div>'+credits:'')
 if(blocs[id])wall.insertAdjacentHTML('beforeend',blocs[id].map(t=>tema(id,t)).join(''))
 // el producte final va després dels dos blocs: al final del segon
 if(id==='cultures-precolombines')wall.append(el('tpl-producte').content.cloneNode(true))

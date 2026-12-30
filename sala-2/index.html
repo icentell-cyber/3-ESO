@@ -71,8 +71,10 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 .tela{display:grid;place-content:center;text-align:center;aspect-ratio:16/9;background:#3d0f1a;color:#fae3c9;font:500 clamp(16px,1.3vw,20px)/1.3 Instrument,sans-serif}
 .tela b{display:block;font:600 clamp(46px,5vw,76px)/1 Cinzel,serif;color:#f0cc8a;margin-bottom:8px}
 @media(max-width:900px){#wall .portes{grid-template-columns:1fr;max-width:370px;gap:44px}}
-/* Lliurament */
-#wall .tema-llibre .lliurament{margin:0;max-width:none;padding:14px 18px;border-left:4px solid #f0cc8a;background:#0000002e;border-radius:0 10px 10px 0;font-size:18px;text-wrap:pretty}
+/* Activitats: el títol i, al costat, com es lliuren */
+.tema-llibre .cap-act{display:flex;align-items:center;gap:10px 20px;margin:30px 0 10px}#wall .tema-llibre .cap-act h3{margin:0;flex:none}
+#wall .tema-llibre .cap-act p{margin:0;max-width:none;padding-left:20px;border-left:1px solid #f0cc8a;font:italic 500 17px/1.4 Playfair,Georgia,serif;color:#fae3c9;text-wrap:pretty}
+@media(max-width:760px){.tema-llibre .cap-act{flex-direction:column;align-items:flex-start}#wall .tema-llibre .cap-act p{padding-left:14px}}
 </style>
 </head>
 <body>
@@ -126,19 +128,18 @@ const reis=[
 const el=id=>document.getElementById(id)
 const rooms={
 top:['Sala 2','Qui té dret a governar?','',[
-['reis-catolics','mare','mare-de-deu-reis-catolics','Els Reis Catòlics','La construcció d’una monarquia','<i>La Mare de Déu dels Reis Catòlics</i>, anònim, cap al 1490. Museu del Prado, Madrid.'],
-['taller','agusti','visio-sant-agusti','Taller de repàs','Posa a prova els teus coneixements','<i>La visió de sant Agustí</i>, Vittore Carpaccio, 1502. Scuola di San Giorgio degli Schiavoni, Venècia.'],
-['ritme','jeroni','sant-jeroni','Al teu ritme','Una altra manera d’aprendre','<i>Sant Jeroni al seu estudi</i>, Antonello da Messina, cap al 1475. National Gallery, Londres.<b>Entra →</b>']]],
-'reis-catolics':['Sala 2','Els Reis Catòlics','La construcció d’una monarquia',[]],
+['reis-catolics','mare','mare-de-deu-reis-catolics','Una corona, dues reines','','<i>La Mare de Déu dels Reis Catòlics</i>, anònim, cap al 1490. Museu del Prado, Madrid.'],
+['taller','agusti','visio-sant-agusti','Taller de repàs','','<i>La visió de sant Agustí</i>, Vittore Carpaccio, 1502. Scuola di San Giorgio degli Schiavoni, Venècia.'],
+['ritme','jeroni','sant-jeroni','Al teu ritme','','<i>Sant Jeroni al seu estudi</i>, Antonello da Messina, cap al 1475. National Gallery, Londres.<b>Entra →</b>']]],
+'reis-catolics':['Sala 2','Una corona, dues reines','',[]],
 ritme:['Sala 2','Al teu ritme','',[]]}
 const titles={top:'Sala 2'};for(const item of rooms.top[3])titles[item[0]]=item[3]
 
 const enllac=f=>f?' href="reis-catolics/'+f+'" target="_blank" rel="noopener"':' role="link" aria-disabled="true"'
-const lliurament='<h3>Lliurament</h3><p class="lliurament"><b>Treball individual.</b> Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p>'
 const tema=(t,i)=>{const n='0'+(i+1)
 return '<article class="tema-llibre"><a class="coberta"'+(t.pdf?enllac(t.pdf):'')+' tabindex="-1" aria-hidden="true"><span class="marc">'+(t.portada?'<img src="reis-catolics/'+t.portada+'" alt="">':'<span class="tela"><b>'+n+'</b>Portada de la presentació</span>')+'</span></a><div><h2><span class="num">'+n+'</span>'+t.titol+'</h2>'+(t.text?'<p class="de-que">'+t.text+'</p>':'<p class="de-que" hidden></p>')
 +'<a class="obre"'+enllac(t.pdf)+'><span>Obre la presentació<small>'+(t.pdf?'PDF · '+t.pagines+' diapositives':'Properament')+'</small></span><b aria-hidden="true">→</b></a>'
-+'<h3>Activitats per a la llibreta</h3><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+(k+1):'Properament')+'</small></span></a></li>').join('')+'</ul>'+(t.activitats.some(a=>a[1])?lliurament:'')+'</div></article>'}
++'<div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p></div><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+(k+1):'Properament')+'</small></span></a></li>').join('')+'</ul>'+'</div></article>'}
 
 function visit(){
 let id=location.hash.slice(1);if(id==='taller')return location.replace('taller/') // el taller té pàgina pròpia: sala-2/taller/
@@ -147,7 +148,7 @@ const r=rooms[id],wall=el('wall'),top=id==='top'
 document.title=(top?r[1]:titles[id])+' · Sala 2'
 document.body.classList.toggle('es-ritme',id==='ritme')
 el('bar').innerHTML=top?'<a href="../">Torna al museu</a><span>Idees, imperis i fronteres</span>':'<a href="#top">Torna a la sala 2</a><a href="../">Museu</a>'
-wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(r[2]?'<p class="intro">'+r[2]+'</p>':'')+(top?'<div class="frames portes">'+r[3].map(([key,marc,img,title,sub,note])=>'<a href="'+(key==='taller'?'taller/':'#'+key)+'"'+(key==='ritme'?' class="porta-ritme"':'')+'><span class="marc marc-'+marc+'"><img alt="" src="imatges/'+img+'.jpg"></span><strong>'+title+'</strong><span class="sub">'+sub+'</span><span class="note">'+note+'</span></a>').join('')+'</div>':'')
+wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(r[2]?'<p class="intro">'+r[2]+'</p>':'')+(top?'<div class="frames portes">'+r[3].map(([key,marc,img,title,sub,note])=>'<a href="'+(key==='taller'?'taller/':'#'+key)+'"'+(key==='ritme'?' class="porta-ritme"':'')+'><span class="marc marc-'+marc+'"><img alt="" src="imatges/'+img+'.jpg"></span><strong>'+title+'</strong>'+(sub?'<span class="sub">'+sub+'</span>':'')+'<span class="note">'+note+'</span></a>').join('')+'</div>':'')
 if(id==='reis-catolics'){wall.insertAdjacentHTML('beforeend',reis.map(tema).join(''));wall.append(el('tpl-producte').content.cloneNode(true))
 const v=wall.querySelector('.viral');if('IntersectionObserver' in window)new IntersectionObserver(e=>v.classList.toggle('viu',e[0].isIntersecting),{threshold:.15}).observe(v)}
 if(id==='ritme')wall.append(el('tpl-ritme').content.cloneNode(true))

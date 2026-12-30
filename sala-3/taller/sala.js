@@ -16,14 +16,14 @@ Taller.sala({
     prova: { obligatori: true }
   },
   blocs: [
-    { nom: 'La conquesta d’Amèrica', temes: [
-      { id: 'exploracions', nom: 'Les grans exploracions marítimes' },
-      { id: 'mexic-peru', nom: 'La conquesta de Mèxic i del Perú' },
-      { id: 'colonitzacio', nom: 'La colonització d’Amèrica' }
+    { nom: 'L’or, la creu i l’espasa', temes: [
+      { id: 'exploracions', nom: 'Mar endins, cap al desconegut' },
+      { id: 'mexic-peru', nom: 'La caiguda de dos imperis' },
+      { id: 'colonitzacio', nom: 'Un continent amb nous amos' }
     ] },
-    { nom: 'Les cultures precolombines', temes: [
-      { id: 'maies-mexiques', nom: 'Les cultures maia i mexica' },
-      { id: 'inques-llegat', nom: 'La cultura inca i el llegat indígena' }
+    { nom: 'Abans que arribessin les naus', temes: [
+      { id: 'maies-mexiques', nom: 'Les ciutats que miraven el cel' },
+      { id: 'inques-llegat', nom: 'Els fills del Sol i la memòria viva' }
     ] }
   ]
 })
