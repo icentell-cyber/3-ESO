@@ -108,7 +108,7 @@ const buides=()=>[['',''],['','']]
 const blocs={
 'conquesta-america':[
 {num:1,titol:'Mar endins, cap al desconegut',text:'Espècies, rivalitats i un error de càlcul enorme: les grans exploracions marítimes.',pdf:'01-presentacio-mar-endins-cap-al-desconegut.pdf',pagines:17,portada:'portada-01.jpg',activitats:[['Un món per explorar','01-activitat-1-un-mon-per-explorar.pdf'],['Una inversió arriscada','01-activitat-2-una-inversio-arriscada.pdf']]},
-{num:2,titol:'La caiguda de dos imperis',text:'La conquesta de Mèxic i del Perú.',pdf:'',pagines:0,portada:'',activitats:buides()},
+{num:2,titol:'La caiguda de dos imperis',text:'La conquesta de Mèxic i del Perú.',pdf:'02-presentacio-la-caiguda-de-dos-imperis.pdf',pagines:17,portada:'portada-02.jpg',primera:3,activitats:[['Dos conqueridors, dues conquestes','02-activitat-3-dos-conqueridors-dues-conquestes.pdf'],['Una conquesta, dues versions','02-activitat-4-una-conquesta-dues-versions.pdf']]},
 {num:3,titol:'Un continent amb nous amos',text:'La colonització d’Amèrica.',pdf:'',pagines:0,portada:'',activitats:buides()}],
 'cultures-precolombines':[
 {num:4,titol:'Les ciutats que miraven el cel',text:'Les cultures maia i mexica.',pdf:'',pagines:0,portada:'',activitats:buides()},
@@ -130,7 +130,7 @@ const enllac=(bloc,f)=>f?' href="'+bloc+'/'+f+'" target="_blank" rel="noopener"'
 const tema=(bloc,t)=>{const n='0'+t.num
 return '<article class="tema-llibre"><a class="coberta"'+(t.pdf?enllac(bloc,t.pdf):'')+' tabindex="-1" aria-hidden="true"><span class="marc">'+(t.portada?'<img src="'+bloc+'/'+t.portada+'" alt="">':'<span class="tela"><b>'+n+'</b>Portada de la presentació</span>')+'</span></a><div><h2><span class="num">'+n+'</span>'+t.titol+'</h2>'+(t.text?'<p class="de-que">'+t.text+'</p>':'<p class="de-que" hidden></p>')
 +'<a class="obre"'+enllac(bloc,t.pdf)+'><span>Obre la presentació<small>'+(t.pdf?'PDF · '+t.pagines+' diapositives':'Properament')+'</small></span><b aria-hidden="true">→</b></a>'
-+'<div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p></div><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(bloc,f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+(k+1):'Properament')+'</small></span></a></li>').join('')+'</ul>'+'</div></article>'}
++'<div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p></div><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(bloc,f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+((t.primera||1)+k):'Properament')+'</small></span></a></li>').join('')+'</ul>'+'</div></article>'}
 const credits='<p class="credits">Imatges: Wikimedia Commons. Vanderlyn i Juan de la Cosa, domini públic. Dürer, The Metropolitan Museum of Art (CC0). Serp bicèfala, fotografia de <a href="https://commons.wikimedia.org/wiki/File:Double_headed_turquoise_serpentAztecbritish_museum.jpg" target="_blank" rel="noopener">Geni</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca" target="_blank" rel="noopener">CC BY-SA 4.0</a>, amb el fons ampliat.</p>'
 
 function visit(){
