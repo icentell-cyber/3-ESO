@@ -1,5 +1,6 @@
-/* Taller de repàs · la llibreta. PROPOSTA VISUAL (fase 1).
-   Els textos «Títol del joc», «Definició»… només ensenyen l'estructura. No hi ha cap contingut nou.
+/* Taller de repàs · la llibreta.
+   La web dels alumnes només ensenya el que ja hi ha de veritat (els «recursos» de cada sala) i els dibuixos que ja són a la seva carpeta.
+   Amb data-mostra (proposta.html) es veu també l'estructura de cada apartat, amb textos de mostra, i el nom de cada dibuix que falta.
    Estils: quadern.css · Imatges comunes: imatges.js · Dades de cada sala: sala-X/taller/quadern-sala.js */
 (() => {
 'use strict'
@@ -14,12 +15,12 @@ const APARTATS = [
 ]
 const PREPARANT = 'Estic preparant aquests apunts. Aviat els trobaràs aquí!'
 const IMG = {}
-let S, arrel, base
+let S, arrel, base, MOSTRA
 window.Quadern = {
   imatges: (carpeta, l) => { for (const [n, d] of Object.entries(l)) IMG[n] = { ...d, nom: n, carpeta } },
   sala: s => { S = s },
   cataleg: () => Object.values(IMG),
-  obre: () => { arrel = document.getElementById('quadern'); base = arrel.dataset.arrel || ''; fons(); addEventListener('hashchange', visita); if (lectura()) document.documentElement.classList.add('lletra-clara'); visita() }
+  obre: () => { arrel = document.getElementById('quadern'); base = arrel.dataset.arrel || ''; MOSTRA = 'mostra' in arrel.dataset; document.documentElement.classList.toggle('sense-mostra', !MOSTRA); fons(); addEventListener('hashchange', visita); if (lectura()) document.documentElement.classList.add('lletra-clara'); visita() }
 }
 const lectura = () => { try { return localStorage.getItem('taller:lletra-clara') === '1' } catch { return false } }
 const url = n => base + IMG[n].carpeta + n
@@ -84,6 +85,8 @@ const camp = (n, c) => `<label>${n}<input type="text" autocomplete="off" class="
 const qui = () => `<div class="dades-alumne">${camp('Nom')}${camp('Cognoms')}<label>Grup<select><option>Tria’l</option></select></label></div>`
 const cap = (a, text) => `<header class="cap-ap">${lloc(a.id + '.png')}<div><h1 tabindex="-1">${a.nom}</h1>${vermell(a)}<p class="llarg">${text}</p></div></header>`
 const filtre = (l, c) => `<div class="cerca"><label class="gran">${l}<input type="search" autocomplete="off" placeholder=" "></label><label>Tema<select><option>Tots els temes</option>${S.temes.map(t => `<option>${t.nom}</option>`).join('')}</select></label></div>`
+/* Text de la professora sobre els apunts voluntaris */
+const notaD = (l = 'D') => `<section class="lletra-sec"><b class="gran-lletra">${l}</b><div><h2 class="subt">Vols millorar la teva qualificació?</h2><div class="nota-profe llarg">${['Pots elaborar <b>voluntàriament</b> esquemes, resums, mapes conceptuals o apunts visuals per preparar la prova.', 'Els materials han de ser d’elaboració pròpia, estar escrits a mà a la llibreta i demostrar que has entès els continguts treballats.', 'Fes-ne una fotografia i lliura-la al Classroom.', 'La qualitat d’aquests materials es tindrà en compte en els arrodoniments de la qualificació.', 'Es valorarà especialment la selecció de les idees principals, la correcció dels continguts, la capacitat de síntesi i l’organització de la informació. No cal saber dibuixar bé per fer uns bons apunts.'].map(x => `<p>${x}</p>`).join('')}</div></div></section>`
 const INT = {
 ludoteca: a => [
   `${cap(a, 'Un joc per a cada tema. El pots repetir tantes vegades com vulguis: compta la millor nota.')}${lloc('ludoteca-passatemps.png', 'ample')}<div class="apunt"><h2>Com funciona?</h2><ol><li>Escriu el teu nom i tria el grup.</li><li>Juga fins al final.</li><li>Clica <b>Finalitza i envia</b>.</li></ol></div>`,
@@ -117,7 +120,7 @@ preparat: a => [
   <section class="lletra-sec"><b class="gran-lletra">A</b><div><h2 class="subt">Què entra a la prova?</h2><div class="esquema">${clau()}<ul class="llarg">${['Continguts imprescindibles', 'Conceptes bàsics', 'Personatges i fets', 'Obres d’art, mapes i documents', 'Presentacions que cal repassar'].map(x => `<li>${x}</li>`).join('')}</ul></div></div></section>
   <section class="lletra-sec"><b class="gran-lletra">B</b><div><h2 class="subt">Què he de saber fer?</h2><ul class="domini">${[1, 2, 3].map(i => `<li><span class="llarg">Una cosa que he de saber fer</span><button type="button" data-dom>Encara no</button></li>`).join('')}</ul></div></section>`,
   `<section class="lletra-sec"><b class="gran-lletra">C</b><div><h2 class="subt">Com puc estudiar?</h2><ul class="pestanyetes">${['Esquema de claus', 'Resum', 'Mapa conceptual', 'Taula comparativa', 'Línia del temps', 'Apunts visuals', 'Targetes de memòria'].map(x => `<li>${x}</li>`).join('')}</ul><p class="llarg">Cada tècnica tindrà la seva explicació i un model per mirar.</p></div></section>
-  <section class="lletra-sec"><b class="gran-lletra">D</b><div><h2 class="subt">Vols millorar la teva qualificació?</h2><div class="nota-profe llarg">${['Pots elaborar <b>voluntàriament</b> esquemes, resums, mapes conceptuals o apunts visuals per preparar la prova.', 'Els materials han de ser d’elaboració pròpia, estar escrits a mà a la llibreta i demostrar que has entès els continguts treballats.', 'Fes-ne una fotografia i lliura-la al Classroom.', 'La qualitat d’aquests materials es tindrà en compte en els arrodoniments de la qualificació.', 'Es valorarà especialment la selecció de les idees principals, la correcció dels continguts, la capacitat de síntesi i l’organització de la informació. No cal saber dibuixar bé per fer uns bons apunts.'].map(x => `<p>${x}</p>`).join('')}</div></div></section>${lloc('preparat-tecniques.png', 'ample')}`, ''],
+  ${notaD()}${lloc('preparat-tecniques.png', 'ample')}`, ''],
 'mes-enlla': a => [
   `${cap(a, 'Curiositats, pel·lícules, museus i llocs per continuar descobrint pel teu compte.')}${lloc('mes-enlla-records.png', 'ample')}
   ${mostra()}<article class="curiositat"><h2>Títol de la curiositat</h2><p class="segell">Fet documentat</p><p class="llarg">Aquí hi haurà la història, explicada en poques línies, i d’on surt.</p></article>`,
@@ -153,11 +156,13 @@ const triaTema = (a, t) => `<nav class="tria-tema" aria-label="Tema"><span>Tema:
 function visita() {
   const [x, y, z] = decodeURIComponent(location.hash.slice(1)).split('/')
   const a = ap(x), t = tema(x === 'tema' ? y : y === 'tema' ? z : ''); let titol, cos, menu = ''
-  if (a && t) {      // un apartat, filtrat per tema: el que hi ha de veritat
-    const r = materials(a.id, t.id); titol = a.nom + ' · ' + t.nom
+  if (a && (t || !MOSTRA)) {      // un apartat, sencer o d'un tema: només el que hi ha de veritat
+    const r = materials(a.id, t && t.id); titol = a.nom + (t ? ' · ' + t.nom : '')
     menu = separadors(a, t) + triaTema(a, t)
-    cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div><p class="mida-petita">${t.nom}</p><h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p></div></header>${r.length ? vermell(a) + r.map(material).join('') : `<p class="preparant">${PREPARANT}</p>`}<p class="marge">${fletxa()}<a href="#${a.id}">Mira com serà aquest apartat per dins</a></p>`,
-      `<div class="amb-dibuix parella">${dibuix(t.dibuixos[0])}${dibuix(t.dibuixos[1])}</div><h2 class="subt">Mentrestant, repassa amb les presentacions</h2><ol class="presentacions">${t.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener">${p.nom}</a></li>`).join('')}</ol>`)
+    const nota = a.id === 'preparat' ? notaD('').replace('<b class="gran-lletra"></b>', '').replace('lletra-sec', 'nota-sola') : ''
+    const pres = (t ? [t] : S.temes).map(x => `${t ? '' : `<h3 class="de-tema">${x.nom}</h3>`}<ol class="presentacions">${x.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener">${p.nom}</a></li>`).join('')}</ol>`).join('')
+    cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div>${t ? `<p class="mida-petita">${t.nom}</p>` : ''}<h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${r.length || !a.obligatori || !t ? vermell(a) : ''}</div></header>${r.map(material).join('')}${nota || (r.length ? '' : `<p class="preparant">${PREPARANT}</p>`)}${MOSTRA ? `<p class="marge">${fletxa()}<a href="#${a.id}">Mira com serà aquest apartat per dins</a></p>` : ''}`,
+      `${t ? `<div class="amb-dibuix parella">${dibuix(t.dibuixos[0])}${dibuix(t.dibuixos[1])}</div>` : ''}<h2 class="subt">Repassa amb les presentacions</h2>${pres}`)
   } else if (a) { titol = a.nom; menu = separadors(a) + triaTema(a)
     if (a.id === 'prova') cos = examen(a, false); else { const [e, d, c] = INT[a.id](a); cos = llibreta(e, d, 'int int-' + a.id + ' ' + (c || 'ratllat-full')) }
   } else if (t) { [titol, cos] = paginaTema(t); menu = triaTema(null, t) } else [titol, cos] = portada()
