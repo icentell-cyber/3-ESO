@@ -1,8 +1,7 @@
 /* EXPEDIENT 03 — EL SECRET DE VENUS
-   Imatges pendents: deseu el fitxer a exp-03/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
-   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   Arxiu gràfic incorporat.
    ATENCIÓ: aquest fitxer és públic. */
-const IMATGES_LLESTES = []
+const IMATGES_LLESTES = ["victima.webp","escena.webp","sospitos-a.webp","sospitos-b.webp","sospitos-c.webp","sospitos-d.webp","testimoni-1.webp","testimoni-2.webp","testimoni-3.webp","p1.webp","p2.webp","p3.webp","p4.webp","p5.webp","p6.webp","p7.webp","f2-primavera.webp","f2-primavera-detall.webp","f1-villa.webp","f3-naixement.webp","f3-naixement-detall.webp"]
 
 const CAS = {
   "num": "03",
@@ -68,7 +67,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Jacopo Vieri",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -105,7 +104,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Gabinet amb tres marcadors. 1 a terra, 2 a la taula i 3 al passadís.",
               "peu": "Recreació del joc. Els números grocs són per observar la foto.",
-              "llest": false
+              "llest": true
             }
           ],
           "text": [
@@ -187,7 +186,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Livia Altoviti",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -248,7 +247,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Giulio Spini",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -309,7 +308,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Viola Ridolfi",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -370,7 +369,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Dario Lanzi",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -482,7 +481,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Sandro Botticelli",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -540,7 +539,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat d’Angelo Poliziano",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -595,7 +594,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Lorenzo di Pierfrancesco de’ Medici",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -675,7 +674,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Programa de la festa",
               "peu": "P1 · El programa de la festa",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Primera escena, el jardí. Quatre figures reprodueixen d’esquerra a dreta l’ordre amb què apareixen a La primavera. Suprimim els altres personatges i mantenim l’ordre dels quatre escollits. La posició 1 és la de més a l’esquerra per al públic.</p><p>Segona escena, el mar. Zèfir hi torna a sortir i empeny la petxina de Venus amb l’alè.</p><p>Els actors només van arribar a representar el jardí.</p></details>"
@@ -693,7 +692,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Cinc tires de paper",
               "peu": "P2 · Quatre tires de paper dins una capsa",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Mercuri. Aparta els núvols.»</p><p>«Flora. Escampa les flors del vestit.»</p><p>«Venus. Presideix el jardí.»</p><p>«Zèfir. Entra entre els arbres.»</p><p>Hi ha una cinquena tira ratllada. «Cloris. De la boca et surten flors.» Al revers hi posa «Aquest paper queda fora de la representació».</p></details>"
@@ -711,7 +710,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Carta plegada",
               "peu": "P3 · El plec de la carta",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A l’exterior hi ha escrit «Per a qui al mar porta la deessa a la costa i al jardí s’acosta a la nimfa. Que no l’obri el qui aparta els núvols».</p><p>A l’interior, una altra mà ha afegit «Per lliurar després de la festa».</p></details>"
@@ -729,7 +728,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Fragment de carta",
               "peu": "P4 · El fragment que el poeta volia llegir",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Quan em preguntin si vull casar-me, tothom esperarà un sí. Tu ja saps que ens vam prometre fugir. Aquesta nit no vindré. Crema les cartes i oblida’m. Signat, la que abans es deia Cloris.»</p></details>"
@@ -747,7 +746,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Rebut amb una nota a sota",
               "peu": "P5 · El rebut dels músics",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Viola va pagar una peça extraordinària.</p><p>A sota, un músic va apuntar «El cosí del nuvi ens ha ofert el doble si ens quedem callats».</p><p>El director confirma que finalment van tocar.</p></details>"
@@ -765,7 +764,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració de la cantant",
               "peu": "P6 · La declaració de la cantant",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Jo ho mirava des del públic. La persona que acabava de sortir del gabinet va ocupar l’última marca de la dreta. No hi havia ningú més enllà. Al seu costat, una altra persona escampava flors.»</p></details>"
@@ -783,7 +782,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Nota sense firma",
               "peu": "P7 · La nota interceptada",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El missatger va portar al poeta un avís abans de començar la música.</p><p>«M’han ensenyat la còpia. Si la llegeixes, sabran que havíem de fugir i perdré la feina al taller del meu pare.»</p><p>No té signatura.</p></details>"
@@ -868,7 +867,7 @@ const CAS = {
               "proporcio": "319:207",
               "alt": "La primavera, de Botticelli",
               "peu": "La primavera · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f2-primavera-detall.webp",
@@ -876,7 +875,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall de La primavera",
               "peu": "La primavera · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Livia?</h2><p>«Duia la faldilla plena de flors.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/botticelli\">Sandro Botticelli →</a></p><h2>Què hi pots mirar?</h2><p>Obre la pintura sencera. Busca les quatre figures de <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>. No miris les altres. Qui queda a cada extrem?</p><p>Hi ha dues dones amb flors. A Cloris li surten de la boca. Flora les escampa des del vestit. Són la mateixa, abans i després de casar-se amb el vent.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.uffizi.it/opere/botticelli-primavera\" target=\"_blank\" rel=\"noopener noreferrer\">Galeries dels Uffizi | La primavera de Botticelli ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en italià. <b>Mercurio</b> és Mercuri, <b>Zefiro</b> és Zèfir i <b>nuvole</b> vol dir núvols. Un atribut és l’objecte o el gest que identifica un personatge.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/livia-altoviti\">Torna a la declaració de Livia →</a></p></div>"
@@ -894,7 +893,7 @@ const CAS = {
               "proporcio": "319:207",
               "alt": "La primavera, de Botticelli",
               "peu": "La primavera · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f2-primavera-detall.webp",
@@ -902,7 +901,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall de La primavera",
               "peu": "La primavera · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Giulio?</h2><p>«Havia d’arribar fins a un núvol pintat. El bastó pesava molt més del que sembla.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/botticelli\">Sandro Botticelli →</a><br><a class=\"enllac-intern\" href=\"#testimonis/poliziano\">Angelo Poliziano →</a></p><h2>Què hi pots mirar?</h2><p>Busca qui aixeca un bastó cap als núvols. Apunta a quin costat de la pintura és. Després torna a llegir el plec de <a class=\"enllac-intern\" href=\"#proves/p3\">P3</a>. Parla d’ell?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.uffizi.it/opere/botticelli-primavera\" target=\"_blank\" rel=\"noopener noreferrer\">Galeries dels Uffizi | La primavera de Botticelli ↗</a><details><summary>Necessites ajuda?</summary><p><b>Caduceo</b> és el bastó amb dues serps. <b>Estrema sinistra</b> vol dir a l’extrem esquerre.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/giulio-spini\">Torna a la declaració de Giulio →</a></p></div>"
@@ -919,7 +918,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Vil·la de Castello, fotografia actual",
               "peu": "La vil·la de Castello · Fotografia actual",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Viola?</h2><p>«Al primer quadre duia un vestit llarg.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/lorenzo\">Lorenzo di Pierfrancesco de’ Medici →</a></p><h2>Què hi pots mirar?</h2><p>Busca el cognom dels antics propietaris i el nom dels dos germans que van comprar la vil·la. Separa la casa del segle XV de les reformes i dels jardins posteriors.</p><p>La festa és inventada. No sabem si els dos quadres eren a la vil·la el 1490.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://villegiardinimedicei.it/wp-content/uploads/2024/09/ALLEGATI-Ville-Medicee.pdf#page=12\" target=\"_blank\" rel=\"noopener noreferrer\">Vil·les i jardins dels Medici | Fitxa de Castello, p. 12 del PDF ↗</a><details><summary>Necessites ajuda?</summary><p><b>Acquistata</b> vol dir comprada. <b>Fratelli</b> vol dir germans. <b>Giardino</b> vol dir jardí.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/viola-ridolfi\">Torna a la declaració de Viola →</a></p></div>"
@@ -937,7 +936,7 @@ const CAS = {
               "proporcio": "557:345",
               "alt": "El naixement de Venus, de Botticelli",
               "peu": "El naixement de Venus · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f3-naixement-detall.webp",
@@ -945,7 +944,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall d’El naixement de Venus",
               "peu": "El naixement de Venus · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Dario?</h2><p>«Al segon quadre havia d’inflar les galtes.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/botticelli\">Sandro Botticelli →</a><br><a class=\"enllac-intern\" href=\"#testimonis/poliziano\">Angelo Poliziano →</a></p><h2>Què hi pots mirar?</h2><p>Busca qui bufa i mira cap a on empeny la petxina. Aquest personatge també surt al jardí. Ha canviat de costat?</p><p>Fixa’t en Venus, damunt la petxina. En què és diferent de la Venus del jardí?</p><p>Els versos i la pintura ajuden a saber quin paper feia. No diuen a quina hora era a cada lloc. Per a això, mira <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.uffizi.it/opere/nascita-di-venere\" target=\"_blank\" rel=\"noopener noreferrer\">Galeries dels Uffizi | El naixement de Venus ↗</a><details><summary>Necessites ajuda?</summary><p><b>Venti</b> vol dir vents. <b>Soffio</b> vol dir buf.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/dario-lanzi\">Torna a la declaració de Dario →</a></p></div>"
@@ -1059,9 +1058,13 @@ const CAS = {
     }
   ],
   "credits": [
-    "Portades del joc recreades amb IA. Les proves P1–P7 són fictícies."
+    "Portades, escenes i retrats recreats amb IA. Els marcadors són moderns. Les proves P1–P7 són fictícies.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg\">La primavera, de Botticelli</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Villa_Reale_di_Castello.JPG\">Vil·la de Castello, fotografia actual</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg\">El naixement de Venus, de Botticelli</a> · commons.wikimedia.org · Reproducció o detall."
   ]
 }
 
 // Activa les imatges que ja s'han desat
 CAS.carpetes.forEach(c => c.documents.forEach(d => [...(d.imatges || []), ...(d.retrat ? [d.retrat] : [])].forEach(m => { if (IMATGES_LLESTES.includes(m.fitxer)) m.llest = true })))
+

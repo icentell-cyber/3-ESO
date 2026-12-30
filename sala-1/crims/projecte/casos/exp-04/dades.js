@@ -1,8 +1,7 @@
 /* EXPEDIENT 04 — EL QUADERN DESAPAREGUT
-   Imatges pendents: deseu el fitxer a exp-04/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
-   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   Arxiu gràfic incorporat.
    ATENCIÓ: aquest fitxer és públic. */
-const IMATGES_LLESTES = []
+const IMATGES_LLESTES = ["victima.webp","escena.webp","sospitos-a.webp","sospitos-b.webp","sospitos-c.webp","sospitos-d.webp","testimoni-1.webp","testimoni-2.webp","testimoni-3.webp","p1.webp","p2.webp","p3.webp","p4.webp","p5.webp","p6.webp","p7.webp","f1-reina-ors.webp","f1-reina-ors-detall.webp","f2-pala.webp","f2-pala-duquessa.webp","f2-pala-duc.webp","f4-castell.webp"]
 
 const CAS = {
   "num": "04",
@@ -68,7 +67,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Martino Riva",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -105,7 +104,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Taller de copista amb tres marcadors. 1 a terra, 2 a la taula i 3 a la finestra.",
               "peu": "Recreació del joc. Els números grocs són per observar la foto.",
-              "llest": false
+              "llest": true
             }
           ],
           "text": [
@@ -186,7 +185,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat d’Agostino Serra",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -247,7 +246,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Lucia Verri",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -308,7 +307,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Pietro Nava",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -369,7 +368,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat d’Isotta Bellini",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -481,7 +480,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Bonifacio Bembo",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -535,7 +534,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Ludovico Sforza, el Moro",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -591,7 +590,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Beatrice d’Este",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -672,7 +671,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Tira de paper escrita",
               "peu": "P1 · Una tira de paper",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p><span class=\"tira-text\">EGTAP LE | ATISSECEN ON | ADROC PAC</span></p><p>Llegiu cada grup de dreta a esquerra i conserveu l’ordre dels grups. És una convenció del joc.</p></details>"
@@ -690,7 +689,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Quatre fitxes amb dibuixos de taller",
               "peu": "P2 · Quatre fitxes de taller",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><div class=\"graella caixa\"><table><tr><th scope=\"col\">Fitxa</th><th scope=\"col\">Què hi diu</th></tr><tr><td>Carro A</td><td>Fa sis passes si algú l’arrossega tota l’estona amb una corda tibant.</td></tr><tr><td>Carro B</td><td>Un mecanisme preparat abans de començar fa girar les rodes quan s’allibera el fre. Recorre sis passes sense cap persona al costat.</td></tr><tr><td>Carro C</td><td>Les rodes són decoratives. Cal que dues persones el portin a coll.</td></tr><tr><td>Esbós del patge</td><td>La capa tapa les rodes i a l’esquena hi ha una portella.</td></tr></table></div><p>El sastre només ha brodat dos punys. Per a Lucia ha resseguit el contorn de la peça que indica el pal de la reina de F1. Per a Agostino, el contorn exterior de la carta sencera. Tots dos portaven la seva roba durant tot l’assaig.</p></details>"
@@ -708,7 +707,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Acta amb el que va veure el públic",
               "peu": "P3 · El que va veure el públic",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Observació verificada.</p><p>Durant la tercera estrofa, el patge va recórrer sis passes. No es veia què hi havia sota la capa ni darrere la cortina.</p><p>Dos convidats van declarar «El fuster devia ser allà sota». Cap dels dos el va veure entrar ni sortir.</p></details>"
@@ -726,7 +725,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Acta de la prova de l’assaig",
               "peu": "P4 · La prova de l’assaig",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Observació verificada.</p><p>Un ajudant va deixar anar el fre a l’inici de la tercera estrofa.</p><p>La corda d’arrossegament era dins d’un cofre tancat des d’abans de començar.</p><p>Al final de l’assaig es va obrir la portella i s’hi va trobar el mecanisme del carro B.</p></details>"
@@ -744,7 +743,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Pàgina del registre de Martino",
               "peu": "P5 · El registre de Martino",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Martino va donar en privat un amagatall fals diferent a cada sospitós per descobrir qui passava informació.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Nom</th><th scope=\"col\">Què li va dir</th></tr><tr><td>Agostino</td><td>«Darrere la còpia del retaule familiar»</td></tr><tr><td>Lucia</td><td>«Sota el seient del duc»</td></tr><tr><td>Pietro</td><td>«Al bagul de la capa»</td></tr><tr><td>Isotta</td><td>«Entre els llibres del cor»</td></tr></table></div><p>No van intercanviar aquestes dades abans de la sortida del sobre.</p></details>"
@@ -762,7 +761,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Carta sense firma",
               "peu": "P6 · El sobre obert pels guardes",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Cerqueu el quadern darrere la còpia on un sant posa la mà a l’espatlla del duc agenollat. Quan en tingueu la còpia, pagueu-me el que vam pactar.»</p><p>El missatge és anterior a l’assaig. Qui va passar la informació i qui va portar el sobre poden ser dues persones diferents.</p></details>"
@@ -780,7 +779,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Dues declaracions",
               "peu": "P7 · Dues declaracions verificades",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El cap de guàrdia va tenir Pietro i Isotta al davant, a la porta del castell, durant tota la tercera estrofa.</p><p>La cantant declara «Des de la primera nota fins als aplaudiments, algú em va aguantar la partitura a l’escenari. La partitura em tapava la cara de qui m’ajudava, però veia un cercle brodat al puny de la màniga».</p><p>El taller és a l’altra banda del pati.</p></details>"
@@ -888,7 +887,7 @@ const CAS = {
               "proporcio": "87:173",
               "alt": "La reina d’ors de la baralla Visconti-Sforza",
               "peu": "La reina d’ors · Carta sencera",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f1-reina-ors-detall.webp",
@@ -896,7 +895,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall de les mans de la reina",
               "peu": "La reina d’ors · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Agostino?</h2><p>«El meu puny seguia la forma de tota la carta.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/bembo\">Bonifacio Bembo →</a></p><h2>Què hi pots mirar?</h2><p>Ressegueix amb el dit la vora de la carta. Dibuixa’n la forma. Després ressegueix l’objecte que porta la reina i dibuixa’l al costat.</p><p>Compara els dos dibuixos amb <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> i <a class=\"enllac-intern\" href=\"#proves/p7\">P7</a>. Per saber si va estirar la corda, mira <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.themorgan.org/collection/tarot-cards/the-queen-of-coins\" target=\"_blank\" rel=\"noopener noreferrer\">Morgan Library & Museum | The Queen of Coins ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en anglès. <b>Queen</b> vol dir reina i <b>coins</b> vol dir monedes. En català, aquest pal s’anomena ors.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/agostino-serra\">Torna a la declaració d’Agostino →</a></p></div>"
@@ -914,7 +913,7 @@ const CAS = {
               "proporcio": "87:173",
               "alt": "La reina d’ors de la baralla Visconti-Sforza",
               "peu": "La reina d’ors · Carta sencera",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f1-reina-ors-detall.webp",
@@ -922,7 +921,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall de les mans de la reina",
               "peu": "La reina d’ors · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Lucia?</h2><p>«El dibuix del meu puny surt d’una altra banda, de la reina de la baralla.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/beatrice\">Beatrice d’Este →</a><br><a class=\"enllac-intern\" href=\"#testimonis/bembo\">Bonifacio Bembo →</a></p><h2>Què hi pots mirar?</h2><p>Busca l’objecte que indica el pal. Compara aquesta reina amb una altra de la mateixa baralla. Què es manté i què canvia?</p><p>Una corona no diu quin pal és. Què ho diu? Dibuixa’n només el contorn.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.themorgan.org/collection/tarot-cards/the-queen-of-coins\" target=\"_blank\" rel=\"noopener noreferrer\">Morgan Library & Museum | The Queen of Coins ↗</a><a class=\"font-externa\" href=\"https://www.themorgan.org/collection/tarot-cards\" target=\"_blank\" rel=\"noopener noreferrer\">Morgan Library & Museum | Baralla Visconti-Sforza ↗</a><details><summary>Necessites ajuda?</summary><p><b>Cups</b> vol dir copes, <b>swords</b> vol dir espases, <b>staves</b> vol dir bastons i <b>coins</b> vol dir ors.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/lucia-verri\">Torna a la declaració de Lucia →</a></p></div>"
@@ -940,7 +939,7 @@ const CAS = {
               "proporcio": "165:230",
               "alt": "Pala Sforzesca",
               "peu": "Pala Sforzesca · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f2-pala-duquessa.webp",
@@ -948,7 +947,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall d’una dona agenollada",
               "peu": "Pala Sforzesca · Detall de la dreta",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Lucia?</h2><p>«Estudiava el pentinat de la duquessa.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/beatrice\">Beatrice d’Este →</a></p><h2>Què hi pots mirar?</h2><p>Busca la duquessa. Mira el pentinat, les perles i la tela del vestit.</p><p>El retaule confirma que el pentinat existeix. No diu on era Lucia durant l’assaig.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://pinacotecabrera.org/collezioni/collezione-on-line/madonna-in-trono-con-il-bambino-i-dottori-della-chiesa-e-la-famiglia-di-ludovico-il-moro-pala-sforzesca/\" target=\"_blank\" rel=\"noopener noreferrer\">Pinacoteca di Brera | Pala Sforzesca ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en italià. <b>Acconciatura</b> vol dir pentinat i <b>perle</b> vol dir perles.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/lucia-verri\">Torna a la declaració de Lucia →</a></p></div>"
@@ -966,7 +965,7 @@ const CAS = {
               "proporcio": "165:230",
               "alt": "Pala Sforzesca",
               "peu": "Pala Sforzesca · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f2-pala-duc.webp",
@@ -974,7 +973,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall d’un home agenollat i un sant",
               "peu": "Pala Sforzesca · Detall de l’esquerra",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Pietro?</h2><p>«El duc volia que el patge arribés fins al tron.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/ludovico\">Ludovico Sforza, el Moro →</a></p><h2>Què hi pots mirar?</h2><p>Busca el duc agenollat. Quin sant té al darrere? On li posa la mà? Compara-ho amb <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> i <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><p>Busca a la fitxa «manifesto di propaganda politica». Tria un gest o un vestit que ho expliqui.</p><p>El retaule és del segle XV. El comentari del museu és d’avui.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://pinacotecabrera.org/collezioni/collezione-on-line/madonna-in-trono-con-il-bambino-i-dottori-della-chiesa-e-la-famiglia-di-ludovico-il-moro-pala-sforzesca/\" target=\"_blank\" rel=\"noopener noreferrer\">Pinacoteca di Brera | Pala Sforzesca i comentari ↗</a><details><summary>Necessites ajuda?</summary><p><b>Manifesto di propaganda politica</b> vol dir una imatge feta per convèncer la gent que algú té poder. <b>Sant’Ambrogio</b> és sant Ambròs, el patró de Milà.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/pietro-nava\">Torna a la declaració de Pietro →</a></p></div>"
@@ -991,7 +990,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Pati del castell dels Sforza, fotografia actual",
               "peu": "El castell dels Sforza · Fotografia actual",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Isotta?</h2><p>«A la porta, amb Pietro.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/ludovico\">Ludovico Sforza, el Moro →</a></p><h2>Què hi pots mirar?</h2><p>Busca els patis i les portes a la guia. Separa l’edifici real del taller i de la tarima inventats.</p><p>La guia no diu on era Isotta. Quina prova ho pot dir?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.milanocastello.it/documents/d/castello-sforzesco/guida-musei-per-bimbi-al-castello-pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Castell dels Sforza | Guia de visita ↗</a><details><summary>Necessites ajuda?</summary><p><b>Cortile</b> vol dir pati. <b>Torre</b> vol dir torre. <b>Piazza d’Armi</b> és el pati gran.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/isotta-bellini\">Torna a la declaració d’Isotta →</a></p></div>"
@@ -1098,9 +1097,13 @@ const CAS = {
     }
   ],
   "credits": [
-    "Portades del joc recreades amb IA. Les proves P1–P7 són fictícies."
+    "Portades, escenes i retrats recreats amb IA. Els marcadors són moderns. Les proves P1–P7 són fictícies.",
+    "<a href=\"https://ica.themorgan.org/icaimages/6/m630.021.jpg\">La reina d’ors de la baralla Visconti-Sforza</a> · ica.themorgan.org · Reproducció o detall.",
+    "<a href=\"https://pinacotecabrera.org/wp-content/uploads/2024/11/Maestro-Pala-Sforzesca-scaled.jpg\">Pala Sforzesca</a> · pinacotecabrera.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:The_Duke%27s_Courtyard%2C_Castello_Sforzesco%2C_Milan.jpg\">Pati del castell dels Sforza, fotografia actual</a> · commons.wikimedia.org · Reproducció o detall."
   ]
 }
 
 // Activa les imatges que ja s'han desat
 CAS.carpetes.forEach(c => c.documents.forEach(d => [...(d.imatges || []), ...(d.retrat ? [d.retrat] : [])].forEach(m => { if (IMATGES_LLESTES.includes(m.fitxer)) m.llest = true })))
+

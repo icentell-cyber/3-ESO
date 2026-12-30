@@ -1,8 +1,7 @@
 /* EXPEDIENT 01 — MORT SOTA LA CÚPULA
-   Imatges pendents: deseu el fitxer a exp-01/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
-   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   Arxiu gràfic incorporat.
    ATENCIÓ: aquest fitxer és públic. */
-const IMATGES_LLESTES = []
+const IMATGES_LLESTES = ["f4-trinitat-volta.webp","f4-trinitat-base.webp","f3-porta-nord-conjunt.webp","f3-paradis-detall.webp"]
 
 const CAS = {
   "num": "01",
@@ -836,7 +835,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall de la part alta de La Trinitat de Masaccio",
               "peu": "La Trinitat · Detall de la part alta",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f4-trinitat-base.webp",
@@ -844,7 +843,7 @@ const CAS = {
               "proporcio": "3:1",
               "alt": "Detall de la part baixa de La Trinitat de Masaccio",
               "peu": "La Trinitat · Detall de la part baixa",
-              "llest": false
+              "llest": true
             }
           ]
         },
@@ -876,7 +875,7 @@ const CAS = {
               "proporcio": "31:51",
               "alt": "Porta Nord del baptisteri de Florència, vista de conjunt",
               "peu": "Porta Nord · Vista de conjunt",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f3-paradis-detall.webp",
@@ -884,7 +883,7 @@ const CAS = {
               "proporcio": "1:1",
               "alt": "Detall d’un requadre de la Porta del Paradís",
               "peu": "Porta del Paradís · Detall d’un requadre",
-              "llest": false
+              "llest": true
             }
           ]
         },
@@ -939,7 +938,7 @@ const CAS = {
               "proporcio": "31:51",
               "alt": "Porta Nord del baptisteri de Florència, vista de conjunt",
               "peu": "Porta Nord · Vista de conjunt",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f3-paradis-detall.webp",
@@ -947,7 +946,7 @@ const CAS = {
               "proporcio": "1:1",
               "alt": "Detall d’un requadre de la Porta del Paradís",
               "peu": "Porta del Paradís · Detall d’un requadre",
-              "llest": false
+              "llest": true
             }
           ]
         },
@@ -1077,7 +1076,10 @@ const CAS = {
     "<a href=\"https://commons.wikimedia.org/wiki/File%3ASanta_Maria_del_Fiore_%28Florence%29_-_Dome.jpg\">F2 · Cúpula · Yair Haklai</a> · Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · Mida reduïda.",
     "<a href=\"https://commons.wikimedia.org/wiki/File%3ATip_of_Brunelleschi%E2%80%99s_dome.jpg\">F2 · Llanterna · Maksim Sokolov (maxergon.com)</a> · Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · Mida reduïda.",
     "<a href=\"https://commons.wikimedia.org/wiki/File%3APorta_nord_del_battistero.JPG\">F3 · Porta Nord · Sailko</a> · Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by/2.5/\">CC BY 2.5</a> · Mida reduïda.",
-    "<a href=\"https://commons.wikimedia.org/wiki/File%3ALorenzo_ghiberti%2C_porta_del_paradiso%2C_1425-52%2C_00.JPG\">F3 · Porta del Paradís · Sailko</a> · Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · Mida reduïda."
+    "<a href=\"https://commons.wikimedia.org/wiki/File%3ALorenzo_ghiberti%2C_porta_del_paradiso%2C_1425-52%2C_00.JPG\">F3 · Porta del Paradís · Sailko</a> · Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · Mida reduïda.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Masaccio%2C_trinit%C3%A0.jpg\">Detall de la part alta de La Trinitat de Masaccio</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Lorenzo_ghiberti_e_aiuti%2C_porta_nord_del_battistero_di_firenze%2C_01.JPG\">Porta Nord del baptisteri de Florència, vista de conjunt</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Porta_del_paradiso_dopo_il_restauro_09_storie_di_mos%C3%A8_2.jpg\">Detall d’un requadre de la Porta del Paradís</a> · commons.wikimedia.org · Reproducció o detall."
   ]
 }
 
@@ -1085,3 +1087,4 @@ const CAS = {
 CAS.carpetes[0].documents.push(CAS.carpetes[3].documents.find(d => d.id === 'p6'))
 // Activa les imatges pendents que ja s'han desat
 CAS.carpetes.forEach(c => c.documents.forEach(d => (d.imatges || []).forEach(m => { if (IMATGES_LLESTES.includes(m.fitxer)) m.llest = true })))
+

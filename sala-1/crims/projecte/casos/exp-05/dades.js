@@ -1,8 +1,7 @@
 /* EXPEDIENT 05 — EL TRETZÈ COMENSAL
-   Imatges pendents: deseu el fitxer a exp-05/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
-   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   Arxiu gràfic incorporat.
    ATENCIÓ: aquest fitxer és públic. */
-const IMATGES_LLESTES = []
+const IMATGES_LLESTES = ["victima.webp","escena.webp","sospitos-a.webp","sospitos-b.webp","sospitos-c.webp","sospitos-d.webp","testimoni-1.webp","testimoni-2.webp","testimoni-3.webp","p1.webp","p2.webp","p3.webp","p4.webp","p5.webp","p6.webp","p7.webp","f2-crucifixio.webp","f2-crucifixio-detall.webp","f1-sopar.webp","f1-sopar-detall.webp"]
 
 const CAS = {
   "num": "05",
@@ -68,7 +67,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Jacopo Neri",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -105,7 +104,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Rebost amb tres marcadors. 1 a terra, 2 a la màniga i 3 a la porta.",
               "peu": "Recreació del joc. Els números grocs són per observar la foto.",
-              "llest": false
+              "llest": true
             }
           ],
           "text": [
@@ -188,7 +187,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Marta Lodi",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -249,7 +248,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Fra Leone",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -310,7 +309,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Bernardo Valli",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -371,7 +370,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Bianca Valli",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -458,7 +457,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Leonardo da Vinci",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -514,7 +513,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Giovanni Donato Montorfano",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -568,7 +567,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Luca Pacioli",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -647,7 +646,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Quadrícula de vuit per vuit",
               "peu": "P1 · El plànol del joc",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Dibuixeu una quadrícula de vuit per vuit quadrats. L’origen és la cantonada inferior esquerra.</p><p>El mural del sopar ocupa tota la vora superior i la Crucifixió és a baix. La testimoni és a (0,0).</p><p>Dividiu l’amplada de la imatge completa de F1 en vuit parts iguals. Allargueu dues línies del sostre fins que es trobin i baixeu en vertical fins a la base del mural. Traslladeu aquest senyal a la quadrícula, a la divisió més propera de la vora superior.</p></details>"
@@ -665,7 +664,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració de la testimoni",
               "peu": "P2 · La línia de visió",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>La testimoni explica «Quan va seure, el centre del respatller va quedar alineat amb el senyal que hi havia sota el punt de fuga».</p><p>Uniu la testimoni amb el senyal. Les quatre cadires són a la fila horitzontal y = 4. Només una té el centre sobre aquesta línia.</p></details>"
@@ -683,7 +682,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Llista del notari",
               "peu": "P3 · Les cadires",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A la fila y = 4, les cadires estan a x = 1, 2, 3 i 4.</p><p>El notari va copiar l’ordre mirant des del mural del sopar cap a la Crucifixió. D’esquerra a dreta va escriure «Marta, Bianca, Bernardo, Leone».</p></details>"
@@ -701,7 +700,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Acta de l’inspector sobre les finestres",
               "peu": "P4 · Una obertura sospitosa",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>L’inspector va passar la mà per les tres finestres que hi ha dins la pintura. Va tocar una superfície contínua.</p><p>Entre el passadís i el pati no hi ha cap altra obertura en la direcció indicada pel proveïdor.</p></details>"
@@ -719,7 +718,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Rebuts del blat",
               "peu": "P5 · El blat perdut",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El convent va pagar 18 sacs. Sis rebuts de tres sacs porten sis noms diferents.</p><p>Tots sis estan escrits amb la lletra de Bianca. Al revers hi ha la mateixa adreça, un magatzem arrendat pel proveïdor del convent. Arrendat vol dir llogat.</p><p>La inspecció hi troba els 18 sacs segellats.</p></details>"
@@ -737,7 +736,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Rebut de l’atrezzo",
               "peu": "P6 · Una comèdia amarga",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El rebut de l’atrezzo, signat per Leone, demana una bossa amb trenta fitxes per denunciar públicament «el traïdor». L’atrezzo són els objectes d’una obra de teatre.</p><p>El va cosignar la fornera dos dies abans de la mort. Cosignar vol dir signar al costat d’algú altre.</p><p>La bossa no conté diners del convent.</p></details>"
@@ -755,7 +754,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Nota de l’ajudant del notari",
               "peu": "P7 · La rectificació",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>L’ajudant del notari confirma l’ordre dels noms i que el notari tenia l’esquena tocant la paret del sopar.</p><p>Les quatre persones van ser identificades a les cadires.</p></details>"
@@ -829,7 +828,7 @@ const CAS = {
               "proporcio": "8:5",
               "alt": "La Crucifixió, de Montorfano",
               "peu": "La Crucifixió · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f2-crucifixio-detall.webp",
@@ -837,7 +836,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall del peu de la creu",
               "peu": "La Crucifixió · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Marta?</h2><p>«Des del meu lloc tenia el mural de les creus de cara.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/montorfano\">Giovanni Donato Montorfano →</a></p><h2>Què hi pots mirar?</h2><p>Busca les tres creus i el grup amb més gent. En quina paret de la sala és? Què té al davant?</p><p>Busca on va signar el pintor i quina data hi va posar.</p><p>Què pot confirmar aquesta pintura sobre el lloc on seia Marta? I què no?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/en/museum/the-works/the-crucifixion-donato-montorfano-1460-ca-1502-ca/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | La Crucifixió ↗</a><a class=\"font-externa\" href=\"https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-SPA.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | Guia en castellà del refectori ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa és en anglès. <b>Signed and dated</b> vol dir signada i datada. <b>South wall</b> vol dir paret sud.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/marta-lodi\">Torna a la declaració de Marta →</a></p></div>"
@@ -855,7 +854,7 @@ const CAS = {
               "proporcio": "44:23",
               "alt": "El Sant Sopar, de Leonardo da Vinci",
               "peu": "El Sant Sopar · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f1-sopar-detall.webp",
@@ -863,7 +862,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall d’uns comensals del Sant Sopar",
               "peu": "El Sant Sopar · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Fra Leone?</h2><p>«Busqueu a qui va vendre un amic. Jo volia que el missatge fos clar.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/leonardo\">Leonardo da Vinci →</a></p><h2>Què hi pots mirar?</h2><p>Mira les mans dels dotze. Qui estreny una bossa? Compara-la amb la bossa de <a class=\"enllac-intern\" href=\"#proves/p6\">P6</a>.</p><p>Llegeix també el vers de <a class=\"enllac-intern\" href=\"#arxiu/joan\">F4</a>. Quina relació hi ha entre la pintura, el vers i l’objecte trobat a terra?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | El Sant Sopar ↗</a><details><summary>Necessites ajuda?</summary><p>A la Bíblia, Judes ven Jesús per trenta monedes de plata. Per això la bossa i el número trenta el representen.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/fra-leone\">Torna a la declaració de Fra Leone →</a></p></div>"
@@ -888,7 +887,7 @@ const CAS = {
               "proporcio": "44:23",
               "alt": "El Sant Sopar, de Leonardo da Vinci",
               "peu": "El Sant Sopar · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f1-sopar-detall.webp",
@@ -896,7 +895,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall d’uns comensals del Sant Sopar",
               "peu": "El Sant Sopar · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Bernardo?</h2><p>«Des del passadís vaig veure Jacopo creuar el pati per la finestra del mig, just darrere del cap de Crist.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/leonardo\">Leonardo da Vinci →</a><br><a class=\"enllac-intern\" href=\"#testimonis/pacioli\">Luca Pacioli →</a></p><h2>Què hi pots mirar?</h2><p>Reconstrueix el que Bernardo diu que va veure. És compatible amb el que hi ha en aquesta paret?</p><p>Localitza el punt de fuga amb un regle. Per què creus que Leonardo el va posar en aquell lloc?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | El Sant Sopar ↗</a><a class=\"font-externa\" href=\"https://cenacolovinciano.org/wp-content/uploads/2024/11/Depliant-Cenacolo-SPA.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">Museu del Cenacolo Vinciano | Guia en castellà del refectori ↗</a><details><summary>Necessites ajuda?</summary><p>La <b>perspectiva</b> és la manera de dibuixar que fa veure profunditat. El <b>punt de fuga</b> és on es troben les línies que s’allunyen.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/bernardo-valli\">Torna a la declaració de Bernardo →</a></p></div>"
@@ -1015,9 +1014,12 @@ const CAS = {
     }
   ],
   "credits": [
-    "Portades del joc recreades amb IA. Les proves P1–P7 són fictícies."
+    "Portades, escenes i retrats recreats amb IA. Els marcadors són moderns. Les proves P1–P7 són fictícies.",
+    "<a href=\"https://cenacolovinciano.org/wp-content/uploads/2019/08/Museo-Cenacolo-Vinciano-Sitoweb-Crocefissione-Bramante-Donato-1.jpg\">La Crucifixió, de Montorfano</a> · cenacolovinciano.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg\">El Sant Sopar, de Leonardo da Vinci</a> · commons.wikimedia.org · Reproducció o detall."
   ]
 }
 
 // Activa les imatges que ja s'han desat
 CAS.carpetes.forEach(c => c.documents.forEach(d => [...(d.imatges || []), ...(d.retrat ? [d.retrat] : [])].forEach(m => { if (IMATGES_LLESTES.includes(m.fitxer)) m.llest = true })))
+

@@ -1,8 +1,7 @@
 /* EXPEDIENT 08 — EL FILÒSOF ASSASSINAT
-   Imatges pendents: deseu el fitxer a exp-08/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
-   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   Arxiu gràfic incorporat.
    ATENCIÓ: aquest fitxer és públic. */
-const IMATGES_LLESTES = []
+const IMATGES_LLESTES = ["victima.webp","escena.webp","sospitos-a.webp","sospitos-b.webp","sospitos-c.webp","sospitos-d.webp","testimoni-1.webp","testimoni-2.webp","testimoni-3.webp","p1.webp","p2.webp","p3.webp","p4.webp","p5.webp","p6.webp","p7.webp","f1-atenes.webp","f1-atenes-centre.webp","f2-disputa.webp","f2-disputa-centre.webp"]
 
 const CAS = {
   "num": "08",
@@ -68,7 +67,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Leone Albani",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -105,7 +104,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Gabinet de lectura amb tres marcadors. 1 a la cadira, 2 al manuscrit i 3 a la taula dels llibres.",
               "peu": "Recreació del joc. Els números grocs són per observar la foto.",
-              "llest": false
+              "llest": true
             }
           ],
           "text": [
@@ -188,7 +187,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat d’Andrea Neri",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -249,7 +248,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Giulia Conti",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -310,7 +309,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Paolo Rosi",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -371,7 +370,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Marcella Vico",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -458,7 +457,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Rafael Sanzio",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -514,7 +513,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Plató",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -568,7 +567,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat d’Aristòtil",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -646,7 +645,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Catàleg de quatre llibres",
               "peu": "P1 · Catàleg dels quatre volums",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><div class=\"graella caixa\"><table><tr><th scope=\"col\">Títol a la coberta</th><th scope=\"col\">Autor</th><th scope=\"col\">Matèria</th></tr><tr><td>Etica</td><td>Aristòtil</td><td>Filosofia</td></tr><tr><td>Leggi</td><td>Diversos</td><td>Dret</td></tr><tr><td>Rime</td><td>Diversos</td><td>Poesia</td></tr><tr><td>Timeo</td><td>Plató</td><td>Filosofia</td></tr></table></div><p>El catàleg segueix l’ordre alfabètic, no pas l’ordre d’entrada. Els títols són en italià, tal com apareixen a les cobertes.</p></details>"
@@ -664,7 +663,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració del porter",
               "peu": "P2 · Ordre dels visitants",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El porter no recorda l’ordre complet, però està segur de quatre coses.</p><p>«Paolo va entrar abans que Giulia.»</p><p>«Andrea va entrar abans que Marcella.»</p><p>«Entre la visita de Giulia i la de Marcella només hi va haver una altra persona.»</p><p>«Quan va arribar el torn de Marcella, ja n’havien sortit almenys dos.»</p></details>"
@@ -682,7 +681,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Full amb quatre dibuixos petits",
               "peu": "P3 · Les notes del professor",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Leone dibuixava un símbol per cada volum que rebia, seguint l’ordre d’entrada.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Torn</th><th scope=\"col\">Dibuix</th></tr><tr><td>Primer</td><td>Una balança</td></tr><tr><td>Segon</td><td>Una mà estesa cap endavant</td></tr><tr><td>Tercer</td><td>Un dit que assenyala amunt</td></tr><tr><td>Quart</td><td>Una lira</td></tr></table></div><p>Al peu del full hi diu «Tots quatre són a la sala de Rafael».</p></details>"
@@ -700,7 +699,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració de l’ajudant",
               "peu": "P4 · La veu de l’altra banda",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Declaració de l’ajudant del corredor.</p><p>«Vaig sentir el professor dir “No signaràs amb el teu nom el que no has traduït”. Tot seguit va cridar. Vaig pensar que s’enfadava, com sempre, i no hi vaig entrar.»</p><p>«Una estona abans m’havia creuat amb el visitant d’aquell torn. Anava encaputxat i no en vaig veure la cara. A la coberta del llibre que duia hi vaig llegir <b>TIMEO</b>.»</p><p>El crit coincideix amb l’agressió.</p></details>"
@@ -718,7 +717,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Plec lligat amb fil verd",
               "peu": "P5 · El plec verd",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El plec conté una traducció amb correccions al marge, datada sis mesos abans que es convoqués la plaça. La lletra és la de Giulia.</p><p>Al final d’un paràgraf hi ha una línia copiada dues vegades per error.</p><p>L’exemplar que es va presentar a la biblioteca repeteix la mateixa línia i incorpora, ja passades a net, totes les correccions del marge.</p></details>"
@@ -736,7 +735,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Carta amb la tinta esborrada",
               "peu": "P6 · La carta sense enviar",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Pagaré el doble per l’original amb fil verd. Si desapareix, ningú no podrà discutir qui mereix la plaça.»</p><p>La carta va aparèixer entre les pàgines d’un llibre de la botiga de Paolo. La signatura és una sola inicial mig esborrada, que sembla una A.</p></details>"
@@ -754,7 +753,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Full plegat i ganivet d’enquadernar",
               "peu": "P7 · La bossa de Marcella",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Els guàrdies hi van trobar un full plegat i un ganivet de tallar pell amb taques fosques. Marcella assegura que són de cola i de tint. No s’ha pogut comprovar.</p><p>El full és una llista de pells, fils i cola. És més petit que els fulls del manuscrit.</p><p>El full amb el nom de la persona que va traduir el text no ha aparegut.</p></details>"
@@ -828,7 +827,7 @@ const CAS = {
               "proporcio": "20:13",
               "alt": "L’escola d’Atenes, de Rafael",
               "peu": "L’escola d’Atenes · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f1-atenes-centre.webp",
@@ -836,7 +835,7 @@ const CAS = {
               "proporcio": "1:1",
               "alt": "Les dues figures centrals de L’escola d’Atenes",
               "peu": "L’escola d’Atenes · Les dues figures centrals",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Andrea?</h2><p>«L’Ètica, em sembla.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/aristotil\">Aristòtil →</a></p><h2>Què hi pots mirar?</h2><p>Analitza la parella central. Com relaciona el pintor el gest, el llibre i el pensament de cada filòsof?</p><p>Quins elements de l’arquitectura dirigeixen la mirada cap a ells?</p><p>La versió d’Andrea és compatible amb les notes del professor?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’escola d’Atenes ↗</a><details><summary>Necessites ajuda?</summary><p>La fitxa del museu és en italià. <b>Dito</b> vol dir dit i <b>palmo</b> vol dir palmell.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/andrea-neri\">Torna a la declaració d’Andrea →</a></p></div>"
@@ -861,7 +860,7 @@ const CAS = {
               "proporcio": "20:13",
               "alt": "L’escola d’Atenes, de Rafael",
               "peu": "L’escola d’Atenes · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f1-atenes-centre.webp",
@@ -869,7 +868,7 @@ const CAS = {
               "proporcio": "1:1",
               "alt": "Les dues figures centrals de L’escola d’Atenes",
               "peu": "L’escola d’Atenes · Les dues figures centrals",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Giulia?</h2><p>«Deia que el meu llibre era el de la mà estesa.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/rafael\">Rafael Sanzio →</a></p><h2>Què hi pots mirar?</h2><p>Identifica la figura a què es refereix Giulia. Quin títol llegeixes a la tapa?</p><p>Torna a l’esborrany de les <a class=\"enllac-intern\" href=\"#escena/elements\">anotacions de l’inspector</a>. Què hi diu Leone sense escriure cap nom?</p><p>Què pot demostrar una pintura sobre l’autoria d’una traducció?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’escola d’Atenes ↗</a><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/giulia-conti\">Torna a la declaració de Giulia →</a></p></div>"
@@ -887,7 +886,7 @@ const CAS = {
               "proporcio": "20:13",
               "alt": "L’escola d’Atenes, de Rafael",
               "peu": "L’escola d’Atenes · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f1-atenes-centre.webp",
@@ -895,7 +894,7 @@ const CAS = {
               "proporcio": "1:1",
               "alt": "Les dues figures centrals de L’escola d’Atenes",
               "peu": "L’escola d’Atenes · Les dues figures centrals",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Paolo?</h2><p>«El del dit que assenyala amunt no era el meu.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/plato\">Plató →</a></p><h2>Què hi pots mirar?</h2><p>Comprova si la frase de Paolo és compatible amb els documents del pas 4.</p><p>Tria un altre pensador de la pintura que es reconegui per una acció o per un objecte. Quina idea representa?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’escola d’Atenes ↗</a><details><summary>Necessites ajuda?</summary><p>A la fitxa, <b>Euclide</b> és Euclides, <b>Diogene</b> és Diògenes i <b>Pitagora</b> és Pitàgores.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/paolo-rosi\">Torna a la declaració de Paolo →</a></p></div>"
@@ -913,7 +912,7 @@ const CAS = {
               "proporcio": "20:13",
               "alt": "Disputa del Sagrament, de Rafael",
               "peu": "Disputa del Sagrament · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f2-disputa-centre.webp",
@@ -921,7 +920,7 @@ const CAS = {
               "proporcio": "1:1",
               "alt": "Centre de la Disputa del Sagrament",
               "peu": "Disputa del Sagrament · Detall del centre",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Marcella?</h2><p>«Els meus versos no surten al mig de la pintura dels filòsofs.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/rafael\">Rafael Sanzio →</a></p><h2>Què hi pots mirar?</h2><p>Investiga quines quatre parts del saber representa la sala i en quina paret és cadascuna. Quins objectes les identifiquen?</p><p>Compara la composició de la Disputa del Sagrament amb la de L’escola d’Atenes. Què ocupa el centre de cadascuna?</p><p>Per què un papa voldria veure juntes la raó i la fe a la seva biblioteca?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/disputa-del-ss--sacramento.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Disputa del Sagrament ↗</a><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | L’Estança de la Signatura ↗</a><details><summary>Necessites ajuda?</summary><p>La <b>Disputa</b> és un debat, no una baralla. El Santíssim Sagrament és el pa consagrat de la missa.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/marcella-vico\">Torna a la declaració de Marcella →</a></p></div>"
@@ -1033,9 +1032,12 @@ const CAS = {
     }
   ],
   "credits": [
-    "Portades del joc recreades amb IA. Les proves P1–P7 són fictícies."
+    "Portades, escenes i retrats recreats amb IA. Els marcadors són moderns. Les proves P1–P7 són fictícies.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg\">L’escola d’Atenes, de Rafael</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Disputa_del_Sacramento_%28Rafael%29.jpg\">Disputa del Sagrament, de Rafael</a> · commons.wikimedia.org · Reproducció o detall."
   ]
 }
 
 // Activa les imatges que ja s'han desat
 CAS.carpetes.forEach(c => c.documents.forEach(d => [...(d.imatges || []), ...(d.retrat ? [d.retrat] : [])].forEach(m => { if (IMATGES_LLESTES.includes(m.fitxer)) m.llest = true })))
+

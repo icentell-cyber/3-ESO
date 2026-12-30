@@ -1,8 +1,7 @@
 /* EXPEDIENT 09 — EL SANT SENSE CAP
-   Imatges pendents: deseu el fitxer a exp-09/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
-   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   Arxiu gràfic incorporat.
    ATENCIÓ: aquest fitxer és públic. */
-const IMATGES_LLESTES = []
+const IMATGES_LLESTES = ["victima.webp","escena.webp","sospitos-a.webp","sospitos-b.webp","sospitos-c.webp","sospitos-d.webp","testimoni-1.webp","testimoni-2.webp","testimoni-3.webp","p1.webp","p2.webp","p3.webp","p4.webp","p5.webp","p6.webp","p7.webp","f5-rodes.webp","f3-claus.webp","f3-claus-primer-pla.webp","f2-medalla.webp","f3-claus-fons.webp"]
 
 const CAS = {
   "num": "09",
@@ -68,7 +67,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Gaspare Lupo",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -105,7 +104,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Dipòsit amb tres marcadors. 1 al reliquiari, 2 a l’etiqueta i 3 a la porta interior.",
               "peu": "Recreació del joc. Els números grocs són per observar la foto.",
-              "llest": false
+              "llest": true
             }
           ],
           "text": [
@@ -185,7 +184,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Fra Tomàs",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -240,7 +239,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat d’Aurelia Costa",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -295,7 +294,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Matteo Orsini",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -350,7 +349,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Rosa Vitale",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -451,7 +450,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de L’apòstol Pere",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -499,7 +498,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Caradosso",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -547,7 +546,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Pietro Perugino",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -644,7 +643,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Certificat amb una firma",
               "peu": "P1 · El certificat del mercader",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Jo, Gaspare Lupo, dic que aquest tros va sortir de Sant Pere de Rodes i que va anar directament a Roma.»</p><p>Només hi ha la firma de Gaspare. L’espai per a l’altra firma és buit.</p></details>"
@@ -662,7 +661,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Quadern de viatge",
               "peu": "P2 · Quadern de viatge",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Gaspare hi va apuntar un vaixell de Barcelona a Gènova, una nit en una fonda i un transport amb animals.</p><p>No hi diu què portava a la capsa.</p></details>"
@@ -680,7 +679,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Dos contractes",
               "peu": "P3 · Les dues vendes",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Un ducat era una moneda. Els dos contractes són del mateix dia.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Qui compra</th><th scope=\"col\">Peça</th><th scope=\"col\">Paga</th></tr><tr><td>Matteo</td><td>R-17</td><td>60 ducats</td></tr><tr><td>Rosa</td><td>R-17</td><td>60 ducats</td></tr></table></div><p>Als dos contractes diu «Només per a vostè». Gaspare va cobrar els dos pagaments.</p></details>"
@@ -698,7 +697,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Bitllet de vaixell i acord",
               "peu": "P4 · El passatge",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>És un bitllet de vaixell per a una sola persona, Gaspare Lupo.</p><p>A la bossa de Gaspare hi ha els 120 ducats i un paper. Diu que la meitat dels diners són per a Aurelia.</p><p>No hi ha cap rebut que digui que ella ha cobrat.</p></details>"
@@ -716,7 +715,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Registre de quatre estoigs",
               "peu": "P5 · El registre dels estoigs",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><div class=\"graella caixa\"><table><tr><th scope=\"col\">Nom</th><th scope=\"col\">Davant</th><th scope=\"col\">Darrere</th></tr><tr><td>Tomàs</td><td>Dues claus</td><td>Temple amb dos arcs separats</td></tr><tr><td>Aurelia</td><td>Dues claus</td><td>Edifici amb dues torres</td></tr><tr><td>Matteo</td><td>Una petxina</td><td>Edifici amb dues torres</td></tr><tr><td>Rosa</td><td>Una petxina</td><td>Temple amb dos arcs separats</td></tr></table></div></details>"
@@ -734,7 +733,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració de l’escrivent",
               "peu": "P6 · El que va veure l’escrivent",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«La persona que va donar el cop es va girar. Vaig veure el <b>darrere</b> del seu estoig. Hi havia el mateix edifici que a la medalla de Caradosso.»</p></details>"
@@ -752,7 +751,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració del porter",
               "peu": "P7 · El que va veure el porter",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Una sola persona va sortir corrents. La vaig perdre de vista entre la gent de la sala. No li vaig veure la cara. Vaig veure el <b>davant</b> del seu estoig. Hi havia l’objecte que Jesús dona a Pere a la pintura de Perugino.»</p></details>"
@@ -830,7 +829,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Monestir de Sant Pere de Rodes, fotografia actual",
               "peu": "Sant Pere de Rodes · Fotografia actual",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Fra Tomàs?</h2><p>«N’he sentit explicar la història moltes vegades.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/pere\">L’apòstol Pere →</a></p><h2>Què hi pots mirar?</h2><p><b>La llegenda, resumida.</b> Un papa tenia por que robessin les relíquies de Roma. Tres monjos es van endur amb vaixell el cap i el braç dret de Pere. Van arribar a prop del cap de Creus.</p><p><b>L’Evangeli de Mateu.</b> «Tu ets Pere i sobre aquesta pedra edificaré la meva Església.» Al vers següent, Jesús li promet les claus del regne del cel.</p><p>L’Evangeli diu on és el cap de Pere? La llegenda ho demostra o només ho explica?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museunacional.cat/sites/default/files/dossier_sant_pere_de_rodes_i_el_mestre_de_cabestany_cat_0.pdf#page=16\" target=\"_blank\" rel=\"noopener noreferrer\">Museu Nacional d’Art de Catalunya | La llegenda de Rodes ↗</a><a class=\"font-externa\" href=\"https://www.vatican.va/news_services/liturgy/libretti/2013/20130629-libretto-santi-pietro-paolo.pdf#page=36\" target=\"_blank\" rel=\"noopener noreferrer\">Mateu 16,18–19 | Text en un llibret litúrgic modern ↗</a><details><summary>Necessites ajuda?</summary><p>La llegenda és en català, a la pàgina 16 del document. El text de Mateu és en italià. <b>Chiavi</b> vol dir claus.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/fra-tomas\">Torna a la declaració de Fra Tomàs →</a></p></div>"
@@ -848,7 +847,7 @@ const CAS = {
               "proporcio": "48:29",
               "alt": "El lliurament de les claus, de Perugino",
               "peu": "El lliurament de les claus · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f3-claus-primer-pla.webp",
@@ -856,7 +855,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall del primer pla",
               "peu": "El lliurament de les claus · Detall del primer pla",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Aurelia?</h2><p>«Per davant és igual que el del frare.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/perugino\">Pietro Perugino →</a></p><h2>Què hi pots mirar?</h2><p>La pintura es diu «El lliurament de les claus». Mira els dos homes del mig.</p><p>Què dona Jesús a Pere?</p><p>Busca a <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> quins dos estoigs tenen aquest dibuix al davant.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/parete-nord/storie-di-cristo/consegna-delle-chiavi.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Perugino, El lliurament de les claus ↗</a><details><summary>Necessites ajuda?</summary><p>Pere és l’home que està agenollat. La fitxa del museu és en italià. <b>Chiavi</b> vol dir claus.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/aurelia-costa\">Torna a la declaració d’Aurelia →</a></p></div>"
@@ -874,7 +873,7 @@ const CAS = {
               "proporcio": "1:1",
               "alt": "Revers d’una medalla amb un edifici",
               "peu": "Medalla fundacional de Sant Pere · Revers",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Matteo?</h2><p>«Hi ha el mateix edifici que a la medalla de Caradosso.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/caradosso\">Caradosso →</a></p><h2>Què hi pots mirar?</h2><p>Mira l’edifici de la medalla. Al mig hi ha una cúpula. Què hi ha a cada costat?</p><p>Dibuixa l’edifici amb tres formes senzilles.</p><p>Busca a <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a> quins dos estoigs tenen aquest edifici al darrere.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.nga.gov/artworks/44671-view-saint-peters-reverse\" target=\"_blank\" rel=\"noopener noreferrer\">National Gallery of Art | Vista de Sant Pere, revers ↗</a><a class=\"font-externa\" href=\"https://www.basilicasanpietro.va/es/san-pietro/la-basilica\" target=\"_blank\" rel=\"noopener noreferrer\">Basílica de Sant Pere | Història de la construcció ↗</a><details><summary>Necessites ajuda?</summary><p>Una <b>cúpula</b> és un sostre rodó. La fitxa de la medalla és en anglès. <b>Towers</b> vol dir torres.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/matteo-orsini\">Torna a la declaració de Matteo →</a></p></div>"
@@ -892,7 +891,7 @@ const CAS = {
               "proporcio": "48:29",
               "alt": "El lliurament de les claus, de Perugino",
               "peu": "El lliurament de les claus · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f3-claus-fons.webp",
@@ -900,7 +899,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall dels edificis del fons",
               "peu": "El lliurament de les claus · Detall del fons",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Rosa?</h2><p>«El vaig copiar del fons d’una pintura de Perugino.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/perugino\">Pietro Perugino →</a></p><h2>Què hi pots mirar?</h2><p>Mira el fons de la pintura. Hi ha un temple i dos arcs. Es toquen o estan separats?</p><p>Compara’l amb l’edifici de la <a class=\"enllac-intern\" href=\"#arxiu/medalla-aurelia\">medalla</a>. Són iguals?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/parete-nord/storie-di-cristo/consegna-delle-chiavi.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | Perugino, El lliurament de les claus ↗</a><details><summary>Necessites ajuda?</summary><p>Un <b>arc</b> és una porta molt gran, com les de l’antiga Roma.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/rosa-vitale\">Torna a la declaració de Rosa →</a></p></div>"
@@ -1007,9 +1006,13 @@ const CAS = {
     }
   ],
   "credits": [
-    "Portades del joc recreades amb IA. Les proves P1–P7 són fictícies."
+    "Portades, escenes i retrats recreats amb IA. Els marcadors són moderns. Les proves P1–P7 són fictícies.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Monasterio_Sant_Pere_de_Rodes.JPG\">Monestir de Sant Pere de Rodes, fotografia actual</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Entrega_de_las_llaves_a_San_Pedro_%28Perugino%29.jpg\">El lliurament de les claus, de Perugino</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://api.nga.gov/iiif/f3eb2764-7e93-436f-b9e5-7c3299823559/full/!800,800/0/default.jpg\">Revers d’una medalla amb un edifici</a> · api.nga.gov · Reproducció o detall."
   ]
 }
 
 // Activa les imatges que ja s'han desat
 CAS.carpetes.forEach(c => c.documents.forEach(d => [...(d.imatges || []), ...(d.retrat ? [d.retrat] : [])].forEach(m => { if (IMATGES_LLESTES.includes(m.fitxer)) m.llest = true })))
+

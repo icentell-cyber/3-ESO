@@ -1,8 +1,7 @@
 /* EXPEDIENT 07 — MORT ENTRE BASTIDES
-   Imatges pendents: deseu el fitxer a exp-07/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
-   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   Arxiu gràfic incorporat.
    ATENCIÓ: aquest fitxer és públic. */
-const IMATGES_LLESTES = []
+const IMATGES_LLESTES = ["victima.webp","escena.webp","sospitos-a.webp","sospitos-b.webp","sospitos-c.webp","sospitos-d.webp","testimoni-1.webp","testimoni-2.webp","testimoni-3.webp","p1.webp","p2.webp","p3.webp","p4.webp","p5.webp","p6.webp","p7.webp","f1-adam.webp","f1-adam-detall.webp","f2-diluvi.webp","f2-diluvi-detall.webp"]
 
 const CAS = {
   "num": "07",
@@ -68,7 +67,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Orazio Nelli",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -105,7 +104,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Magatzem de bastides amb tres marcadors. 1 a l’escala, 2 al mig full i 3 al mirall.",
               "peu": "Recreació del joc. Els números grocs són per observar la foto.",
-              "llest": false
+              "llest": true
             }
           ],
           "text": [
@@ -186,7 +185,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Nina Orsini",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -247,7 +246,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Taddeo Greco",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -308,7 +307,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Caterina Nelli",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -369,7 +368,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Silvio Fanti",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -481,7 +480,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Miquel Àngel Buonarroti",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -539,7 +538,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Juli II",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -593,7 +592,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Sixt IV",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -673,7 +672,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Fragment de dibuix i fitxa del venedor",
               "peu": "P1 · El full ofert al comprador",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El fragment correspon a una mà dreta anatòmica. Vol dir que és la mà dreta d’un cos.</p><p>La fitxa del venedor diu «Mà d’Adam, exactament com es veu a la volta, sense inversió». Invertir vol dir canviar la dreta per l’esquerra.</p></details>"
@@ -691,7 +690,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Rebut amb dues firmes",
               "peu": "P2 · L’encàrrec real",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Rebut signat per Nina i Taddeo.</p><p>«Dues còpies de taller, una del dret i l’altra invertida, per a un mostrari. Preu de les dues, quatre ducats.»</p><p>El ducat era una moneda.</p></details>"
@@ -709,7 +708,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Dues meitats d’un full",
               "peu": "P3 · El rastre del calc",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Un calc és una còpia feta resseguint un dibuix.</p><p>El mig full té dos forats al canell. El calc de Nina té els mateixos dos forats.</p><p>L’altra meitat del full era al sobre de l’encàrrec de P2. Els dos trossos encaixen.</p></details>"
@@ -727,7 +726,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Document de venda",
               "peu": "P4 · La venda",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El comprador aporta un document signat per Taddeo.</p><p>«Rebuts vuitanta ducats per l’original de Miquel Àngel. Si el pèrit rebutja l’autoria, tornaré avui el doble de la bestreta.»</p><p>La bestreta és el diner que es paga per avançat.</p></details>"
@@ -745,7 +744,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració del mosso",
               "peu": "P5 · El reflex del cop",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Al mirall vaig veure el braç que colpejava Orazio. A l’esquena de qui va donar el cop hi havia dues escenes, l’una damunt de l’altra. A dalt, Adam jeia a la meva esquerra. A baix, a la meva esquerra també, hi havia la gran lona que cobria un grup de gent sota la pluja. Us dic on ho veia jo al mirall.»</p></details>"
@@ -763,7 +762,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Registre del porter",
               "peu": "P6 · El registre de les carpetes",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El porter va comparar les cobertes amb els frescos abans de la reunió. A cada coberta hi havia la Creació d’Adam a dalt i el Diluvi a baix.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Nom</th><th scope=\"col\">Escena de dalt</th><th scope=\"col\">Escena de baix</th></tr><tr><td>Nina</td><td>Com a la volta</td><td>Com a la volta</td></tr><tr><td>Taddeo</td><td>Invertida</td><td>Com a la volta</td></tr><tr><td>Caterina</td><td>Com a la volta</td><td>Invertida</td></tr><tr><td>Silvio</td><td>Invertida</td><td>Invertida</td></tr></table></div><p>Invertida vol dir reflectida d’esquerra a dreta. Els dibuixos de les cobertes són independents dels fulls que examinava Orazio.</p></details>"
@@ -781,7 +780,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Nota del porter",
               "peu": "P7 · La comprovació del porter",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Les carpetes anaven fixades amb corretges segellades. Tots quatre segells continuaven intactes a la sortida.</p><p>El porter confirma que l’escala ja era a terra abans de la reunió.</p></details>"
@@ -870,7 +869,7 @@ const CAS = {
               "proporcio": "60:29",
               "alt": "La Creació d’Adam, de Miquel Àngel",
               "peu": "La Creació d’Adam · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f1-adam-detall.webp",
@@ -878,7 +877,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall d’Adam",
               "peu": "La Creació d’Adam · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Nina?</h2><p>«Vaig copiar la mà pel revers.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/miquel-angel\">Miquel Àngel Buonarroti →</a></p><h2>Què hi pots mirar?</h2><p>Mira l’escena sencera. A quin costat de la pintura jeu Adam? Posa el dit a l’espatlla i segueix el braç que estén. Quina mà és?</p><p>Compara-ho amb <a class=\"enllac-intern\" href=\"#proves/p1\">P1</a> i amb l’encàrrec de <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a>. Copiar és el mateix que enganyar?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/es/collezioni/musei/cappella-sistina/volta/storie-centrali/creazione-di-adamo.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | La Creació d’Adam ↗</a><details><summary>Necessites ajuda?</summary><p>Posa’t en la mateixa postura que Adam. Estén el braç que ell estén i mira quina mà has fet servir.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/nina-orsini\">Torna a la declaració de Nina →</a></p></div>"
@@ -904,7 +903,7 @@ const CAS = {
               "proporcio": "60:29",
               "alt": "La Creació d’Adam, de Miquel Àngel",
               "peu": "La Creació d’Adam · Vista general",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Taddeo?</h2><p>«És la mà d’Adam, exactament com es veu a la volta.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/juli\">Juli II →</a><br><a class=\"enllac-intern\" href=\"#testimonis/miquel-angel\">Miquel Àngel Buonarroti →</a></p><h2>Què hi pots mirar?</h2><p>Busca qui va encarregar la volta i quan es va acabar. Què es podia veure el novembre del 1512?</p><p>Compara la frase de Taddeo amb el braç d’Adam. Després mira <a class=\"enllac-intern\" href=\"#proves/p4\">P4</a>.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/volta.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | La volta ↗</a><details><summary>Necessites ajuda?</summary><p>La pàgina és en italià. <b>Volta</b> vol dir volta, el sostre corbat. <b>Ognissanti</b> vol dir Tots Sants.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/taddeo-greco\">Torna a la declaració de Taddeo →</a></p></div>"
@@ -929,7 +928,7 @@ const CAS = {
               "proporcio": "60:29",
               "alt": "La Creació d’Adam, de Miquel Àngel",
               "peu": "La Creació d’Adam · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f2-diluvi.webp",
@@ -937,7 +936,7 @@ const CAS = {
               "proporcio": "120:59",
               "alt": "El Diluvi universal, de Miquel Àngel",
               "peu": "El Diluvi universal · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f2-diluvi-detall.webp",
@@ -945,7 +944,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall del Diluvi universal",
               "peu": "El Diluvi universal · Detall",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Silvio?</h2><p>«Els copistes necessitaven el mirall dret.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/miquel-angel\">Miquel Àngel Buonarroti →</a></p><h2>Què hi pots mirar?</h2><p>Busca Adam a la Creació. Busca al Diluvi la gran lona que tapa un grup de gent. Apunta a quin costat de cada pintura són.</p><p>Compara-ho amb el que veia el mosso al mirall a <a class=\"enllac-intern\" href=\"#proves/p5\">P5</a>. Gira cada escena una sola vegada.</p><p>Fixa’t també en un home que carrega algú. En què s’assembla al cos d’Adam i en què no?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/volta/storie-centrali/diluvio-universale.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | El Diluvi universal ↗</a><a class=\"font-externa\" href=\"https://www.museivaticani.va/content/museivaticani/es/collezioni/musei/cappella-sistina/volta/storie-centrali/creazione-di-adamo.html\" target=\"_blank\" rel=\"noopener noreferrer\">Museus Vaticans | La Creació d’Adam ↗</a><details><summary>Necessites ajuda?</summary><p>Dibuixa un rectangle i fes-hi un punt on és Adam. Mira el full en un mirall. El punt és al mateix costat?</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/silvio-fanti\">Torna a la declaració de Silvio →</a></p></div>"
@@ -1052,9 +1051,12 @@ const CAS = {
     }
   ],
   "credits": [
-    "Portades del joc recreades amb IA. Les proves P1–P7 són fictícies."
+    "Portades, escenes i retrats recreats amb IA. Els marcadors són moderns. Les proves P1–P7 són fictícies.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Creaci%C3%B3n_de_Ad%C3%A1n.jpg\">La Creació d’Adam, de Miquel Àngel</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:The_Deluge_after_restoration.jpg\">El Diluvi universal, de Miquel Àngel</a> · commons.wikimedia.org · Reproducció o detall."
   ]
 }
 
 // Activa les imatges que ja s'han desat
 CAS.carpetes.forEach(c => c.documents.forEach(d => [...(d.imatges || []), ...(d.retrat ? [d.retrat] : [])].forEach(m => { if (IMATGES_LLESTES.includes(m.fitxer)) m.llest = true })))
+

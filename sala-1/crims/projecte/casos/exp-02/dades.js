@@ -1,8 +1,7 @@
 /* EXPEDIENT 02 — ELS COMPTES DEL BANQUER
-   Imatges pendents: deseu el fitxer a exp-02/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
-   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   Arxiu gràfic incorporat.
    ATENCIÓ: aquest fitxer és públic. */
-const IMATGES_LLESTES = []
+const IMATGES_LLESTES = ["victima.webp","escena.webp","sospitos-a.webp","sospitos-b.webp","sospitos-c.webp","sospitos-d.webp","testimoni-1.webp","testimoni-2.webp","testimoni-3.webp","p1.webp","p2.webp","p3.webp","p4.webp","p5.webp","p6.webp","p7.webp","f1-facana.webp","f1-capella.webp","f4-inscripcio.webp","f3-altar.webp","f3-altar-detall.webp","f2-paret-est.webp","f2-detall.webp"]
 
 const CAS = {
   "num": "02",
@@ -68,7 +67,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Niccolò Vanni",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -105,7 +104,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Cambra dels comptes amb tres marcadors. 1 a terra, 2 a la taula i 3 a la sortida del pati.",
               "peu": "Recreació del joc. Els números grocs són per observar la foto.",
-              "llest": false
+              "llest": true
             }
           ],
           "text": [
@@ -188,7 +187,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Bianca Vanni",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -249,7 +248,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Rinaldo Corsi",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -310,7 +309,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat d’Agnese Lotti",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -371,7 +370,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Neri Fabbri",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -458,7 +457,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Cosimo de’ Medici",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -512,7 +511,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Piero de’ Medici",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -568,7 +567,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Benozzo Gozzoli",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -647,7 +646,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Full del llibre de caixa de 1459",
               "peu": "P1 · Caixa dels encàrrecs",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Extracte de 1459. Un extracte és un resum dels moviments de diners. Totes les sortides són per a la mateixa capella i porten el vistiplau de Rinaldo Corsi.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Data</th><th scope=\"col\">Rebut</th><th scope=\"col\">Concepte</th><th scope=\"col\">Florins</th></tr><tr><td></td><td></td><td>Saldo inicial</td><td>100</td></tr><tr><td>03/08</td><td>R17</td><td>Preparació del mur</td><td>24</td></tr><tr><td>10/08</td><td>R18</td><td>Pigments i pa d’or</td><td>32</td></tr><tr><td>21/11</td><td>R19</td><td>Retirada definitiva de tots els caps alats vermells de la zona de l’altar</td><td>18</td></tr><tr><td>30/11</td><td>R20</td><td>Desmuntatge de bastides</td><td>12</td></tr><tr><td></td><td></td><td>Saldo de tancament</td><td>14</td></tr></table></div><p>La caixa es va segellar fins a la revisió. Avui, en obrir-la, hi ha 14 florins.</p><p>El saldo són els diners que queden. El pa d’or són làmines molt fines d’or. Les bastides són les plataformes per treballar enlaire.</p></details>"
@@ -665,7 +664,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Pàgines d’un quadern de feina",
               "peu": "P2 · Quadern dels operaris",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Feines certificades, amb rebut i signatura dels treballadors.</p><p>R17 · R18 · R20</p><p>A la pàgina de R19 hi diu «Ordre en discussió. Cap operari enviat».</p><p>La revisió confirma que cap altre taller va intervenir i que no es van tornar a pintar els caps.</p></details>"
@@ -683,7 +682,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Rebut i registre de marques de proveïdors",
               "peu": "P3 · El taló del cobrament",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>El rebut R19 diu «Lliurat en mà a la persona titular de la marca de les dues claus creuades».</p><p>La caixa només paga al titular en persona. El registre de marques no hi posa noms, només oficis.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Marca</th><th scope=\"col\">Ofici de la persona titular</th></tr><tr><td>Una clau sola</td><td>Venda de pigments</td></tr><tr><td>Dues claus creuades</td><td>Cobrament i pagament de tallers</td></tr><tr><td>Una balança</td><td>Socis de la banca</td></tr></table></div></details>"
@@ -701,7 +700,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració manuscrita",
               "peu": "P4 · Declaració de l’ajudant",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«A la llum del pati vaig veure una capa grisa. La persona que fugia es va enganxar al ganxo de la porta. Una meitat del fermall va caure als meus peus. L’altra va quedar cosida a la capa. No vaig veure la cara.»</p></details>"
@@ -719,7 +718,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Nota del porter sobre les capes",
               "peu": "P5 · El penjador i les capes",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Just abans de la campanada, el porter va veure els quatre citats. Tots duien la capa posada i al penjador no n’hi havia cap.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Nom</th><th scope=\"col\">Fermall de la capa</th></tr><tr><td>Bianca</td><td>Fusta</td></tr><tr><td>Neri</td><td>Fusta</td></tr><tr><td>Rinaldo</td><td>Metall</td></tr><tr><td>Agnese</td><td>Metall</td></tr></table></div><p>El porter també va veure una taca vermella a la màniga de Neri. Ell assegura que és pigment.</p><p>Els dos fermalls de metall són del mateix orfebre. Un orfebre treballa els metalls. El fragment trobat a terra és de metall. El model és corrent.</p></details>"
@@ -737,7 +736,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració de la canviadora",
               "peu": "P6 · El taulell de canvi",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Declara la canviadora.</p><p>«Bianca era amb mi al taulell. Totes dues vam veure un home pel finestró durant tota la campanada, fins que l’ajudant va cridar. Duia la caputxa posada i no li vam veure la cara. El fermall de la capa li brillava amb el sol. Al taulell no hi havia ningú més.»</p><p>El finestró dona a l’extrem oposat del pati, lluny de la sortida de la cambra.</p></details>"
@@ -755,7 +754,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Informe de l’orfebre",
               "peu": "P7 · Informe de l’orfebre",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<p class=\"avis\">Aquest informe està segellat. Primer escriu a la llibreta la hipòtesi de l’apartat 02.</p><details class=\"transcripcio-prova segellat\"><summary>Ja he escrit la hipòtesi. Obre l’informe</summary><p>L’orfebre ha provat el fragment amb els dos fermalls metàl·lics.</p><p>El de Rinaldo es conserva sencer. A l’altre li falta una meitat. Les vores trencades i una ratlla gravada encaixen exactament amb el fragment recollit per l’ajudant.</p><p>Els guàrdies van retenir els quatre citats abans que s’intercanviessin cap peça de roba.</p></details>"
@@ -832,7 +831,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Façana del Palau Medici Riccardi",
               "peu": "El palau · Façana",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f1-capella.webp",
@@ -840,7 +839,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Interior de la capella dels Reis Mags",
               "peu": "La capella dels Reis Mags · Vista general",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Bianca?</h2><p>«Al taulell de canvi. Volia saber quant valien unes arracades.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/cosimo\">Cosimo de’ Medici →</a></p><h2>Què hi pots mirar?</h2><p>Compara la pedra de la planta baixa amb la dels pisos de dalt. Quina impressió havia de causar en un client de la banca?</p><p>Investiga qui va encarregar el palau, qui el va projectar i com s’entrava a la capella. Què ens diu això sobre l’ús polític de l’art?</p><p>La façana d’avui és més llarga que la del 1463. La família Riccardi la va ampliar al segle XVII.</p><p>El taulell de canvi és inventat pel joc. Què pot confirmar aquesta font sobre Bianca i què no?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://mediateca.palazzomediciriccardi.it/works_and_environment/facciata-ed-esterno/\" target=\"_blank\" rel=\"noopener noreferrer\">Mediateca del palau | La façana i l’exterior ↗</a><a class=\"font-externa\" href=\"https://www.palazzomediciriccardi.it/cappella-dei-magi/\" target=\"_blank\" rel=\"noopener noreferrer\">Palazzo Medici Riccardi | La capella dels Reis Mags ↗</a><details><summary>Necessites ajuda?</summary><p>Les fitxes són en italià. <b>Bugnato</b> és la pedra que sobresurt. <b>Committente</b> és qui encarrega l’obra. <b>Cappella</b> vol dir capella.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/bianca-vanni\">Torna a la declaració de Bianca →</a></p></div>"
@@ -857,7 +856,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall amb una inscripció pintada a la paret est de la capella",
               "peu": "La capella dels Reis Mags · Detall de la paret est",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Rinaldo?</h2><p>«La caixa quadra. Per saber què es va demanar al pintor, busqueu la correspondència dels Medici.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/piero\">Piero de’ Medici →</a></p><h2>Què hi pots mirar?</h2><p>Es conserven quatre cartes de l’estiu del 1459 sobre les pintures. A partir del resum de la mediateca, reconstrueix la discussió sobre els serafins. Qui hi va intervenir i com va acabar?</p><p>A la mateixa pàgina busca l’apartat de les inscripcions. Copia’n una i apunta on és.</p><p>Les paraules pintades són una font del segle XV. El resum de les cartes és un text d’avui. Quina diferència hi ha a l’hora de citar-los?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://mediateca.palazzomediciriccardi.it/works_and_environment/il-viaggio-dei-magi/\" target=\"_blank\" rel=\"noopener noreferrer\">Mediateca del palau | Il viaggio dei Magi. Imatges, inscripcions i estudi ↗</a><a class=\"font-externa\" href=\"https://mediateca.palazzomediciriccardi.it/works_and_environment/angeli-cantori-e-adoranti/\" target=\"_blank\" rel=\"noopener noreferrer\">Mediateca del palau | Angeli cantori e adoranti. Fotografies i cartes comentades ↗</a><a class=\"font-externa\" href=\"https://www.museobenozzogozzoli.it/scopri-benozzo-e-il-suo-museo/la-biografia-di-benozzo/firenze-e-san-gimignano/\" target=\"_blank\" rel=\"noopener noreferrer\">Museo Benozzo Gozzoli | L’encàrrec i la vida del pintor a Florència ↗</a><details><summary>Necessites ajuda?</summary><p><b>Lettere</b> vol dir cartes, <b>serafini</b> vol dir serafins i <b>iscrizioni</b> vol dir inscripcions. En llatí, <b>opus</b> vol dir obra i <b>semper</b> vol dir sempre.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/rinaldo-corsi\">Torna a la declaració de Rinaldo →</a></p></div>"
@@ -875,7 +874,7 @@ const CAS = {
               "proporcio": "3:4",
               "alt": "Espai de l’altar de la capella dels Reis Mags",
               "peu": "Els àngels de l’altar · Vista general",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f3-altar-detall.webp",
@@ -883,7 +882,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "Detall de la part alta de les parets de l’altar",
               "peu": "Els àngels de l’altar · Detall de la part alta",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Agnese?</h2><p>«Em van assegurar que els havien esborrat tots. Una ordre d’un Medici es compleix.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/piero\">Piero de’ Medici →</a><br><a class=\"enllac-intern\" href=\"#testimonis/gozzoli\">Benozzo Gozzoli →</a></p><h2>Què hi pots mirar?</h2><p>Observa la part alta de les parets, prop de l’altar. Aquest espai s’anomena scarsella. Descriu les figures que només tenen cap i ales.</p><p>Compara el que veus amb la versió d’Agnese i amb els documents del pas 4.</p><p>Les fotografies són d’avui. Quina altra informació et cal per saber què hi havia el 1463?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://mediateca.palazzomediciriccardi.it/works_and_environment/angeli-cantori-e-adoranti/\" target=\"_blank\" rel=\"noopener noreferrer\">Mediateca del palau | Angeli cantori e adoranti. Fotografies i cartes comentades ↗</a><details><summary>Necessites ajuda?</summary><p><b>Serafini</b> vol dir serafins i <b>cherubini</b> vol dir querubins. Busca a la fitxa el color de cadascun. <b>Quattro ali</b> vol dir quatre ales.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/agnese-lotti\">Torna a la declaració d’Agnese →</a></p></div>"
@@ -901,7 +900,7 @@ const CAS = {
               "proporcio": "5:4",
               "alt": "El viatge dels Reis Mags, paret est de la capella",
               "peu": "El viatge dels Reis Mags · Paret est",
-              "llest": false
+              "llest": true
             },
             {
               "src": "imatges/f2-detall.webp",
@@ -909,7 +908,7 @@ const CAS = {
               "proporcio": "1:1",
               "alt": "Detall del seguici a la paret est",
               "peu": "El viatge dels Reis Mags · Detall del seguici",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Neri?</h2><p>«Entre la gentada, un home porta lletres al barret. Jo sé qui és.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/gozzoli\">Benozzo Gozzoli →</a></p><h2>Què hi pots mirar?</h2><p>És una pintura mural, feta directament sobre la paret. Localitza l’home que descriu Neri i copia les lletres del barret. Per què un pintor es retrataria així?</p><p>Analitza dos detalls de la roba, dels animals o del paisatge. Quin missatge transmetien als convidats dels Medici?</p><p>Què demostra que Neri conegui aquesta pintura?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://mediateca.palazzomediciriccardi.it/works_and_environment/il-viaggio-dei-magi/\" target=\"_blank\" rel=\"noopener noreferrer\">Mediateca del palau | Il viaggio dei Magi. Imatges, inscripcions i estudi ↗</a><details><summary>Necessites ajuda?</summary><p>Busca a la fitxa l’apartat <b>iscrizioni</b> (inscripcions) i la paraula <b>copricapo</b> (barret). <b>Parete est</b> és la paret est. A F4 tens ajuda amb el llatí.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/neri-fabbri\">Torna a la declaració de Neri →</a></p></div>"
@@ -1021,6 +1020,13 @@ const CAS = {
     }
   ],
   "credits": [
-    "Portades del joc recreades amb IA. Les proves P1–P7 són fictícies."
+    "Portades, escenes i retrats recreats amb IA. Els marcadors són moderns. Les proves P1–P7 són fictícies.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Palazzo_Medici_in_Florence_Sep_2017.jpg\">Façana del Palau Medici Riccardi</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://www.museobenozzogozzoli.it/wp-content/uploads/2026/08/Cappella-dei-Magi-parete-con-pastori-212x300.jpg\">Interior de la capella dels Reis Mags</a> · www.museobenozzogozzoli.it · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Cappella_dei_magi%2C_primo_autoritratto_di_benozzo_gozzoli.jpg\">Detall amb una inscripció pintada a la paret est de la capella</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://www.museobenozzogozzoli.it/wp-content/uploads/2026/08/Cappella-dei-Magi-parete-con-altare-224x300.jpg\">Espai de l’altar de la capella dels Reis Mags</a> · www.museobenozzogozzoli.it · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Cappella_dei_magi%2C_angeli_in_adorazione_dx.jpg\">Detall de la part alta de les parets de l’altar</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Gozzoli_magi.jpg\">El viatge dels Reis Mags, paret est de la capella</a> · commons.wikimedia.org · Reproducció o detall."
   ]
 }
+

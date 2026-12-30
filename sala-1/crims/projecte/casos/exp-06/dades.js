@@ -1,8 +1,7 @@
 /* EXPEDIENT 06 — EL MESTRE DE LES PEDRES
-   Imatges pendents: deseu el fitxer a exp-06/imatges/ amb el nom previst i afegiu-ne el nom a IMATGES_LLESTES.
-   Mentre no hi és, la web en reserva l'espai buit i no el carrega.
+   Arxiu gràfic incorporat.
    ATENCIÓ: aquest fitxer és públic. */
-const IMATGES_LLESTES = []
+const IMATGES_LLESTES = ["victima.webp","escena.webp","sospitos-a.webp","sospitos-b.webp","sospitos-c.webp","sospitos-d.webp","testimoni-1.webp","testimoni-2.webp","testimoni-3.webp","p1.webp","p2.webp","p3.webp","p4.webp","p5.webp","p6.webp","p7.webp","f1-absis.webp","f3-cor.webp","f3-cor-costat.webp"]
 
 const CAS = {
   "num": "06",
@@ -68,7 +67,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Ottavio Bruni",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -105,7 +104,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Plataforma d’obres amb tres marcadors. 1 a la barana, 2 a les maquetes i 3 al calaix.",
               "peu": "Recreació del joc. Els números grocs són per observar la foto.",
-              "llest": false
+              "llest": true
             }
           ],
           "text": [
@@ -185,7 +184,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Pietro Bruni",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -240,7 +239,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Maddalena Serra",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -295,7 +294,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Luca Bellini",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -350,7 +349,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Caterina Valli",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -451,7 +450,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Giovanni Antonio Amadeo",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -499,7 +498,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Donato Bramante",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -549,7 +548,7 @@ const CAS = {
             "proporcio": "4:5",
             "alt": "Retrat de Vitruvi",
             "peu": "",
-            "llest": false
+            "llest": true
           },
           "dades": [
             [
@@ -644,7 +643,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Declaració de l’aprenenta",
               "peu": "P1 · Declaració de l’aprenenta",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>«Vaig veure bé la placa. L’arc de <b>dalt</b> era com el del finestral gran de la catedral. L’arc de <b>baix</b> era com el de San Satiro, darrere l’altar.»</p></details>"
@@ -662,7 +661,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Quatre plaques amb arcs gravats",
               "peu": "P2 · Quatre plaques",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><div class=\"graella caixa\"><table><tr><th scope=\"col\">Placa</th><th scope=\"col\">Arc de dalt</th><th scope=\"col\">Arc de baix</th></tr><tr><td>I</td><td>De mig punt</td><td>Apuntat</td></tr><tr><td>II</td><td>Apuntat</td><td>Apuntat</td></tr><tr><td>III</td><td>De mig punt</td><td>De mig punt</td></tr><tr><td>IV</td><td>Apuntat</td><td>De mig punt</td></tr></table></div><p>Un arc de mig punt és mitja circumferència. Un arc apuntat acaba en punxa.</p></details>"
@@ -680,7 +679,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Registre de les plaques",
               "peu": "P3 · El registre de les plaques",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Els candidats van rebre la placa per ordre d’arribada.</p><div class=\"graella caixa\"><table><tr><th scope=\"col\">Ordre</th><th scope=\"col\">Nom</th><th scope=\"col\">Placa</th></tr><tr><td>Primer</td><td>Luca</td><td>I</td></tr><tr><td>Segon</td><td>Pietro</td><td>II</td></tr><tr><td>Tercera</td><td>Maddalena</td><td>III</td></tr><tr><td>Quarta</td><td>Caterina</td><td>IV</td></tr></table></div></details>"
@@ -698,7 +697,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Dos plànols de rosasses",
               "peu": "P4 · Els dos plànols",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Hi ha dos plànols del projecte de les roses.</p><p>El primer té correccions. Al darrere hi ha el rebut del paper, a nom de Maddalena.</p><p>El segon és net, però té el mateix error que el primer. És una còpia.</p></details>"
@@ -716,7 +715,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Dos papers del calaix",
               "peu": "P5 · El calaix d’Ottavio",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>Primer paper. «El taller serà per a Caterina, pel projecte de les roses.»</p><p>Segon paper, escrit el matí del crim. «M’espero. Primer vull saber de qui és el projecte.»</p></details>"
@@ -734,7 +733,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Base d’una maqueta amb una etiqueta",
               "peu": "P6 · L’etiqueta de la maqueta",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A la maqueta de les roses hi ha una etiqueta amb el nom de Caterina. La cola encara és fresca.</p><p>A la fusta de sota hi ha una firma més antiga. És la de Maddalena.</p></details>"
@@ -752,7 +751,7 @@ const CAS = {
               "proporcio": "3:2",
               "alt": "Làpida i rebut",
               "peu": "P7 · La làpida",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<details class=\"transcripcio-prova\" open><summary>Text de la prova</summary><p>A la làpida diu «Aquí descansa, per fi, l’home que no ens deixava descansar».</p><p>Els treballadors la van encarregar fa dos mesos. Al rebut diu «Per al sopar de comiat».</p></details>"
@@ -808,7 +807,7 @@ const CAS = {
               "proporcio": "3:4",
               "alt": "Absis del Duomo de Milà, fotografia actual",
               "peu": "Absis del Duomo · Fotografia actual",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Pietro?</h2><p>«Si voleu entendre els arcs de la catedral, pregunteu a Amadeo.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/amadeo\">Giovanni Antonio Amadeo →</a></p><h2>Què hi pots mirar?</h2><p>Busca el finestral més gran. Segueix amb el dit la vora de fora, fins al punt més alt.</p><p>L’arc és rodó o acaba en punxa? Dibuixa’l.</p><p>Busca a <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> quines dues plaques tenen aquest arc a dalt.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://commons.wikimedia.org/wiki/File%3AApse_exterior-Duomo_%28Milan%29-2.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons | Fotografia de l’absis del Duomo ↗</a><a class=\"font-externa\" href=\"https://www.duomomilano.it/cultura-e-arte/la-cattedrale/\" target=\"_blank\" rel=\"noopener noreferrer\">Veneranda Fabbrica | La catedral de Milà ↗</a><details><summary>Necessites ajuda?</summary><p>La foto és d’avui, però aquesta part de la catedral ja existia el 1500. <b>Duomo</b> vol dir catedral.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/pietro-bruni\">Torna a la declaració de Pietro →</a></p></div>"
@@ -833,7 +832,7 @@ const CAS = {
               "proporcio": "3:4",
               "alt": "Interior de Santa Maria presso San Satiro, de cara a l’altar",
               "peu": "San Satiro · Vista de cara a l’altar",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Luca?</h2><p>«Si voleu entendre l’arc de San Satiro, pregunteu a Bramante.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/bramante\">Donato Bramante →</a></p><h2>Què hi pots mirar?</h2><p>Mira l’arc que hi ha darrere l’altar. Segueix-lo amb el dit d’una banda a l’altra.</p><p>L’arc és rodó o acaba en punxa? Dibuixa’l.</p><p>Busca a <a class=\"enllac-intern\" href=\"#proves/p2\">P2</a> quina de les plaques que et queden té aquest arc a baix.</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://commons.wikimedia.org/wiki/File%3AMilano_-_Santa_Maria_presso_San_Satiro_-_Interno_e_finto_coro_del_Bramante.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons | Fotografia de la nau i del cor ↗</a><details><summary>Necessites ajuda?</summary><p><b>Altare</b> vol dir altar. Un <b>arc de mig punt</b> és rodó, com mitja circumferència.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/luca-bellini\">Torna a la declaració de Luca →</a></p></div>"
@@ -851,7 +850,7 @@ const CAS = {
               "proporcio": "4:3",
               "alt": "El cor de San Satiro vist de costat",
               "peu": "San Satiro · Vista de costat",
-              "llest": false
+              "llest": true
             }
           ],
           "text": "<div class=\"acta entrada-arxiu\"><h2>Què va dir Caterina?</h2><p>«Vaig aprendre a dibuixar copiant obres de Bramante.»</p><h2>A qui ho hem preguntat?</h2><p><a class=\"enllac-intern\" href=\"#testimonis/bramante\">Donato Bramante →</a></p><h2>Què hi pots mirar?</h2><p>De cara, l’espai sembla que tingui gairebé deu metres de fons. De veritat no arriba a un metre. És un truc de perspectiva.</p><p>Dibuixar bé demostra que el projecte era de Caterina?</p><h2>Fonts per consultar</h2><a class=\"font-externa\" href=\"https://www.yesmilano.it/esplora/luoghi/chiesa-di-santa-maria-presso-san-satiro\" target=\"_blank\" rel=\"noopener noreferrer\">Ajuntament de Milà | Santa Maria presso San Satiro ↗</a><details><summary>Necessites ajuda?</summary><p>La <b>perspectiva</b> és una manera de dibuixar que fa veure profunditat. La fitxa és en italià. <b>Illusione ottica</b> vol dir il·lusió òptica.</p></details><p class=\"tornar\"><a class=\"enllac-intern\" href=\"#sospitosos/caterina-valli\">Torna a la declaració de Caterina →</a></p></div>"
@@ -958,9 +957,13 @@ const CAS = {
     }
   ],
   "credits": [
-    "Portades del joc recreades amb IA. Les proves P1–P7 són fictícies."
+    "Portades, escenes i retrats recreats amb IA. Els marcadors són moderns. Les proves P1–P7 són fictícies.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Apse_exterior-Duomo_%28Milan%29-2.jpg\">Absis del Duomo de Milà, fotografia actual</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:Milano_-_Santa_Maria_presso_San_Satiro_-_Interno_e_finto_coro_del_Bramante.jpg\">Interior de Santa Maria presso San Satiro, de cara a l’altar</a> · commons.wikimedia.org · Reproducció o detall.",
+    "<a href=\"https://commons.wikimedia.org/wiki/File:SanSatiroInteriors3_crop.jpg\">El cor de San Satiro vist de costat</a> · commons.wikimedia.org · Reproducció o detall."
   ]
 }
 
 // Activa les imatges que ja s'han desat
 CAS.carpetes.forEach(c => c.documents.forEach(d => [...(d.imatges || []), ...(d.retrat ? [d.retrat] : [])].forEach(m => { if (IMATGES_LLESTES.includes(m.fitxer)) m.llest = true })))
+
