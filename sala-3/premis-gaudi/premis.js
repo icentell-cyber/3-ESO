@@ -14,7 +14,7 @@ async function crida(dades) {
 const falla = e => e.clar ? e.message : 'No s’ha pogut connectar. Comproveu la connexió i torneu-ho a provar.'
 
 if ($('.festival')) {
-  const pes = EDICIO.jurat, llorer = '<svg class="llorer" viewBox="0 0 400 300" role="img" aria-label="Selecció oficial"><use href="#ll"/><g fill="currentColor" text-anchor="middle" font-family="Limelight"><text x="200" y="128" font-size="31">SELECCIÓ</text><text x="200" y="168" font-size="31">OFICIAL</text><text x="200" y="200" font-size="17">Premis Gaudí</text></g></svg>'
+  const pes = EDICIO.jurat, llorer = '<svg class="llorer" viewBox="0 0 400 300" role="img" aria-label="Selecció oficial"><use href="#ll"/><g fill="currentColor" text-anchor="middle" font-family="Righteous"><text x="200" y="128" font-size="31">SELECCIÓ</text><text x="200" y="168" font-size="31">OFICIAL</text><text x="200" y="200" font-size="17">Premis Gaudí</text></g></svg>'
   /* Selecció oficial */
   const fr = EDICIO.produccions
   $('#films').innerHTML = fr.length ? '<div class="films">' + fr.map(f => '<article class="film ombra"><div class="tk">' + (f.cartell ? '<img src="' + net(f.cartell) + '" alt="Cartell de ' + net(f.titol) + '" loading="lazy">' : '') + '<div>' + llorer + '<h3>' + net(f.titol) + '</h3><p>' + net(f.productora) + ' · ' + net(f.genere) + '</p><p>' + net(f.sinopsi) + '</p>' + (f.video ? '<p><a class="boto" href="' + net(f.video) + '" target="_blank" rel="noopener">Mira el tràiler</a></p>' : '') + '</div></div></article>').join('') + '</div>'
