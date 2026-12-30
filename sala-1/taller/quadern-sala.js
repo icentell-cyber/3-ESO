@@ -3,7 +3,7 @@
 Quadern.sala({
   id: 'sala-1', nom: 'Sala 1', titol: 'Qui fa circular les idees?', tornar: '../#top', museu: '../../',
   temes: [
-    { id: 'humanisme-renaixement', nom: 'Humanisme i Renaixement', color: 'groc', bloc: '../#crims',
+    { id: 'humanisme-renaixement', nom: 'Humanisme i Renaixement', color: 'rosa', bloc: '../#crims',
       paraules: ['mecenes', 'llibres', 'impremta', 'ciència', 'cúpules', 'estàtues'],
       dibuixos: ['cupula-florencia.png', 'home-vitruvi.png', 'david.png', 'impremta-gutenberg.png', 'retrats-humanistes.png', 'arquitectura-renaixentista.png'],
       presentacions: [
@@ -25,18 +25,18 @@ Quadern.sala({
   ]
 })
 Quadern.imatges('sala-1/taller/imatges/temes/humanisme-renaixement/', {
-  'cupula-florencia.png': { mida: [1024, 1536], fons: 't', alt: 'Dibuix de la cúpula de Santa Maria del Fiore, a Florència', on: 'Portada i pàgina del tema', que: 'Cúpula de Brunelleschi de Santa Maria del Fiore (Florència), amb la llanterna, vista des de fora. Esbós d’arquitecte a tinta negra, amb línies de construcció visibles i algunes fletxes sense text.' },
-  'home-vitruvi.png': { mida: [1024, 1024], fons: 't', alt: 'Esbós de l’Home de Vitruvi', on: 'Portada i pàgina del tema', que: 'Esbós a tinta inspirat en l’Home de Vitruvi de Leonardo: figura dins del cercle i del quadrat. Sense escriptura.' },
-  'david.png': { mida: [1024, 1536], fons: 't', alt: 'Esbós del David de Miquel Àngel', on: 'Portada i pàgina del tema', que: 'Esbós a tinta del bust i les espatlles del David de Miquel Àngel, de tres quarts, amb ombrejat de línies.' },
-  'impremta-gutenberg.png': { mida: [1024, 1024], fons: 't', alt: 'Dibuix d’una impremta de tipus mòbils', on: 'Pàgina del tema', que: 'Premsa de fusta del segle XV amb el cargol, la palanca i fulls penjats per assecar. Sense text llegible. Tinta negra.' },
-  'retrats-humanistes.png': { mida: [1536, 1024], fons: 't', alt: 'Tres retrats d’humanistes', on: 'Pàgina del tema', que: 'Tres retrats petits a tinta, de costat, com en un quadern de camp: Erasme de Rotterdam, Thomas More i Joan Lluís Vives, basats en els seus retrats d’època. Sense noms escrits.' },
-  'arquitectura-renaixentista.png': { mida: [1536, 1024], fons: 't', alt: 'Façana renaixentista amb columnes, arcs i frontó', on: 'Pàgina del tema', que: 'Façana renaixentista genèrica amb columnes, arcs de mig punt i frontó, dibuixada com un alçat d’arquitecte a tinta, amb línies de proporció. Sense text.' }
+  'cupula-florencia.png': { peu: 'Santa Maria del Fiore, Florència', mida: [1024, 1536], fons: 't', alt: 'Dibuix de la cúpula de Santa Maria del Fiore, a Florència', on: 'Portada i pàgina del tema', que: 'Cúpula de Brunelleschi de Santa Maria del Fiore (Florència), amb la llanterna, vista des de fora. Esbós d’arquitecte a tinta negra, amb unes quantes línies de construcció en vermell fi.' },
+  'home-vitruvi.png': { peu: 'Home de Vitruvi, Leonardo da Vinci', mida: [1024, 1024], fons: 't', alt: 'Esbós de l’Home de Vitruvi', on: 'Portada i pàgina del tema', que: 'Esbós a tinta inspirat en l’Home de Vitruvi de Leonardo: figura dins del cercle i del quadrat. Sense escriptura.' },
+  'david.png': { peu: 'David, Miquel Àngel', mida: [1024, 1536], fons: 't', alt: 'Esbós del David de Miquel Àngel', on: 'Portada i pàgina del tema', que: 'Esbós a tinta del bust i les espatlles del David de Miquel Àngel, de tres quarts, amb ombrejat de línies.' },
+  'impremta-gutenberg.png': { peu: 'La impremta de Gutenberg', mida: [1024, 1024], fons: 't', alt: 'Dibuix d’una impremta de tipus mòbils', on: 'Pàgina del tema', que: 'Premsa de fusta del segle XV amb el cargol, la palanca i fulls penjats per assecar. Sense text llegible. Tinta negra.' },
+  'retrats-humanistes.png': { peu: 'Erasme, Thomas More i Joan Lluís Vives', mida: [1536, 1024], fons: 't', alt: 'Tres retrats d’humanistes', on: 'Pàgina del tema', que: 'Tres retrats petits a tinta, de costat, com en un quadern de camp: Erasme de Rotterdam, Thomas More i Joan Lluís Vives, basats en els seus retrats d’època. Sense noms escrits.' },
+  'arquitectura-renaixentista.png': { peu: 'Columnes, arcs i frontó', mida: [1536, 1024], fons: 't', alt: 'Façana renaixentista amb columnes, arcs i frontó', on: 'Pàgina del tema', que: 'Façana renaixentista genèrica amb columnes, arcs de mig punt i frontó, dibuixada com un alçat d’arquitecte a tinta, amb línies de proporció. Sense text.' }
 })
 Quadern.imatges('sala-1/taller/imatges/temes/reforma-contrareforma/', {
-  'marti-luter.png': { mida: [1024, 1536], fons: 't', alt: 'Retrat de Martí Luter a tinta', on: 'Portada i pàgina del tema', que: 'Retrat a tinta de Martí Luter amb hàbit de monjo, basat en els retrats de Lucas Cranach, amb ombrejat de línies.' },
-  'biblia.png': { mida: [1024, 1024], fons: 't', alt: 'Bíblia antiga oberta', on: 'Portada i pàgina del tema', que: 'Bíblia gran del segle XVI, oberta, amb tanques metàl·liques i una cinta. Les línies de text són ratlles. Tinta negra.' },
-  'noranta-cinc-tesis.png': { mida: [1024, 1536], fons: 't', alt: 'Full de les 95 tesis clavat en una porta', on: 'Portada i pàgina del tema', que: 'Full gran clavat amb un clau en una porta de fusta d’església. El text són ratlles, sense lletres llegibles. Tinta negra.' },
-  'impremta-pamflets.png': { mida: [1024, 1024], fons: 't', alt: 'Impremta que fa pamflets', on: 'Pàgina del tema', que: 'Taller d’impremta del segle XVI amb una pila de pamflets acabats de fer i un full que surt de la premsa. Sense text llegible. Tinta negra.' },
-  'vatica.png': { mida: [1536, 1024], fons: 't', alt: 'Basílica de Sant Pere, al Vaticà', on: 'Pàgina del tema', que: 'Basílica de Sant Pere del Vaticà amb la cúpula, vista de cara. Esbós d’arquitecte a tinta negra, amb línies de construcció. Sense text.' },
-  'concili-trento.png': { mida: [1536, 1024], fons: 't', alt: 'Sessió del concili de Trento', on: 'Pàgina del tema', que: 'Assemblea de bisbes asseguts en semicercle dins d’una església, inspirada en els gravats del segle XVI del concili de Trento. Sense text. Tinta negra.' }
+  'marti-luter.png': { peu: 'Martí Luter', mida: [1024, 1536], fons: 't', alt: 'Retrat de Martí Luter a tinta', on: 'Portada i pàgina del tema', que: 'Retrat a tinta de Martí Luter amb hàbit de monjo, basat en els retrats de Lucas Cranach, amb ombrejat de línies.' },
+  'biblia.png': { peu: 'Una Bíblia', mida: [1024, 1024], fons: 't', alt: 'Bíblia antiga oberta', on: 'Portada i pàgina del tema', que: 'Bíblia gran del segle XVI, oberta, amb tanques metàl·liques i una cinta. Les línies de text són ratlles. Tinta negra.' },
+  'noranta-cinc-tesis.png': { peu: 'Les 95 tesis', mida: [1024, 1536], fons: 't', alt: 'Full de les 95 tesis clavat en una porta', on: 'Portada i pàgina del tema', que: 'Full gran clavat amb un clau en una porta de fusta d’església. El text són ratlles, sense lletres llegibles. Tinta negra.' },
+  'impremta-pamflets.png': { peu: 'Una impremta de pamflets', mida: [1024, 1024], fons: 't', alt: 'Impremta que fa pamflets', on: 'Pàgina del tema', que: 'Taller d’impremta del segle XVI amb una pila de pamflets acabats de fer i un full que surt de la premsa. Sense text llegible. Tinta negra.' },
+  'vatica.png': { peu: 'Sant Pere del Vaticà', mida: [1536, 1024], fons: 't', alt: 'Basílica de Sant Pere, al Vaticà', on: 'Pàgina del tema', que: 'Basílica de Sant Pere del Vaticà amb la cúpula, vista de cara. Esbós d’arquitecte a tinta negra, amb línies de construcció. Sense text.' },
+  'concili-trento.png': { peu: 'El concili de Trento', mida: [1536, 1024], fons: 't', alt: 'Sessió del concili de Trento', on: 'Pàgina del tema', que: 'Assemblea de bisbes asseguts en semicercle dins d’una església, inspirada en els gravats del segle XVI del concili de Trento. Sense text. Tinta negra.' }
 })
