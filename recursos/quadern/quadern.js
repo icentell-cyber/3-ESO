@@ -20,10 +20,10 @@ window.Quadern = {
   imatges: (carpeta, l) => { for (const [n, d] of Object.entries(l)) IMG[n] = { ...d, nom: n, carpeta } },
   sala: s => { S = s },
   cataleg: () => Object.values(IMG),
-  obre: () => { arrel = document.getElementById('quadern'); base = arrel.dataset.arrel || ''; MOSTRA = 'mostra' in arrel.dataset; document.documentElement.classList.toggle('sense-mostra', !MOSTRA); fons(); addEventListener('hashchange', visita); if (lectura()) document.documentElement.classList.add('lletra-clara'); visita() }
+  obre: () => { arrel = document.getElementById('quadern'); base = arrel.dataset.arrel || ''; MOSTRA = 'mostra' in arrel.dataset; document.documentElement.classList.toggle('sense-mostra', !MOSTRA); if (!S.tinta) fons(); addEventListener('hashchange', visita); if (lectura()) document.documentElement.classList.add('lletra-clara'); visita() }
 }
 const lectura = () => { try { return localStorage.getItem('taller:lletra-clara') === '1' } catch { return false } }
-const url = n => base + IMG[n].carpeta + n
+const url = n => S.tinta ? S.tinta + n.replace(/\.png$/, ".webp") : base + IMG[n].carpeta + n
 const $ = (s, d = arrel) => d.querySelector(s), $$ = (s, d = arrel) => [...d.querySelectorAll(s)]
 
 /* ---------- Imatges que s'omplen soles ----------
@@ -66,7 +66,7 @@ const temaPortada = (t, i) => `<article class="tema tema-${i % 2 ? 'b' : 'a'}">
 ${t.dibuixos.slice(0, 3).map((d, k) => `<a class="d d${k}" href="#tema/${t.id}" tabindex="-1" aria-hidden="true">${lloc(d)}</a>`).join('')}
 <div class="notes">${fletxa(i % 2 ? 'a' : 'd')}${paraules(t)}</div>
 <p class="mes-tema"><a href="#tema/${t.id}">Obre els apunts del tema</a></p>
-<nav aria-label="Apartats de ${t.nom}"><ul class="dreceres">${APARTATS.map(a => `<li><a href="#${a.id}/tema/${t.id}">${a.nom}</a></li>`).join('')}</ul></nav></article>`
+<nav aria-label="Apartats de ${t.nom}">${S.tinta ? '<details><summary>Dreceres del tema</summary>' : ''}<ul class="dreceres">${APARTATS.map(a => `<li><a href="#${a.id}/tema/${t.id}">${a.nom}</a></li>`).join('')}</ul>${S.tinta ? '</details>' : ''}</nav></article>`
 const portada = () => [`Taller de repàs`, llibreta(
   `<header class="titol"><h1 tabindex="-1">Taller de repàs</h1><p>${S.nom} · ${S.titol}</p></header><h2 class="subt">Què necessites?${fletxa('c')}</h2><ul class="apartats">${[0, 1, 2, 3, 4, 6, 5].map(i => entrada(APARTATS[i])).join('')}</ul>`,
   `<h2 class="subt">Què estàs estudiant?${fletxa('c')}</h2>${S.temes.map(temaPortada).join('')}`, 'portada') + `<div class="escriptori" aria-hidden="true">${lloc('boligrafs.png')}</div>`]
@@ -161,7 +161,8 @@ function visita() {
     menu = separadors(a, t) + triaTema(a, t)
     const nota = a.id === 'preparat' ? notaD('').replace('<b class="gran-lletra"></b>', '').replace('lletra-sec', 'nota-sola') : ''
     const pres = (t ? [t] : S.temes).map(x => `${t ? '' : `<h3 class="de-tema">${x.nom}</h3>`}<ol class="presentacions">${x.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener">${p.nom}</a></li>`).join('')}</ol>`).join('')
-    cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div>${t ? `<p class="mida-petita">${t.nom}</p>` : ''}<h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${r.length || !a.obligatori || !t ? vermell(a) : ''}</div></header>${r.map(material).join('')}${nota || (r.length ? '' : `<p class="preparant">${PREPARANT}</p>`)}${MOSTRA ? `<p class="marge">${fletxa()}<a href="#${a.id}">Mira com serà aquest apartat per dins</a></p>` : ''}`,
+    const extra = S.tinta && !t && ({ludoteca:"ludoteca-passatemps",atles:"atles-instruments",preparat:"preparat-tecniques","mes-enlla":"mes-enlla-records"})[a.id]
+    cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div>${t ? `<p class="mida-petita">${t.nom}</p>` : ''}<h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${r.length || !a.obligatori || !t ? vermell(a) : ''}</div></header>${r.map(material).join('')}${nota || (r.length ? '' : `<p class="preparant">${PREPARANT}</p>`)}${extra ? lloc(extra + ".png", "vinyeta") : ""}${MOSTRA ? `<p class="marge">${fletxa()}<a href="#${a.id}">Mira com serà aquest apartat per dins</a></p>` : ''}`,
       `${t ? `<div class="amb-dibuix parella">${dibuix(t.dibuixos[0])}${dibuix(t.dibuixos[1])}</div>` : ''}<h2 class="subt">Repassa amb les presentacions</h2>${pres}`)
   } else if (a) { titol = a.nom; menu = separadors(a) + triaTema(a)
     if (a.id === 'prova') cos = examen(a, false); else { const [e, d, c] = INT[a.id](a); cos = llibreta(e, d, 'int int-' + a.id + ' ' + (c || 'ratllat-full')) }
@@ -194,3 +195,5 @@ function visor(tela) {
     if (e.key === '+') zoom(1); else if (e.key === '-') zoom(-1); else if (k && z > 1) { x += k[0]; y += k[1]; pinta(); e.preventDefault() } }
 }
 })()
+
+
