@@ -71,6 +71,8 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 .tela{display:grid;place-content:center;text-align:center;aspect-ratio:16/9;background:#3d0f1a;color:#fae3c9;font:500 clamp(16px,1.3vw,20px)/1.3 Instrument,sans-serif}
 .tela b{display:block;font:600 clamp(46px,5vw,76px)/1 Cinzel,serif;color:#f0cc8a;margin-bottom:8px}
 @media(max-width:900px){#wall .portes{grid-template-columns:1fr;max-width:370px;gap:44px}}
+/* Lliurament */
+#wall .tema-llibre .lliurament{margin:0;max-width:none;padding:14px 18px;border-left:4px solid #f0cc8a;background:#0000002e;border-radius:0 10px 10px 0;font-size:18px;text-wrap:pretty}
 </style>
 </head>
 <body>
@@ -132,10 +134,11 @@ ritme:['Sala 2','Al teu ritme','',[]]}
 const titles={top:'Sala 2'};for(const item of rooms.top[3])titles[item[0]]=item[3]
 
 const enllac=f=>f?' href="reis-catolics/'+f+'" target="_blank" rel="noopener"':' role="link" aria-disabled="true"'
+const lliurament='<h3>Lliurament</h3><p class="lliurament"><b>Treball individual.</b> Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p>'
 const tema=(t,i)=>{const n='0'+(i+1)
 return '<article class="tema-llibre"><a class="coberta"'+(t.pdf?enllac(t.pdf):'')+' tabindex="-1" aria-hidden="true"><span class="marc">'+(t.portada?'<img src="reis-catolics/'+t.portada+'" alt="">':'<span class="tela"><b>'+n+'</b>Portada de la presentació</span>')+'</span></a><div><h2><span class="num">'+n+'</span>'+t.titol+'</h2>'+(t.text?'<p class="de-que">'+t.text+'</p>':'<p class="de-que" hidden></p>')
 +'<a class="obre"'+enllac(t.pdf)+'><span>Obre la presentació<small>'+(t.pdf?'PDF · '+t.pagines+' diapositives':'Properament')+'</small></span><b aria-hidden="true">→</b></a>'
-+'<h3>Activitats per a la llibreta</h3><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+(k+1):'Properament')+'</small></span></a></li>').join('')+'</ul></div></article>'}
++'<h3>Activitats per a la llibreta</h3><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+(k+1):'Properament')+'</small></span></a></li>').join('')+'</ul>'+(t.activitats.some(a=>a[1])?lliurament:'')+'</div></article>'}
 
 function visit(){
 let id=location.hash.slice(1);if(id==='taller')return location.replace('taller/') // el taller té pàgina pròpia: sala-2/taller/

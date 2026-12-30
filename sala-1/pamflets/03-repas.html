@@ -81,7 +81,7 @@ function resposta(ok,text,seg,etiqueta){const d=el("div","resp"+(ok?" ok":""));d
 function inici(){punts=0;fets=0;r=[0,0,0];net("","Repàs digital: et rendeixes?");
  joc.append(el("p","","La Contrareforma i els conflictes religiosos, en tres reptes. Dura uns deu minuts."));
  const u=el("ul","reptes");["Classifica vuit mesures de Trento","Ordena sis fets","Respon vuit preguntes"].forEach(x=>u.append(el("li","",x)));joc.append(u);
- joc.append(el("p","","Són "+TOTAL+" punts. Compta per a nota. Fes una captura del resultat i lliura-la."));
+ joc.append(el("p","","Són "+TOTAL+" punts. Compta per a nota. Fes una captura del resultat i lliura-la al Classroom."));
  const f=el("form","nom"),lab=el("label","","Escriu el teu nom i cognoms"),inp=el("input"),av=el("p","avis"),b=el("button","gran","Comença");
  inp.id="nom";inp.type="text";inp.maxLength=60;inp.autocomplete="off";inp.value=alumne;inp.setAttribute("aria-describedby","avis-nom");lab.htmlFor="nom";av.id="avis-nom";av.setAttribute("role","alert");b.type="submit";
  f.noValidate=true;f.onsubmit=e=>{e.preventDefault();const n=inp.value.trim().replace(/\s+/g," ");if(!n){av.textContent="Has d’escriure el teu nom per començar.";inp.focus();return}alumne=n;classifica(mescla(MESURES),0)};
