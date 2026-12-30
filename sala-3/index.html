@@ -70,6 +70,7 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 #wall .reservat h2{font:600 clamp(28px,3.6vw,54px)/1.12 Playfair,Georgia,serif;color:#fff3dd;margin:0 auto 14px;text-wrap:balance}#wall .reservat .label{margin:0 auto 14px}
 #wall .reservat .aviat{margin:20px auto;font-size:21px}#wall .reservat .peu{margin:0 auto;font-size:16px;color:var(--suau)}
 .benvinguda{max-width:330px}
+#wall .diari{border-top:1px solid #ffffff2e;padding:clamp(32px,5vh,52px) 0;text-align:left}.diari h2{font:600 clamp(26px,2.5vw,38px)/1.15 Playfair,Georgia,serif;color:#fff3dd;margin-bottom:18px}.diari .materials{display:grid;max-width:420px;padding-top:10px}.diari .materials a{line-height:1.25;padding:12px 16px 12px 108px}.diari .materials img{left:56px;height:84px}
 #wall .intro+.tema-llibre{margin-top:clamp(24px,4vh,44px)}.tema-llibre .de-que[hidden]+.obre{margin-top:20px}
 /* Espais reservats: mateixa forma i color, encara sense enllaç */
 .obre:not([href]),.materials a:not([href]){cursor:default}.obre:not([href]):hover{background:#ffb4c2}.materials .activitat:not([href]):hover{background:#ffd046}
@@ -103,16 +104,15 @@ html:has(.es-ritme),.es-ritme{background:#12606b}
 <script>
 /* PER OMPLIR UN TEMA: puja els fitxers a la carpeta del bloc (sala-3/conquesta-america/ o sala-3/cultures-precolombines/) i escriu-ne el nom aquí. Mentre no hi hagi nom, hi surt «Properament».
    pdf: la presentació · portada: la primera diapositiva, en JPG · pagines: quantes diapositives té · text: una frase de presentació
-   activitats: ['Títol','fitxer.pdf'] */
-const buides=()=>[['',''],['','']]
+   activitats: ['Títol','fitxer.pdf'] · primera: el número de la primera activitat. Sense activitats, la llista no surt */
 const blocs={
 'conquesta-america':[
 {num:1,titol:'Mar endins, cap al desconegut',text:'Espècies, rivalitats i un error de càlcul enorme: les grans exploracions marítimes.',pdf:'01-presentacio-mar-endins-cap-al-desconegut.pdf',pagines:17,portada:'portada-01.jpg',activitats:[['Un món per explorar','01-activitat-1-un-mon-per-explorar.pdf'],['Una inversió arriscada','01-activitat-2-una-inversio-arriscada.pdf']]},
 {num:2,titol:'La caiguda de dos imperis',text:'La conquesta de Mèxic i del Perú.',pdf:'02-presentacio-la-caiguda-de-dos-imperis.pdf',pagines:17,portada:'portada-02.jpg',primera:3,activitats:[['Dos conqueridors, dues conquestes','02-activitat-3-dos-conqueridors-dues-conquestes.pdf'],['Una conquesta, dues versions','02-activitat-4-una-conquesta-dues-versions.pdf']]},
-{num:3,titol:'Un continent amb nous amos',text:'La colonització d’Amèrica.',pdf:'',pagines:0,portada:'',activitats:buides()}],
+{num:3,titol:'Un continent amb nous amos',text:'La colonització d’Amèrica.',pdf:'03-presentacio-un-continent-amb-nous-amos.pdf',pagines:11,portada:'portada-03.jpg',activitats:[]}],
 'cultures-precolombines':[
-{num:4,titol:'Les ciutats que miraven el cel',text:'Les cultures maia i mexica.',pdf:'',pagines:0,portada:'',activitats:buides()},
-{num:5,titol:'Els fills del Sol i la memòria viva',text:'La cultura inca i el llegat indígena.',pdf:'',pagines:0,portada:'',activitats:buides()}]}
+{num:4,titol:'Les ciutats que miraven el cel',text:'Les cultures maia i mexica.',pdf:'04-presentacio-les-ciutats-que-miraven-el-cel.pdf',pagines:13,portada:'portada-04.jpg',primera:6,activitats:[['Dues civilitzacions, dues maneres d’organitzar el món','04-activitat-6-dues-civilitzacions.pdf']]},
+{num:5,titol:'Els fills del Sol i la memòria viva',text:'La cultura inca i el llegat indígena.',pdf:'05-presentacio-els-fills-del-sol-i-la-memoria-viva.pdf',pagines:13,portada:'portada-05.jpg',primera:7,activitats:[['Les peces que ens expliquen un món','05-activitat-7-les-peces-que-ens-expliquen-un-mon.pdf']]}]}
 
 const el=id=>document.getElementById(id)
 const rooms={
@@ -130,7 +130,7 @@ const enllac=(bloc,f)=>f?' href="'+bloc+'/'+f+'" target="_blank" rel="noopener"'
 const tema=(bloc,t)=>{const n='0'+t.num
 return '<article class="tema-llibre"><a class="coberta"'+(t.pdf?enllac(bloc,t.pdf):'')+' tabindex="-1" aria-hidden="true"><span class="marc">'+(t.portada?'<img src="'+bloc+'/'+t.portada+'" alt="">':'<span class="tela"><b>'+n+'</b>Portada de la presentació</span>')+'</span></a><div><h2><span class="num">'+n+'</span>'+t.titol+'</h2>'+(t.text?'<p class="de-que">'+t.text+'</p>':'<p class="de-que" hidden></p>')
 +'<a class="obre"'+enllac(bloc,t.pdf)+'><span>Obre la presentació<small>'+(t.pdf?'PDF · '+t.pagines+' diapositives':'Properament')+'</small></span><b aria-hidden="true">→</b></a>'
-+'<div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p></div><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(bloc,f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+((t.primera||1)+k):'Properament')+'</small></span></a></li>').join('')+'</ul>'+'</div></article>'}
++(t.activitats.length?'<div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Resol les activitats a la llibreta, fotografia les respostes i lliura-les al Classroom.</p></div><ul class="materials">'+t.activitats.map(([nom,f],k)=>'<li><a class="activitat"'+enllac(bloc,f)+'><img src="../recursos/imatges/ploma.svg" alt=""><span>'+(nom||'Activitat '+(k+1))+'<small>'+(nom?'Activitat '+((t.primera||1)+k):'Properament')+'</small></span></a></li>').join('')+'</ul>':'')+'</div></article>'}
 const credits='<p class="credits">Imatges: Wikimedia Commons. Vanderlyn i Juan de la Cosa, domini públic. Dürer, The Metropolitan Museum of Art (CC0). Serp bicèfala, fotografia de <a href="https://commons.wikimedia.org/wiki/File:Double_headed_turquoise_serpentAztecbritish_museum.jpg" target="_blank" rel="noopener">Geni</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca" target="_blank" rel="noopener">CC BY-SA 4.0</a>, amb el fons ampliat.</p>'
 
 function visit(){
@@ -142,6 +142,8 @@ document.body.classList.toggle('es-ritme',id==='al-teu-ritme')
 el('bar').innerHTML=top?'<a href="../">Torna al museu</a><span>Idees, imperis i fronteres</span>':'<a href="#top">Torna a la sala 3</a><a href="../">Museu</a>'
 wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(r[2]?'<p class="intro">'+r[2]+'</p>':'')+(top?'<div class="frames portes">'+r[3].map(([key,marc,img,title,sub,note,alt])=>'<a href="'+(key==='taller-repas'?'taller/':'#'+key)+'"'+(key==='al-teu-ritme'?' class="porta-ritme"':'')+'><span class="marc marc-'+marc+'"><img alt="'+alt+'" src="imatges/'+img+'.jpg"></span><strong>'+title+'</strong>'+(sub?'<span class="sub">'+sub+'</span>':'')+'<span class="note">'+note+'</span></a>').join('')+'</div>'+credits:'')
 if(blocs[id])wall.insertAdjacentHTML('beforeend',blocs[id].map(t=>tema(id,t)).join(''))
+// espai reservat: l'activitat del diari va després de les tres presentacions
+if(id==='conquesta-america')wall.insertAdjacentHTML('beforeend','<section class="diari"><h2>El diari de Colom</h2><ul class="materials"><li><a class="activitat" role="link" aria-disabled="true"><img src="../recursos/imatges/ploma.svg" alt=""><span>Activitat 5<small>Properament</small></span></a></li></ul></section>')
 // el producte final va després dels dos blocs: al final del segon
 if(id==='cultures-precolombines')wall.append(el('tpl-producte').content.cloneNode(true))
 if(id==='al-teu-ritme')wall.append(el('tpl-ritme').content.cloneNode(true))
