@@ -138,3 +138,11 @@ mark{color:inherit;background:linear-gradient(95deg,#0000 .5%,var(--s) 2% 98%,#0
 .sense-mostra .tema:not(:has(.plena)){grid-template:"h" auto "n" auto "m" auto "v" auto/1fr;row-gap:14px}.sense-mostra .tema:not(:has(.plena)) .notes{display:flex;gap:18px;align-items:center}.sense-mostra .tema:not(:has(.plena)) .mes-tema{text-align:left}
 .sense-mostra .apunts:not(:has(.plena)){grid-template:"n" auto/1fr}.sense-mostra .apunts:not(:has(.plena)) .paraules{font-size:25px;line-height:1.5}
 @media(max-width:480px){.sense-mostra .ap a:not(:has(.plena)) strong{font-size:22px}.apartats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* TEXTURA: gra, fibres i relleu del paper. Si es penja «paper-blanc.jpg», ocupa el seu lloc. */
+:root{--paper:#f9f7f1;--full:url(textura-paper.webp) 0 0/600px}.te-paper-blanc{--full:var(--paper-blanc) center/cover}
+.full,.full-ex{background:radial-gradient(130% 90% at 50% 45%,#0000 62%,#7a62380f 88%,#7a623821),var(--full),var(--paper)}
+.ratllat-full .full{background:repeating-linear-gradient(#0000 0 29px,#8d99ad48 29px 30px) 0 18px,radial-gradient(130% 90% at 50% 45%,#0000 62%,#7a62380f 88%,#7a623821),var(--full),var(--paper)}
+.separadors,.tria-tema,.al-costat,.cara,.foto{background:var(--full),var(--paper)}
+.esquerra::after{width:90px;background:linear-gradient(90deg,#0000,#3a2c1a0a 45%,#3a2c1a2b)}.dreta::after{width:70px;background:linear-gradient(270deg,#0000,#3a2c1a08 45%,#3a2c1a24)}
+@media(max-width:820px){.dreta::after{width:auto;height:28px;background:linear-gradient(#3a2c1a20,#0000)}}
