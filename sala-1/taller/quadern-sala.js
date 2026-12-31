@@ -21,19 +21,11 @@ Quadern.sala({
   ],
   // Què carrega cada apartat quan s'obre. Els fitxers de «recursos/quadern» són comuns a totes les sales.
   dades: {
-    atles: ['../../recursos/quadern/atles.js?v=3', 'atles/mapes.js?v=1', 'atles/recursos-mapes.js?v=2', 'atles/recursos-renaixement.js?v=2', 'atles/recursos-reforma.js?v=2', 'atles/recursos-lamines.js?v=1'],
+    atles: ['../../recursos/quadern/atles.js?v=3', 'atles/mapes.js?v=2', 'atles/recursos-mapes.js?v=2', 'atles/recursos-renaixement.js?v=2', 'atles/recursos-reforma.js?v=2', 'atles/recursos-lamines.js?v=1'],
     'mes-enlla': ['../../recursos/quadern/mes-enlla.js?v=2', 'mes-enlla/curiositats.js?v=1', 'mes-enlla/escandols.js?v=1', 'mes-enlla/un-dia.js?v=1', 'mes-enlla/vida.js?v=1', 'mes-enlla/misteris.js?v=1', 'mes-enlla/quadres.js?v=1', 'mes-enlla/avui.js?v=1', 'mes-enlla/cine.js?v=1', 'mes-enlla/llibres.js?v=1', 'mes-enlla/maletes.js?v=1'],
     diccionari: ['../../recursos/quadern/diccionari-general.js?v=1', 'diccionari/paraules.js?v=1', 'diccionari/verbs.js?v=1'],
-    sos: ['sos/preguntes.js?v=2', '../../recursos/quadern/sos-general.js?v=1', 'sos/errors.js?v=1']
+    sos: ['sos/preguntes.js?v=2', 'sos/errors.js?v=1']
   },
-  // Mapes que ja hi ha a les presentacions. L'Atles els enllaça.
-  mapesPresentacions: [
-    { t: 'H', v: 'c1 9', n: 'Les rutes comercials de la Mediterrània', img: 'atles/img/pres-rutes.webp' },
-    { t: 'H', v: 'c1 11', n: 'Els estats italians', img: 'atles/img/pres-italia.webp' },
-    { t: 'H', v: 'c1 13', n: 'Mapa mut d’Itàlia', mut: 'mapa-mut-italia', x: 'Practica: digues quin estat és cada color i on són les ciutats. Després, comprova-ho amb el mapa de la península Itàlica.', img: 'atles/img/pres-italia-mut.webp' },
-    { t: 'R', v: 'p2 24', n: 'Europa cap al 1600', img: 'atles/img/pres-europa.webp' },
-    { t: 'R', v: 'p2 26', n: 'Mapa mut d’Europa', mut: 'mapa-mut-europa', x: 'Practica: digues quina religió dominava a cada territori. Després, comprova-ho amb el mapa «Una Europa dividida».', img: 'atles/img/pres-europa-mut.webp' }
-  ],
   // Dibuix de cada paraula del Diccionari (fitxers de «tinta»). Si no n'hi ha, no surt res.
   dibuixosParaules: { 'Mecenes': 'cupula-florencia', 'Mecenatge': 'cupula-florencia', 'Cúpula': 'cupula-florencia', 'Catedral': 'cupula-florencia', 'Contrapposto': 'david', 'Escultura': 'david', 'Escultura exempta': 'david', 'Anatomia': 'david', 'Impremta': 'impremta-gutenberg', 'Tipus mòbils': 'impremta-gutenberg', 'Gutenberg': 'impremta-gutenberg', 'Humanista': 'erasme', 'Humanisme': 'erasme', 'Esperit crític': 'erasme', 'Arquitectura': 'arquitectura-renaixentista', 'Frontó': 'arquitectura-renaixentista', 'Ordre clàssic': 'arquitectura-renaixentista', 'Columna': 'arquitectura-renaixentista', 'Arc de mig punt': 'arquitectura-renaixentista', 'Observació': 'ornitopter', 'Experimentació': 'ornitopter', 'Luteranisme': 'marti-luter', 'Reforma protestant': 'marti-luter', 'Protestant': 'marti-luter', 'Bíblia': 'biblia', 'Nou Testament': 'biblia', 'Evangeli': 'biblia', 'Noranta-cinc tesis': 'noranta-cinc-tesis', 'Tesi': 'noranta-cinc-tesis', 'Pamflet': 'impremta-pamflets', 'Propaganda': 'impremta-pamflets', 'Difusió': 'impremta-pamflets', 'Papa': 'vatica', 'Pontífex': 'vatica', 'Estats Pontificis': 'vatica', 'Basílica': 'vatica', 'Concili': 'concili-trento', 'Concili de Trento': 'concili-trento', 'Contrareforma': 'concili-trento' },
   // Temes de la Ludoteca. Les preguntes són a la carpeta «ludoteca».
