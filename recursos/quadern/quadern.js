@@ -152,6 +152,7 @@ function visita() {
   if (x && !ap(x) && x !== 'tema' && S.dades && S.dades.atles) return location.replace('#atles/' + x)   // adreces curtes, com #italia-1494
   if (x === 'tema') return location.replace('#')   // els temes ja no tenen pàgina pròpia: tot és a la portada
   const a = ap(x), t = tema(y === 'tema' ? z : ''); let titol, cos, menu = ''
+  if (a && S.pagines && S.pagines[a.id]) return location.replace(S.pagines[a.id])   // apartats amb pàgina pròpia, com la prova
   if (a && S.dades && S.dades[a.id]) {
     const peces = decodeURIComponent(location.hash.slice(1)).split('/').slice(1), n = ++tanda
     if (viu && viu.id === a.id && document.contains(viu.arrel)) return viu.ves(peces)

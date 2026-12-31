@@ -20,6 +20,7 @@ Quadern.sala({
         { codi: 'p3', nom: 'La Contrareforma i els conflictes religiosos', hi: 'Trento, jesuïtes, Inquisició i guerres', pdf: '../pamflets/03-presentacio-contrareforma.pdf' } ] }
   ],
   // Què carrega cada apartat quan s'obre. Els fitxers de «recursos/quadern» són comuns a totes les sales.
+  pagines: { prova: 'prova.html' },   // apartats que tenen pàgina pròpia
   dades: {
     atles: ['../../recursos/quadern/atles.js?v=4', 'atles/mapes.js?v=3', 'atles/recursos-mapes.js?v=3', 'atles/recursos-renaixement.js?v=3', 'atles/recursos-reforma.js?v=2', 'atles/recursos-lamines.js?v=4'],
     'mes-enlla': ['../../recursos/quadern/mes-enlla.js?v=3', 'mes-enlla/curiositats.js?v=1', 'mes-enlla/escandols.js?v=1', 'mes-enlla/un-dia.js?v=1', 'mes-enlla/vida.js?v=1', 'mes-enlla/misteris.js?v=1', 'mes-enlla/quadres.js?v=1', 'mes-enlla/avui.js?v=1', 'mes-enlla/cine.js?v=1', 'mes-enlla/llibres.js?v=1', 'mes-enlla/maletes.js?v=1'],
