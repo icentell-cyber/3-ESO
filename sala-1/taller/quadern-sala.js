@@ -1,7 +1,8 @@
 /* SALA 1 · temes, presentacions i imatges del Taller de repàs.
    Per fer una altra sala, copia aquest fitxer i canvia'n les dades. Un tema és un bloc complet i pot tenir les presentacions que calgui. */
 Quadern.sala({
-  id: 'sala-1', tinta: 'imatges/tinta/', nom: 'Sala 1', titol: 'Qui fa circular les idees?', tornar: '../#top', museu: '../../',
+  id: 'sala-1', tinta: 'imatges/tinta/', nom: 'Sala 1', titol: 'Qui fa circular les idees?', tornar: '../#top', museu: '../../', pesRepas: '5 %',   // el mateix pes que surt a la Guia del visitant
+ 
   temes: [
     { id: 'humanisme-renaixement', codi: 'H', nom: 'Humanisme i Renaixement', color: 'rosa', bloc: '../#crims',
       paraules: ['mecenes', 'llibres', 'impremta', 'ciència', 'cúpules', 'estàtues'],

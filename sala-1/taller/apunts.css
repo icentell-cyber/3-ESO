@@ -68,3 +68,4 @@ summary:hover{text-decoration:underline}
 @media(max-width:480px){.tema-joc{grid-template-columns:84px 1fr;gap:14px}.tema-joc img{height:110px}}
 
 .pres-portada{grid-area:p;width:fit-content;max-width:100%;margin:2px auto 0!important;font-size:19px}
+.com-joc b.pes{background:#ffc3b8!important}
