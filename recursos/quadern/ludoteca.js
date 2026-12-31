@@ -126,7 +126,7 @@ function pregunta(focus) {
 function final() { const x = P.q.filter(y => y.r === y.c).length * 10 / PER, m = lloc(P.t.id, P.j.id, P.n); m.nota = Math.max(m.nota ?? 0, x); desa(); P.acabada = true; P.final = Date.now(); const p = P
   pinta(pFinal(), ''); scrollTo(0, 0); if (REG()) envia(p); $('[data-torna]').onclick = () => { P = nova(P.t, P.j, P.n); pregunta('h1'); scrollTo(0, 0) } }
 function visita() {
-  const [a, b, c] = location.hash.slice(1).split('/'), t = T.find(x => x.id === a), j = t && t.jocs.find(x => x.id === b), n = +c
+  const [a, b, c] = location.hash.slice(1).split('/'), t = T.find(x => x.id === a) || (T.length === 1 ? T[0] : null), j = t && t.jocs.find(x => x.id === b), n = +c
   if (j && n >= 1 && n <= 3) { document.title = `${j.nom} · ${NIVELLS[n - 1]}`; if (REG() && !Registre.qui) identifica(t, j, n); else { P = nova(t, j, n); pregunta('h1') } }
   else if (t) { document.title = `Ludoteca · ${t.nom}`; pinta(pTema(t)); const b = $('[data-canvia]'); if (b) b.onclick = () => { Registre.qui = null; pinta(pTema(t)) } } else { document.title = 'Ludoteca històrica · Sala ' + NUM; pinta(pInici()) }
   scrollTo(0, 0)

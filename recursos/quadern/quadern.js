@@ -68,10 +68,10 @@ const entrada = (a, i) => `<li class="ap ap-${a.id}"><a href="#${a.id}">${lloc(a
 const paraules = t => `<ul class="paraules" aria-label="Paraules clau">${t.paraules.map((p, k) => `<li class="p${k}">${p}</li>`).join('')}</ul>`
 /* Portada: un pòstit per tema. Diu de què va i porta directament a les presentacions */
 const temaPortada = (t, i) => `<article class="postit tema-p ${i % 2 ? 'pi-verd' : 'pi-rosa'}"><div class="cap-tp"><div><h3>${t.nom}</h3><p>${t.explica || ''}</p></div>${lloc(t.dibuixos[0])}</div>
-<ol>${t.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener"><b>${p.nom}</b>${p.hi ? `<span>${p.hi}</span>` : ''}<span class="ocult"> (s’obre en una pestanya nova)</span></a></li>`).join('')}</ol></article>`
+${t.punts ? `<div class="punts-tp"><h4>Què has de repassar?</h4><ol>${t.punts.map(p => `<li>${p}</li>`).join('')}</ol></div>` : ''}<ol class="pres-tp">${t.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener"><b>${p.nom}</b>${p.hi ? `<span>${p.hi}</span>` : ''}<span class="ocult"> (s’obre en una pestanya nova)</span></a></li>`).join('')}</ol></article>`
 const portada = () => [`Taller de repàs`, llibreta(
   `<header class="titol"><h1 tabindex="-1">Taller de repàs</h1><p>${S.nom} · ${S.titol}</p></header><h2 class="subt">Què necessites?${fletxa('c')}</h2><ul class="apartats">${[0, 1, 2, 3, 4, 6, 5].map(i => entrada(APARTATS[i])).join('')}</ul>`,
-  `<h2 class="subt">Què estàs estudiant?</h2><p class="que-tp">Aquí tens les presentacions que hem fet a classe. Busca el teu tema i clica la que vulguis repassar.</p>${S.temes.map(temaPortada).join('')}`, 'portada') + `<div class="escriptori" aria-hidden="true">${lloc('boligrafs.png')}</div>`]
+  `<h2 class="subt">Què estàs estudiant?</h2><p class="que-tp">Aquí tens les presentacions que hem fet a classe. ${S.temes.length > 1 ? 'Busca el teu tema i clica' : 'Clica'} la que vulguis repassar.</p>${S.temes.map(temaPortada).join('')}`, 'portada') + `<div class="escriptori" aria-hidden="true">${lloc('boligrafs.png')}</div>`]
 
 /* ---------- Interior dels set apartats ---------- */
 const camp = (n, c) => `<label>${n}<input type="text" autocomplete="off" class="${c || ''}"></label>`
@@ -144,7 +144,7 @@ function examen(a, corregit) {
 /* ---------- Navegació ---------- */
 const barra = (a, t) => `<header class="barra"><nav aria-label="On soc"><a href="${S.museu}">Museu</a><a href="${S.tornar}">${S.nom}</a>${a || t ? '<a href="#">Taller de repàs</a>' : '<b>Taller de repàs</b>'}</nav><button type="button" class="lletra-b" aria-pressed="${document.documentElement.classList.contains('lletra-clara')}">Lletra més clara</button></header>`
 const separadors = (a, t) => `<nav class="separadors" aria-label="Apartats"><ul>${APARTATS.map(x => `<li><a class="s" href="#${x.id}${t ? '/tema/' + t.id : ''}" ${x === a ? 'aria-current="page"' : ''}>${x.nom}</a></li>`).join('')}</ul></nav>`
-const triaTema = (a, t) => `<nav class="tria-tema" aria-label="Tema"><span>Tema:</span><a href="#${a ? a.id : ''}" ${t ? '' : 'aria-current="page"'}>${a ? 'Tots' : 'Tots els temes'}</a>${S.temes.map(x => `<a href="#${a ? a.id + '/' : ''}tema/${x.id}" ${x === t ? 'aria-current="page"' : ''}>${x.nom}</a>`).join('')}</nav>`
+const triaTema = (a, t) => S.temes.length < 2 ? '' : `<nav class="tria-tema" aria-label="Tema"><span>Tema:</span><a href="#${a ? a.id : ''}" ${t ? '' : 'aria-current="page"'}>${a ? 'Tots' : 'Tots els temes'}</a>${S.temes.map(x => `<a href="#${a ? a.id + '/' : ''}tema/${x.id}" ${x === t ? 'aria-current="page"' : ''}>${x.nom}</a>`).join('')}</nav>`
 
 function visita() {
   document.documentElement.classList.remove('atles-obert')
@@ -172,7 +172,7 @@ function visita() {
     if (jocs && jocs.length) {   // la Ludoteca té temes propis i cada tema, els seus jocs
       const fitxa = x => `<article class="tema-joc"><img src="${S.tinta}${x.dib}.webp" alt="" onerror="this.parentNode.classList.add('sense-dib');this.remove()"><div><h2><mark style="--s:${x.color}">${x.nom}</mark></h2><ul>${x.jocs.map(n => `<li>${n}</li>`).join('')}</ul><a class="boto" href="ludoteca.html#${x.id}">Obre els jocs ${x.de}</a></div></article>`
       cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div><h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${vermell(a)}</div></header>${fitxa(jocs[0])}${jocs.length > 2 ? fitxa(jocs[1]) : ''}`,
-        `${jocs.slice(jocs.length > 2 ? 2 : 1).map(fitxa).join('')}<aside class="postit pi-groc com-joc"><p>Cada tema té quatre jocs. Cada joc té tres nivells: <b>Principiant</b>, <b>Avançat</b> i <b>Expert</b>. Les preguntes canvien cada vegada.</p><p class="obl">${vermell(a)}</p>
+        `${jocs.slice(jocs.length > 2 ? 2 : 1).map(fitxa).join('')}<aside class="postit pi-groc com-joc"><p>${S.ludoteca.length > 1 ? 'Cada tema té quatre jocs.' : 'Hi ha quatre jocs, un per a cada punt del tema.'} Cada joc té tres nivells: <b>Principiant</b>, <b>Avançat</b> i <b>Expert</b>. Les preguntes canvien cada vegada.</p><p class="obl">${vermell(a)}</p>
         <p><u>Quant val?</u> Cada partida té quatre preguntes i val 10 punts: 2,5 per cada encert. Es queda la millor nota.${S.pesRepas ? ` Les activitats digitals de repàs són el <b class="pes">${S.pesRepas}</b> de la nota. <a href="${S.museu}guia/#p6">Mira-ho a la Guia del visitant</a>` : ''}</p><p><u>Per què els has de fer?</u> Perquè et diuen què saps i què has de repassar abans de l’examen. Si falles, aquí ho pots tornar a provar. A l’examen, no.</p></aside>`, 'ludo')
     } else
     cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div>${t ? `<p class="mida-petita">${t.nom}</p>` : ''}<h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${r.length || !a.obligatori || !t ? vermell(a) : ''}</div></header>${r.map(material).join('')}${nota || (r.length ? '' : `<p class="preparant">${PREPARANT}</p>`)}${extra ? lloc(extra + ".png", "vinyeta") : ""}${MOSTRA ? `<p class="marge">${fletxa()}<a href="#${a.id}">Mira com serà aquest apartat per dins</a></p>` : ''}`,
