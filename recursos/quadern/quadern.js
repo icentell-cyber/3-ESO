@@ -27,7 +27,8 @@ window.Quadern = {
   obre: () => { arrel = document.getElementById('quadern'); base = arrel.dataset.arrel || ''; MOSTRA = 'mostra' in arrel.dataset; document.documentElement.classList.toggle('sense-mostra', !MOSTRA); if (!S.tinta) fons(); addEventListener('hashchange', visita); if (lectura()) document.documentElement.classList.add('lletra-clara'); visita() }
 }
 const lectura = () => { try { return localStorage.getItem('taller:lletra-clara') === '1' } catch { return false } }
-const url = n => S.tinta ? S.tinta + n.replace(/\.png$/, ".webp") : base + IMG[n].carpeta + n
+/* Els dibuixos dels apartats són comuns («tintaComuna»); els dels temes, propis de cada sala («tinta») */
+const url = n => S.tinta ? (S.tintaComuna && /^recursos/.test(IMG[n].carpeta) ? S.tintaComuna : S.tinta) + n.replace(/\.png$/, ".webp") : base + IMG[n].carpeta + n
 const $ = (s, d = arrel) => d.querySelector(s), $$ = (s, d = arrel) => [...d.querySelectorAll(s)]
 
 /* ---------- Imatges que s'omplen soles ----------
@@ -169,7 +170,7 @@ function visita() {
     const extra = S.tinta && !t && ({ludoteca:"ludoteca-passatemps",atles:"atles-instruments",preparat:"preparat-tecniques","mes-enlla":"mes-enlla-records"})[a.id]
     const jocs = a.id === 'ludoteca' && S.ludoteca && S.ludoteca.filter(x => !t || x.bloc === t.id)
     if (jocs && jocs.length) {   // la Ludoteca té temes propis i cada tema, els seus jocs
-      const fitxa = x => `<article class="tema-joc"><img src="${S.tinta}${x.dib}.webp" alt=""><div><h2><mark style="--s:${x.color}">${x.nom}</mark></h2><ul>${x.jocs.map(n => `<li>${n}</li>`).join('')}</ul><a class="boto" href="ludoteca.html#${x.id}">Obre els jocs ${x.de}</a></div></article>`
+      const fitxa = x => `<article class="tema-joc"><img src="${S.tinta}${x.dib}.webp" alt="" onerror="this.parentNode.classList.add('sense-dib');this.remove()"><div><h2><mark style="--s:${x.color}">${x.nom}</mark></h2><ul>${x.jocs.map(n => `<li>${n}</li>`).join('')}</ul><a class="boto" href="ludoteca.html#${x.id}">Obre els jocs ${x.de}</a></div></article>`
       cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div><h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${vermell(a)}</div></header>${fitxa(jocs[0])}${jocs.length > 2 ? fitxa(jocs[1]) : ''}`,
         `${jocs.slice(jocs.length > 2 ? 2 : 1).map(fitxa).join('')}<aside class="postit pi-groc com-joc"><p>Cada tema té quatre jocs. Cada joc té tres nivells: <b>Principiant</b>, <b>Avançat</b> i <b>Expert</b>. Les preguntes canvien cada vegada.</p><p class="obl">${vermell(a)}</p>
         <p><u>Quant val?</u> Cada partida té quatre preguntes i val 10 punts: 2,5 per cada encert. Es queda la millor nota.${S.pesRepas ? ` Les activitats digitals de repàs són el <b class="pes">${S.pesRepas}</b> de la nota. <a href="${S.museu}guia/#p6">Mira-ho a la Guia del visitant</a>` : ''}</p><p><u>Per què els has de fer?</u> Perquè et diuen què saps i què has de repassar abans de l’examen. Si falles, aquí ho pots tornar a provar. A l’examen, no.</p></aside>`, 'ludo')

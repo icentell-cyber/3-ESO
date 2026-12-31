@@ -1,0 +1,23 @@
+Quadern.errors([
+{"e": "A l’època de Colom tothom creia que la Terra era plana.", "c": "Els estudiosos ja sabien que és rodona. Discutien la distància."},
+{"e": "Colom va demostrar que la Terra és rodona.", "c": "La primera volta al món la va acabar Elcano el 1522."},
+{"e": "Colom sabia que havia arribat a un continent nou.", "c": "Es pensava que era a l’Àsia."},
+{"e": "Amèrica estava buida.", "c": "Hi vivien milions de persones."},
+{"e": "El 1453 es va acabar el comerç amb l’Àsia.", "c": "Va continuar. La caiguda de Constantinoble és una causa més, no l’única."},
+{"e": "Isabel va vendre les joies per pagar el viatge.", "c": "És una llegenda. Els diners van sortir de préstecs, de la Corona i dels socis de Colom."},
+{"e": "Magallanes va fer la volta al món.", "c": "Va morir a Mactán. La va acabar Elcano."},
+{"e": "Els castellans van vèncer sols.", "c": "Milers d’aliats indígenes van lluitar al seu costat."},
+{"e": "Cortés va cremar les naus.", "c": "Les va fer embarrancar o enfonsar. És una frase feta."},
+{"e": "Tothom pensava que Cortés era un déu.", "c": "Molts historiadors ho rebutgen. La història surt anys després."},
+{"e": "Tenochtitlan i Cusco eren del mateix imperi.", "c": "Tenochtitlan era mexica. Cusco era inca."},
+{"e": "Asteques i mexiques són dos pobles diferents.", "c": "Són dos noms per al mateix poble."},
+{"e": "Quan cau la capital, s’acaba la conquesta.", "c": "Molts pobles van resistir. Els inques de Vilcabamba, fins al 1572."},
+{"e": "L’encomienda i l’esclavitud són el mateix.", "c": "Per llei, els indígenes eren súbdits lliures. A la pràctica, molts eren obligats a treballar."},
+{"e": "Si hi havia lleis, no hi havia abusos.", "c": "Les lleis sovint no es complien."},
+{"e": "Els maies tenien un emperador.", "c": "Eren ciutats estat. Cada una tenia el seu rei."},
+{"e": "Els maies van desaparèixer.", "c": "Van abandonar moltes ciutats, però el poble continua viu."},
+{"e": "Les chinampes floten.", "c": "Estan fixades al fons del llac."},
+{"e": "Machu Picchu era la capital inca.", "c": "La capital era Cusco."},
+{"e": "Els inques no sabien guardar informació.", "c": "Feien servir quipus: cordes amb nusos."},
+{"e": "La patata i el tomàquet són d’Europa.", "c": "Venen d’Amèrica."}
+])

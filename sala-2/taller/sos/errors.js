@@ -1,0 +1,22 @@
+Quadern.errors([
+{"e": "Quan Isabel i Ferran es van casar va néixer Espanya.", "c": "Va ser una unió dinàstica. Cada corona va conservar les seves lleis, Corts i duanes."},
+{"e": "Regne d’Aragó i Corona d’Aragó són el mateix.", "c": "El regne és un sol territori. La Corona és el conjunt: Aragó, Catalunya, València, Mallorca…"},
+{"e": "Pere I i Enric II eren germans de pare i mare.", "c": "Eren germanastres. Tenien el mateix pare, però mares diferents."},
+{"e": "El Compromís de Casp van ser unes eleccions.", "c": "Hi van decidir nou jutges. El poble no hi va votar."},
+{"e": "A Casp van guanyar els castellans i van perdre els catalans.", "c": "Hi havia partidaris de cada candidat a tots els territoris. Un jutge català va votar per Ferran."},
+{"e": "El 1412 Castella i Aragó es van unir.", "c": "Les governava la mateixa família, però eren dues corones separades."},
+{"e": "Peronella es va casar quan tenia un any.", "c": "Amb un any la van prometre. Es va casar cap als catorze."},
+{"e": "Està demostrat que van enverinar Carles de Viana.", "c": "És un rumor. El més probable és que morís de malaltia."},
+{"e": "Joana de Castella no era filla d’Enric IV.", "c": "Ho deien els enemics del rei. No s’ha demostrat mai i ell la va reconèixer."},
+{"e": "Els dos Joan II eren el mateix rei.", "c": "Un era rei de Castella, pare d’Isabel. L’altre, rei d’Aragó, pare de Ferran."},
+{"e": "Isabel era la filla d’Enric IV.", "c": "N’era la germanastra. La filla d’Enric IV era Joana."},
+{"e": "Ferran podia manar a Castella tot sol.", "c": "Les Capitulacions de Cervera limitaven el seu poder."},
+{"e": "«Tanto monta, monta tanto» era el lema dels Reis Catòlics.", "c": "El lema era «Tanto monta» i era de Ferran. La resta és posterior."},
+{"e": "Monarquia autoritària vol dir absoluta.", "c": "El rei té més poder que abans, però ha de respectar lleis i privilegis."},
+{"e": "El pactisme era una democràcia.", "c": "El rei pactava amb la noblesa, el clergat i les ciutats. La majoria de la gent no hi tenia veu."},
+{"e": "La Inquisició jutjava els jueus.", "c": "Jutjava persones batejades, sobretot conversos d’origen jueu."},
+{"e": "El 1492 van expulsar els moriscos.", "c": "El 1492 van expulsar els jueus. L’expulsió dels moriscos comença el 1609."},
+{"e": "Granada va caure el mateix dia que Colom va arribar a Amèrica.", "c": "Tot és del 1492, però Granada cau el 2 de gener i Colom arriba el 12 d’octubre."},
+{"e": "Boabdil va plorar i la seva mare el va renyar.", "c": "És una llegenda escrita dècades després."},
+{"e": "Isabel va conquerir Navarra.", "c": "La va conquerir Ferran el 1512. Isabel havia mort el 1504."}
+])

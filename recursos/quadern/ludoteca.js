@@ -15,7 +15,7 @@ const barreja = l => { const a = [...l]; for (let i = a.length - 1; i > 0; i--) 
 const fmt = n => n.toLocaleString('ca-ES')
 
 /* ---------- Memòria del navegador: preguntes vistes i millor nota ---------- */
-const CLAU = 'taller:sala-1:ludoteca'
+let CLAU = 'taller:sala-1:ludoteca', NUM = 1, COMU = 'imatges/tinta/'
 let mem = {}
 const llegeix = () => { try { mem = JSON.parse(localStorage.getItem(CLAU)) || {} } catch { mem = {} } }
 const desa = () => { try { localStorage.setItem(CLAU, JSON.stringify(mem)) } catch {} }
@@ -41,7 +41,7 @@ function carta(t, n) {
   const [a, b, c, d] = i.map(k => F[k][0]), int = (x, y) => `Entre ${x} i ${y}`, sap = barreja([i[0], i[1]]), ignora = barreja([i[2], i[3]])
   return { id: `3-${i}`, carta: [`<b>L’autora ja ho sap</b><br>${sap.map(k => F[k][1] + '.').join('<br>')}`, `<b>No en diu res, i li hauria interessat</b><br>${ignora.map(k => F[k][1] + '.').join('<br>')}`], q: 'Quin és l’interval més probable per datar la carta?', c: int(b, c), w: [int(a, b), int(c, d), Math.random() < .5 ? int(a, c) : int(b, d)], e: `La carta és posterior al fet més recent que coneix (${b}) i probablement anterior al primer que ignora (${c}). ${linia(i)}` }
 }
-const PROPIS = /^(Petrarca|Crisoloras|Valla|Pico|Maquiavel|More|Copèrnic|Roma|Galileu|Ghiberti|Brunelleschi|Cosme|Francesco|Carles|Leonardo|Miquel|Jan|Luter|Calví|John|Pau|Francesc|Enric|Lluís)/
+const PROPIS = /^(Petrarca|Crisoloras|Valla|Pico|Maquiavel|More|Copèrnic|Roma|Galileu|Ghiberti|Brunelleschi|Cosme|Francesco|Carles|Leonardo|Miquel|Jan|Luter|Calví|John|Pau|Francesc|Enric|Lluís|Isabel|Ferran|Alfons|Peronella|Joan|Boabdil|Alexandre|Cisneros|Castella|Sicília|Granada|Jaume|Martí|Colom|Dias|Gama|Cabral|Elcano|Magallanes|Waldseemüller|Portugal|Cortés|Pizarro|Atahualpa|Moctezuma|Pachacútec|Las Casas)/
 const min = s => PROPIS.test(s) ? s : s[0].toLowerCase() + s.slice(1)
 
 /* ---------- Una partida ---------- */
@@ -57,9 +57,9 @@ function nova(t, j, n) {
 }
 
 /* ---------- Pantalles ---------- */
-const barra = extra => `<header class="barra"><nav aria-label="On soc"><a href="../../">Museu</a><a href="../#top">Sala 1</a><a href="./#">Taller de repàs</a><a href="./#ludoteca">Ludoteca</a>${extra || ''}</nav><button type="button" class="lletra-b" aria-pressed="${document.documentElement.classList.contains('lletra-clara')}">Lletra més clara</button></header>`
+const barra = extra => `<header class="barra"><nav aria-label="On soc"><a href="../../">Museu</a><a href="../#top">Sala ${NUM}</a><a href="./#">Taller de repàs</a><a href="./#ludoteca">Ludoteca</a>${extra || ''}</nav><button type="button" class="lletra-b" aria-pressed="${document.documentElement.classList.contains('lletra-clara')}">Lletra més clara</button></header>`
 const pagines = (e, d, c) => `<main><div class="llibreta ${c}"><section class="full esquerra">${e}</section><section class="full dreta">${d}</section></div></main>`
-const dib = (n, c = '') => `<img class="dib ${c}" src="imatges/tinta/${n}.webp" alt="">`
+const dib = (n, c = '') => `<img class="dib ${c}" src="${/^(boligrafs|ludoteca)/.test(n) ? COMU : 'imatges/tinta/'}${n}.webp" alt="" onerror="this.parentNode.classList.add('sense-dib');this.remove()">`
 const nota = x => x === null ? '' : `<span class="mn">${fmt(x)}</span>`
 function pTema(t) {
   const joc = (j, i) => `<article class="joc-l">${dib(j.dib)}<div><h2>${i + 1}. ${j.nom}</h2><p>${j.que}</p><ul class="nivells">${NIVELLS.map((n, k) => { const m = lloc(t.id, j.id, k + 1).nota; return `<li><a class="n${k + 1}" href="#${t.id}/${j.id}/${k + 1}">${n}${m === null ? '' : `<span class="mn">${fmt(m)}</span>`}<span class="ocult"> de ${j.nom}${m === null ? '' : ', millor nota ' + fmt(m) + ' sobre 10'}</span></a></li>` }).join('')}</ul></div></article>`
@@ -128,10 +128,10 @@ function final() { const x = P.q.filter(y => y.r === y.c).length * 10 / PER, m =
 function visita() {
   const [a, b, c] = location.hash.slice(1).split('/'), t = T.find(x => x.id === a), j = t && t.jocs.find(x => x.id === b), n = +c
   if (j && n >= 1 && n <= 3) { document.title = `${j.nom} · ${NIVELLS[n - 1]}`; if (REG() && !Registre.qui) identifica(t, j, n); else { P = nova(t, j, n); pregunta('h1') } }
-  else if (t) { document.title = `Ludoteca · ${t.nom}`; pinta(pTema(t)); const b = $('[data-canvia]'); if (b) b.onclick = () => { Registre.qui = null; pinta(pTema(t)) } } else { document.title = 'Ludoteca històrica · Sala 1'; pinta(pInici()) }
+  else if (t) { document.title = `Ludoteca · ${t.nom}`; pinta(pTema(t)); const b = $('[data-canvia]'); if (b) b.onclick = () => { Registre.qui = null; pinta(pTema(t)) } } else { document.title = 'Ludoteca històrica · Sala ' + NUM; pinta(pInici()) }
   scrollTo(0, 0)
 }
-function obre(o) { if (o && o.sala) SALA = o.sala; arrel = document.getElementById('ludoteca'); llegeix()
+function obre(o) { if (o && o.sala) SALA = o.sala; if (o && o.num) { NUM = o.num; CLAU = `taller:sala-${NUM}:ludoteca`; if (NUM > 1) COMU = '../../sala-1/taller/imatges/tinta/' } arrel = document.getElementById('ludoteca'); llegeix()
   try { if (localStorage.getItem('taller:lletra-clara') === '1') document.documentElement.classList.add('lletra-clara') } catch {}
   if (!location.hash) { const v = new URLSearchParams(location.search).get('tema'); if (T.some(t => t.id === v)) history.replaceState(null, '', location.pathname + '#' + v) }
   addEventListener('hashchange', visita); visita() }

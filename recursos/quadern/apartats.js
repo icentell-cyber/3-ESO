@@ -35,7 +35,7 @@ Q.apartat('diccionari', c => { const { S } = c
   const LL = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].filter(l => PAR.some(p => p.l === l)), dibuixos = S.dibuixosParaules || {}
   let l = 'A', ara = null
   c.arrel.innerHTML = c.llibreta(`<header class="cap-ix"><h1 tabindex="-1">Diccionari</h1><p>Busca una paraula o tria una lletra.</p></header>
-    ${cercador('Quina paraula no entens?', 'Per exemple: mecenes')}
+    ${cercador('Quina paraula no entens?', 'Per exemple: ' + ((S.exemples || [])[0] || 'mecenes'))}
     <nav class="lletres" aria-label="Lletres">${LL.map(x => `<button type="button" data-l="${x}">${x}</button>`).join('')}</nav>
     <div class="llista-ix" aria-live="polite"></div>
     <a class="extra-ix" href="#diccionari/verbs"><b>Paraules dels exàmens</b><span>Explica, justifica, compara… Què t’estic demanant?</span></a>`, '<div class="mostra-a" aria-live="polite"></div>', 'ix')
@@ -49,7 +49,7 @@ Q.apartat('diccionari', c => { const { S } = c
     llista.innerHTML = s.length ? `<p>Volies dir…?</p><ul>${s.map(enllac).join('')}</ul>` : `<p class="no-hi">No la tenim. <a href="${DIEC(cerca.value.trim())}" target="_blank" rel="noopener">Busca «${esc(cerca.value.trim())}» al DIEC${NOVA}</a></p>` }
   const bloc = (cl, t, x) => x ? `<div class="${cl}"><h3>${t}</h3><p>${x}</p></div>` : ''
   const paraula = p => { const v = presentacio(S, p.v); c.titol(p.p + ' · Diccionari')
-    out.innerHTML = `<article class="full-ix">${dibuixos[p.p] && S.tinta ? `<img class="dib-ix" src="${S.tinta}${dibuixos[p.p]}.webp" alt="">` : ''}<h2 tabindex="-1">${p.p}</h2><p class="gran-ix">${p.d}</p>${bloc('ex', 'Per exemple', p.x)}${bloc('facil', 'Dit fàcil', p.f)}${bloc('compte', 'Compte!', p.n)}${v ? `<p class="on"><b>A classe:</b> ${v}</p>` : ''}</article>` }
+    out.innerHTML = `<article class="full-ix">${dibuixos[p.p] && S.tinta ? `<img class="dib-ix" src="${S.tinta}${dibuixos[p.p]}.webp" alt="" hidden onload="this.hidden=false">` : ''}<h2 tabindex="-1">${p.p}</h2><p class="gran-ix">${p.d}</p>${bloc('ex', 'Per exemple', p.x)}${bloc('facil', 'Dit fàcil', p.f)}${bloc('compte', 'Compte!', p.n)}${v ? `<p class="on"><b>A classe:</b> ${v}</p>` : ''}</article>` }
   const verbs = () => { c.titol('Paraules dels exàmens'); out.innerHTML = `<article class="full-ix"><h2 tabindex="-1">Paraules dels exàmens</h2><p class="gran-ix">Mira el verb de la pregunta: et diu què has de fer.</p><dl class="verbs-ix">${VERBS.map(v => `<div><dt>${v.p}</dt><dd>${v.d}<span><i>Pregunta:</i> ${v.e}</span><span><i>Resposta:</i> ${v.x}</span></dd></div>`).join('')}</dl></article>` }
   cerca.oninput = pinta
   c.arrel.addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (b) { l = b.dataset.l; cerca.value = ''; pinta() } })
@@ -65,7 +65,7 @@ Q.apartat('sos', c => { const { S } = c, tot = [], per = {}, blocs = {}
   const grups = [...S.temes.map(t => [t.codi, t.nom]), ['G', 'Per a tots els temes']]
   let ara = '', obert = null
   c.arrel.innerHTML = c.llibreta(`<header class="cap-ix"><h1 tabindex="-1">SOS Història</h1><p>Escriu el teu dubte o tria de què va.</p></header>
-    ${cercador('Què és el que no entens?', 'Per exemple: indulgències')}<nav class="blocs-ix" aria-label="De què va el teu dubte?"></nav>`, '<div class="mostra-a" aria-live="polite"></div>', 'ix')
+    ${cercador('Què és el que no entens?', 'Per exemple: ' + ((S.exemples || [])[1] || 'indulgències'))}<nav class="blocs-ix" aria-label="De què va el teu dubte?"></nav>`, '<div class="mostra-a" aria-live="polite"></div>', 'ix')
   const $ = s => c.arrel.querySelector(s), cerca = $('input'), nav = $('nav.blocs-ix'), out = $('.mostra-a')
   const actiu = s => s === ara ? 'aria-current="true"' : ''
   const index = () => nav.innerHTML = `<a class="confons" href="#sos/compte" ${actiu('compte')}>Això ho confon tothom!</a>` + grups.map(([k, n], i) => { const l = DUBTES.filter(g => g.t === k); return l.length ? `<section class="grup-a" style="--s:${['#ffc1bf', '#aae2e2', '#ffe27a'][i % 3]}"><h2>${n}</h2><ul>${l.map(g => `<li><a href="#sos/bloc/${g.s}" ${actiu(g.s)}>${g.g}</a></li>`).join('')}</ul></section>` : '' }).join('')
