@@ -4,24 +4,24 @@ Quadern.sala({
   id: 'sala-1', tinta: 'imatges/tinta/', nom: 'Sala 1', titol: 'Qui fa circular les idees?', tornar: '../#top', museu: '../../', pesRepas: '5 %',   // el mateix pes que surt a la Guia del visitant
  
   temes: [
-    { id: 'humanisme-renaixement', codi: 'H', nom: 'Humanisme i Renaixement', color: 'rosa', bloc: '../#crims',
+    { id: 'humanisme-renaixement', codi: 'H', nom: 'Humanisme i Renaixement', explica: 'Europa surt de l’edat mitjana: ciutats riques, llibres impresos i un art nou.', color: 'rosa', bloc: '../#crims',
       paraules: ['mecenes', 'llibres', 'impremta', 'ciència', 'cúpules', 'estàtues'],
       dibuixos: ['cupula-florencia.png', 'ornitopter.png', 'david.png', 'impremta-gutenberg.png', 'erasme.png', 'arquitectura-renaixentista.png'],
       presentacions: [
-        { codi: 'c1', nom: 'El naixement d’una nova època', pdf: '../crims/01-presentacio-naixement-nova-epoca.pdf' },
-        { codi: 'c2', nom: 'L’humanisme', pdf: '../crims/02-presentacio-humanisme.pdf' },
-        { codi: 'c3', nom: 'L’art del Renaixement', pdf: '../crims/03-presentacio-art-renaixement.pdf' } ] },
-    { id: 'reforma-contrareforma', codi: 'R', nom: 'Reforma i Contrareforma', color: 'blau', bloc: '../#pamflets',
+        { codi: 'c1', nom: 'El naixement d’una nova època', hi: 'Ciutats, banquers i estats italians', pdf: '../crims/01-presentacio-naixement-nova-epoca.pdf' },
+        { codi: 'c2', nom: 'L’humanisme', hi: 'Idees, llibres, impremta i ciència', pdf: '../crims/02-presentacio-humanisme.pdf' },
+        { codi: 'c3', nom: 'L’art del Renaixement', hi: 'Edificis, escultures i quadres', pdf: '../crims/03-presentacio-art-renaixement.pdf' } ] },
+    { id: 'reforma-contrareforma', codi: 'R', nom: 'Reforma i Contrareforma', explica: 'Luter protesta, els cristians es divideixen i Roma respon.', color: 'blau', bloc: '../#pamflets',
       paraules: ['indulgències', 'Martí Luter', 'calvinistes', 'anglicans', 'concili de Trento', 'jesuïtes'],
       dibuixos: ['marti-luter.png', 'biblia.png', 'noranta-cinc-tesis.png', 'impremta-pamflets.png', 'vatica.png', 'concili-trento.png'],
       presentacions: [
-        { codi: 'p1', nom: 'La crisi de l’Església i la Reforma', pdf: '../pamflets/01-presentacio-crisi-esglesia-reforma.pdf' },
-        { codi: 'p2', nom: 'Una Europa dividida', pdf: '../pamflets/02-presentacio-europa-dividida.pdf' },
-        { codi: 'p3', nom: 'La Contrareforma i els conflictes religiosos', pdf: '../pamflets/03-presentacio-contrareforma.pdf' } ] }
+        { codi: 'p1', nom: 'La crisi de l’Església i la Reforma', hi: 'Les indulgències i Martí Luter', pdf: '../pamflets/01-presentacio-crisi-esglesia-reforma.pdf' },
+        { codi: 'p2', nom: 'Una Europa dividida', hi: 'Luterans, calvinistes i anglicans', pdf: '../pamflets/02-presentacio-europa-dividida.pdf' },
+        { codi: 'p3', nom: 'La Contrareforma i els conflictes religiosos', hi: 'Trento, jesuïtes, Inquisició i guerres', pdf: '../pamflets/03-presentacio-contrareforma.pdf' } ] }
   ],
   // Què carrega cada apartat quan s'obre. Els fitxers de «recursos/quadern» són comuns a totes les sales.
   dades: {
-    atles: ['../../recursos/quadern/atles.js?v=1', 'atles/mapes.js?v=1', 'atles/recursos-mapes.js?v=1', 'atles/recursos-renaixement.js?v=1', 'atles/recursos-reforma.js?v=1'],
+    atles: ['../../recursos/quadern/atles.js?v=2', 'atles/mapes.js?v=1', 'atles/recursos-mapes.js?v=1', 'atles/recursos-renaixement.js?v=1', 'atles/recursos-reforma.js?v=1'],
     'mes-enlla': ['../../recursos/quadern/mes-enlla.js?v=1', 'mes-enlla/curiositats.js?v=1', 'mes-enlla/escandols.js?v=1', 'mes-enlla/un-dia.js?v=1', 'mes-enlla/vida.js?v=1', 'mes-enlla/misteris.js?v=1', 'mes-enlla/quadres.js?v=1', 'mes-enlla/avui.js?v=1', 'mes-enlla/cine.js?v=1', 'mes-enlla/llibres.js?v=1', 'mes-enlla/maletes.js?v=1'],
     diccionari: ['../../recursos/quadern/diccionari-general.js?v=1', 'diccionari/paraules.js?v=1', 'diccionari/verbs.js?v=1'],
     sos: ['sos/preguntes.js?v=1', '../../recursos/quadern/sos-general.js?v=1', 'sos/errors.js?v=1']
@@ -30,9 +30,9 @@ Quadern.sala({
   mapesPresentacions: [
     { t: 'H', v: 'c1 9', n: 'Les rutes comercials de la Mediterrània', img: 'atles/img/pres-rutes.webp' },
     { t: 'H', v: 'c1 11', n: 'Els estats italians', img: 'atles/img/pres-italia.webp' },
-    { t: 'H', v: 'c1 13', n: 'Mapa mut d’Itàlia', img: 'atles/img/pres-italia-mut.webp' },
+    { t: 'H', v: 'c1 13', n: 'Mapa mut d’Itàlia', mut: 'mapa-mut-italia', x: 'Practica: digues quin estat és cada color i on són les ciutats. Després, comprova-ho amb el mapa de la península Itàlica.', img: 'atles/img/pres-italia-mut.webp' },
     { t: 'R', v: 'p2 24', n: 'Europa cap al 1600', img: 'atles/img/pres-europa.webp' },
-    { t: 'R', v: 'p2 26', n: 'Mapa mut d’Europa', img: 'atles/img/pres-europa-mut.webp' }
+    { t: 'R', v: 'p2 26', n: 'Mapa mut d’Europa', mut: 'mapa-mut-europa', x: 'Practica: digues quina religió dominava a cada territori. Després, comprova-ho amb el mapa «Una Europa dividida».', img: 'atles/img/pres-europa-mut.webp' }
   ],
   // Dibuix de cada paraula del Diccionari (fitxers de «tinta»). Si no n'hi ha, no surt res.
   dibuixosParaules: { 'Mecenes': 'cupula-florencia', 'Mecenatge': 'cupula-florencia', 'Cúpula': 'cupula-florencia', 'Catedral': 'cupula-florencia', 'Contrapposto': 'david', 'Escultura': 'david', 'Escultura exempta': 'david', 'Anatomia': 'david', 'Impremta': 'impremta-gutenberg', 'Tipus mòbils': 'impremta-gutenberg', 'Gutenberg': 'impremta-gutenberg', 'Humanista': 'erasme', 'Humanisme': 'erasme', 'Esperit crític': 'erasme', 'Arquitectura': 'arquitectura-renaixentista', 'Frontó': 'arquitectura-renaixentista', 'Ordre clàssic': 'arquitectura-renaixentista', 'Columna': 'arquitectura-renaixentista', 'Arc de mig punt': 'arquitectura-renaixentista', 'Observació': 'ornitopter', 'Experimentació': 'ornitopter', 'Luteranisme': 'marti-luter', 'Reforma protestant': 'marti-luter', 'Protestant': 'marti-luter', 'Bíblia': 'biblia', 'Nou Testament': 'biblia', 'Evangeli': 'biblia', 'Noranta-cinc tesis': 'noranta-cinc-tesis', 'Tesi': 'noranta-cinc-tesis', 'Pamflet': 'impremta-pamflets', 'Propaganda': 'impremta-pamflets', 'Difusió': 'impremta-pamflets', 'Papa': 'vatica', 'Pontífex': 'vatica', 'Estats Pontificis': 'vatica', 'Basílica': 'vatica', 'Concili': 'concili-trento', 'Concili de Trento': 'concili-trento', 'Contrareforma': 'concili-trento' },

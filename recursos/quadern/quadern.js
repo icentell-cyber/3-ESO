@@ -65,15 +65,12 @@ const mostra = t => `<p class="mostra">Mostra de l’estructura${t ? '. ' + t : 
 /* ---------- Portada ---------- */
 const entrada = (a, i) => `<li class="ap ap-${a.id}"><a href="#${a.id}">${lloc(a.id + '.png')}<span class="ap-text"><strong>${a.nom}</strong><span>${a.frase}</span>${vermell(a)}</span></a></li>`
 const paraules = t => `<ul class="paraules" aria-label="Paraules clau">${t.paraules.map((p, k) => `<li class="p${k}">${p}</li>`).join('')}</ul>`
-/* Portada: cada tema ensenya els seus dibuixos i porta directament a les presentacions */
-const temaPortada = (t, i) => `<article class="tema tema-${i % 2 ? 'b' : 'a'}">
-<h3>${ratlla(t.nom, t.color)}</h3>
-${t.dibuixos.slice(0, 3).map((d, k) => `<span class="d d${k}">${lloc(d)}</span>`).join('')}
-<div class="notes">${fletxa(i % 2 ? 'a' : 'd')}${paraules(t)}</div>
-<ol class="presentacions pres-portada" aria-label="Presentacions de ${t.nom}">${t.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener">${p.nom}<span class="ocult"> (s’obre en una pestanya nova)</span></a></li>`).join('')}</ol></article>`
+/* Portada: un pòstit per tema. Diu de què va i porta directament a les presentacions */
+const temaPortada = (t, i) => `<article class="postit tema-p ${i % 2 ? 'pi-verd' : 'pi-rosa'}"><div class="cap-tp"><div><h3>${t.nom}</h3><p>${t.explica || ''}</p></div>${lloc(t.dibuixos[0])}</div>
+<ol>${t.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener"><b>${p.nom}</b>${p.hi ? `<span>${p.hi}</span>` : ''}<span class="ocult"> (s’obre en una pestanya nova)</span></a></li>`).join('')}</ol></article>`
 const portada = () => [`Taller de repàs`, llibreta(
   `<header class="titol"><h1 tabindex="-1">Taller de repàs</h1><p>${S.nom} · ${S.titol}</p></header><h2 class="subt">Què necessites?${fletxa('c')}</h2><ul class="apartats">${[0, 1, 2, 3, 4, 6, 5].map(i => entrada(APARTATS[i])).join('')}</ul>`,
-  `<h2 class="subt">Què estàs estudiant?${fletxa('c')}</h2>${S.temes.map(temaPortada).join('')}`, 'portada') + `<div class="escriptori" aria-hidden="true">${lloc('boligrafs.png')}</div>`]
+  `<h2 class="subt">Què estàs estudiant?</h2><p class="que-tp">Aquí tens les presentacions que hem fet a classe. Busca el teu tema i clica la que vulguis repassar.</p>${S.temes.map(temaPortada).join('')}`, 'portada') + `<div class="escriptori" aria-hidden="true">${lloc('boligrafs.png')}</div>`]
 
 /* ---------- Interior dels set apartats ---------- */
 const camp = (n, c) => `<label>${n}<input type="text" autocomplete="off" class="${c || ''}"></label>`

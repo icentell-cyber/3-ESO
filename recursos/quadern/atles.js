@@ -5,8 +5,7 @@
 'use strict'
 const Q = window.Quadern, REC = [], MAP = {}
 Q.atles = l => REC.push(...l); Q.mapes = m => Object.assign(MAP, m)
-const { slug, presentacio, NOVA, marca, portaA, norm } = window.Apartats
-const TIP = [['resum', 'Resums dels temes', 'Tot el tema en un full'], ['geo', 'Mapes geogràfics', 'On és?'], ['his', 'Mapes històrics', 'Com era el territori en aquella època?'], ['temps', 'Línies del temps', 'Quan va passar?'], ['esquema', 'Esquemes conceptuals', 'Com es relacionen les idees?'], ['taula', 'Taules comparatives', 'En què s’assemblen i en què es diferencien?'], ['causes', 'Causes i conseqüències', 'Per què va passar i què va provocar?'], ['lamina', 'Làmines visuals', 'Com ho puc reconèixer?']]
+const { slug, presentacio, NOVA } = window.Apartats
 const COL = ['#ffe27a', '#aae2e2', '#ffc1bf', '#c3e6bd', '#dccdec', '#ffd3a8']
 /* [[Paraula]] o [[Paraula|text]] → enllaç al Diccionari */
 const txt = s => String(s || '').replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, a, b) => `<a class="mot" href="#diccionari/paraula/${slug(a)}">${b || a}</a>`)
@@ -15,6 +14,7 @@ const AVALL = '<svg class="trac fl-a" viewBox="0 0 40 50" aria-hidden="true"><pa
 
 /* ---------- Dibuixar cada mena de recurs ---------- */
 const D = {
+  imatge(r) { return `<p class="intro-r">${txt(r.intro)}</p><img class="img-a" src="${r.img}" alt="${r.tit}">` },
   mapa(r) { const m = MAP[r.base], X = p => (m.ax * p[0] + m.bx).toFixed(1), Y = p => (m.ay * p[1] + m.by).toFixed(1), vb = r.vista ? [+X(r.vista), +Y([0, r.vista[1]]), X([r.vista[2], 0]) - X(r.vista), Y([0, r.vista[3]]) - Y([0, r.vista[1]])] : [0, 0, m.w, m.h], u = vb[2] / 960
     const km = [100, 200, 500, 1000, 5000].filter(k => k * m.km < vb[2] / 4).pop(), sx = vb[0] + 26 * u, sy = vb[1] + vb[3] - 26 * u
     const zones = (r.jocs || [{ id: '', z: r.z || {} }]).map((j, i) => `<g class="joc-z" data-joc="${j.id}" ${i ? 'hidden' : ''}>${Object.entries(j.z).map(([k, z]) => { const d = k === 'll' ? m.ll : m.z[k]; return `<g class="zona" ${z.x ? `tabindex="0" role="button" aria-label="${z.n}"` : ''} data-n="${z.n}" data-x="${(z.x || '').replace(/"/g, '&quot;')}"><path d="${d}" fill="${z.c}"/><path d="${d}" fill="url(#llapis)"/></g>` }).join('')}</g>`).join('')
@@ -39,53 +39,37 @@ const D = {
   taula(r) { return `<p class="intro-r">${txt(r.intro)}</p><div class="taula-m"><table><thead><tr><td></td>${r.cols.map((c, i) => `<th scope="col" style="--s:${COL[i % 6]}">${c}</th>`).join('')}</tr></thead><tbody>${r.files.map(f => `<tr><th scope="row">${f[0]}</th>${f.slice(1).map((c, i) => `<td data-col="${r.cols[i].replace(/<[^>]+>/g, '')}">${txt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${notes(r)}` },
   resum(r, S) { return `<p class="intro-r">${txt(r.intro)}</p><div class="resum">${r.bl.map((b, i) => `<section style="--s:${COL[i % 6]}"><h3>${b.h}</h3><ul>${b.p.map(x => `<li>${txt(x)}</li>`).join('')}</ul>${b.v ? `<p class="pag">${presentacio(S, b.v).replace(/>«[^»]+», /, '>')}</p>` : ''}</section>`).join('')}</div><div class="essencial"><h3>Si només t’enrecordes d’una cosa…</h3><p>${txt(r.clau)}</p></div>${notes(r)}` }
 }
-const mes = x => x ? `<details class="mes"><summary>Explica-m’ho</summary><p>${txt(x)}</p></details>` : ''
+const mes = x => x ? `<p class="mes">${txt(x)}</p>` : ''
 const notes = r => (r.nota || []).length ? `<div class="notes-r">${r.nota.map((n, i) => `<p class="avis postit ${['pi-groc', 'pi-rosa', 'pi-verd'][i % 3]}">${txt(n)}</p>`).join('')}</div>` : ''
 
+/* L'índex és a l'esquerra i no canvia mai. Un clic, i el recurs surt a la pàgina de la dreta. No s'obre res més. */
+const GRUPS = [['Resums', 'Tot el tema en un full', ['resum']], ['Mapes', 'On va passar?', ['his', 'geo']], ['Línies del temps', 'Quan va passar?', ['temps']], ['Esquemes', 'Per què va passar i com es relaciona tot?', ['causes', 'esquema', 'lamina']], ['Taules', 'En què s’assemblen i en què són diferents?', ['taula']]]
 Q.apartat('atles', c => { const { S } = c, per = {}; REC.forEach(r => per[r.id] = r)
-  const est = { t: c.t ? c.t.codi : '', k: '' }; let obert = null, tornaFocus = null
-  const TI = TIP.filter(([k]) => REC.some(r => r.tip === k))
-  c.arrel.innerHTML = c.llibreta(`<header class="cap-ap">${c.lloc('atles.png')}<div><h1 tabindex="-1">Atles del coneixement</h1><p>La història també es pot estudiar mirant.</p></div></header>
-    <div class="llarg intro"><p>No acabes de situar un territori? Se’t barregen les dates? No entens com es relacionen alguns conceptes?</p><p>Aquí trobaràs mapes, línies del temps, esquemes i taules comparatives que t’ajudaran a comprendre i estudiar el que treballem a classe.</p><p>Tria què necessites i explora els apunts!</p></div>
-    <div class="tries" role="group" aria-label="Tema"><button type="button" data-t="">Tots els temes</button>${S.temes.map(t => `<button type="button" data-t="${t.codi}">${t.nom}</button>`).join('')}</div>
-    <div class="tipus tipus-a" role="group" aria-label="Què necessites?">${TI.map(([k, n, d]) => `<button type="button" data-k="${k}"><b>${n}</b><span>${d}</span></button>`).join('')}</div>${c.lloc('atles-instruments.png', 'vinyeta')}`,
-    `<div class="index-a"></div><aside class="postit pi-groc"><h2>No trobes el territori que busques?</h2><p>Necessites situar una ciutat, un país, un riu o una serralada? Consulta un atles i explora el món!</p><ul class="tres"><li><a class="fort" href="https://earth.google.com/web/" target="_blank" rel="noopener">Google Earth ↗${NOVA}</a> Explora el món actual.</li><li><a class="fort" href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap ↗${NOVA}</a> Localitza territoris i ciutats.</li></ul><p class="compte">Recorda que les fronteres actuals no sempre coincideixen amb les del passat!</p></aside>`, 'atl')
-  const $ = s => c.arrel.querySelector(s), out = $('.index-a')
-  const llista = () => REC.filter(r => (!est.t || r.t.includes(est.t)) && (!est.k || r.tip === est.k)).sort((a, b) => TI.findIndex(t => t[0] === a.tip) - TI.findIndex(t => t[0] === b.tip))
-  const fila = r => `<li><a href="#atles/${r.id}">${r.tit}</a>${r.sub ? `<span>${r.sub}</span>` : ''}</li>`
-  function pinta() { marca(c.arrel, 't', est.t); marca(c.arrel, 'k', est.k); c.titol('Atles del coneixement')
-    const l = llista().filter(r => est.t || est.k || r.tip === 'resum'), mapes = (S.mapesPresentacions || []).filter(m => !est.t || m.t === est.t)
-    out.className = 'index-a' + (est.t && !est.k ? ' dues' : ''); out.innerHTML = (est.k ? '<p><button type="button" class="treu" data-k="">← Tots els recursos</button></p>' : '') + TI.filter(([k]) => l.some(r => r.tip === k)).map(([k, n], i) => `<section class="grup-a" style="--s:${COL[TI.findIndex(t => t[0] === k) % 6]}"><h2>${n}</h2><ul>${l.filter(r => r.tip === k).map(fila).join('')}</ul></section>`).join('')
-      + (mapes.length && (!est.k || ['geo', 'his'].includes(est.k)) ? `<section class="grup-a" style="--s:#fff0a6"><h2>Els mapes de les presentacions</h2><ul class="minis">${mapes.map(m => { const p = S.temes.flatMap(t => t.presentacions).find(p => p.codi === m.v.split(' ')[0]); return `<li><a href="${p.pdf}#page=${m.v.split(' ')[1]}" target="_blank" rel="noopener"><img src="${m.img}" alt="" loading="lazy"><span>${m.n}${NOVA}</span></a></li>` }).join('')}</ul></section>` : '') }
-
-  /* ---------- El recurs obert en gran ---------- */
+  /* Els mapes muts de les presentacions surten com un recurs més, amb la imatge i l'enllaç */
+  const muts = (S.mapesPresentacions || []).filter(m => m.mut).map(m => ({ id: m.mut, k: 'imatge', tip: 'his', t: m.t, tit: m.n, intro: m.x, img: m.img, v: m.v })); muts.forEach(m => per[m.id] = m)
+  const TOT = [...REC, ...muts], temaDe = k => S.temes.find(t => t.codi === k)
+  let t = '', ara = null
+  c.arrel.innerHTML = c.llibreta('<div class="index-a"></div>', '<div class="mostra-a" aria-live="polite"></div>', 'atl')
+  const $ = s => c.arrel.querySelector(s), index = $('.index-a'), out = $('.mostra-a'), dreta = $('.dreta')
+  function pinta() { const l = TOT.filter(r => r.t.includes(t))
+    index.innerHTML = `<header><h1 tabindex="-1">Atles del coneixement</h1><p>Tria un tema i clica el que vulguis veure.</p></header>
+      <nav class="temes-a" aria-label="Tema">${S.temes.map(x => `<a href="#atles/tema/${x.id}" ${x.codi === t ? 'aria-current="true"' : ''}>${x.nom}</a>`).join('')}</nav>
+      ${GRUPS.map(([n, d, tips], i) => { const g = tips.flatMap(k => l.filter(r => r.tip === k)); return g.length ? `<section class="grup-a" style="--s:${COL[i]}"><h2>${n}</h2><p>${d}</p><ul>${g.map(r => `<li><a href="#atles/${r.id}" ${r === ara ? 'aria-current="true"' : ''}>${r.tit.replace(/^Resum: ./, x => x.slice(-1).toUpperCase())}</a></li>`).join('')}</ul></section>` : '' }).join('')}` }
   /* «El naixement…», pàgines 11, 12 i 13 */
   const nets = r => { const g = {}; [].concat(r.v || []).forEach(v => { const [k, n] = v.split(' '); (g[k] ||= []).push(n) })
     return Object.entries(g).map(([k, l]) => { const p = S.temes.flatMap(t => t.presentacions).find(p => p.codi === k); return `«${p.nom}», ${l.length > 1 ? 'pàgines' : 'pàgina'} ${l.map(n => `<a href="${p.pdf}#page=${n}" target="_blank" rel="noopener">${n}${NOVA}</a>`).join(', ')}` }).join(' · ') }
-  function tanca(h) { if (!obert) return; if (document.fullscreenElement) document.exitFullscreen(); obert.remove(); obert = null; document.documentElement.classList.remove('atles-obert') }
-  function obre(r) { const l = REC.filter(x => [...x.t].some(t => r.t.includes(t))), i = l.indexOf(r), ant = l[(i - 1 + l.length) % l.length], seg = l[(i + 1) % l.length]
-    if (!obert) tornaFocus = document.activeElement; tanca()
-    const e = obert = document.createElement('div'); e.className = 'visor-a'; e.setAttribute('role', 'dialog'); e.setAttribute('aria-modal', 'true'); e.setAttribute('aria-label', r.tit)
-    const tornar = '#atles' + (est.t ? '/tema/' + S.temes.find(t => t.codi === est.t).id : '')
-    e.innerHTML = `<header><a class="b" href="#atles/${ant.id}" title="${ant.tit}">← Anterior</a><a class="b" href="#atles/${seg.id}" title="${seg.tit}">Següent →</a><span class="esp"></span><button type="button" class="b" data-z="-1" aria-label="Redueix">−</button><output>100 %</output><button type="button" class="b" data-z="1" aria-label="Amplia">+</button><button type="button" class="b" data-z="0">Mida original</button>${(r.nota || []).length ? '<button type="button" class="b" data-notes aria-pressed="true">Amaga les notes</button>' : ''}<button type="button" class="b pc" data-pc>Pantalla completa</button><a class="b tanca" href="${tornar}">Tanca ✕</a></header>
-      <div class="llenc" tabindex="0"><article class="full-a k-${r.k}"><h2>${r.tit}</h2>${r.data ? `<p class="data-r">${r.data}</p>` : ''}${D[r.k](r, S)}
-      <footer>${r.v ? `<p class="on"><b>On ho hem treballat?</b> ${nets(r)}</p>` : ''}${(r.d || []).length ? `<p class="on"><b>Paraules del Diccionari:</b> ${r.d.map(w => `<a href="#diccionari/paraula/${slug(w)}">${w}</a>`).join(', ')}</p>` : ''}${(r.r || []).filter(x => per[x]).length ? `<p class="on"><b>Mira també:</b> ${r.r.filter(x => per[x]).map(x => `<a href="#atles/${x}">${per[x].tit}</a>`).join(' · ')}</p>` : ''}${r.fonts ? `<p class="fonts">${r.fonts}</p>` : ''}</footer></article></div>`
-    c.arrel.append(e); document.documentElement.classList.add('atles-obert'); c.titol(r.tit); connecta(e, r); e.querySelector('.tanca').focus({ preventScroll: true }) }
-  function connecta(e, r) { const q = s => e.querySelector(s), qq = s => [...e.querySelectorAll(s)], ll = q('.llenc'), f = q('.full-a'); let z = 1
-    const zoom = v => { const cx = (ll.scrollLeft + ll.clientWidth / 2) / z, cy = (ll.scrollTop + ll.clientHeight / 2) / z; z = Math.min(4, Math.max(.6, v)); f.style.width = f.offsetWidth0 + 'px'; f.style.zoom = z; q('output').textContent = Math.round(z * 100) + ' %'; if (z === 1) f.style.width = ''; ll.scrollLeft = cx * z - ll.clientWidth / 2; ll.scrollTop = cy * z - ll.clientHeight / 2 }
-    f.offsetWidth0 = f.offsetWidth
-    qq('[data-z]').forEach(b => b.onclick = () => { if (z === 1) f.offsetWidth0 = f.offsetWidth; const k = +b.dataset.z; zoom(k ? z * (k > 0 ? 1.25 : .8) > .97 && z * (k > 0 ? 1.25 : .8) < 1.03 ? 1 : z * (k > 0 ? 1.25 : .8) : 1); if (!k) { ll.scrollTop = 0; ll.scrollLeft = 0 } })
-    q('[data-pc]').onclick = () => document.fullscreenElement ? document.exitFullscreen() : e.requestFullscreen && e.requestFullscreen()
-    if (!e.requestFullscreen) q('[data-pc]').remove()
-    const n = q('[data-notes]'); if (n) n.onclick = () => { const v = f.classList.toggle('sense-notes'); n.textContent = v ? 'Mostra les notes' : 'Amaga les notes'; n.setAttribute('aria-pressed', !v) }
-    e.onkeydown = k => { if (k.key === 'Escape' && !document.fullscreenElement) location.hash = q('.tanca').getAttribute('href').slice(1); else if ((k.key === 'Enter' || k.key === ' ') && k.target.matches('.punt,.zona')) { k.preventDefault(); k.target.dispatchEvent(new MouseEvent('click', { bubbles: true })) }
-      else if (k.key === 'Tab') { const F = qq('a[href],button,input,summary,[tabindex="0"]').filter(x => x.getClientRects().length); if (k.shiftKey && k.target === F[0]) { k.preventDefault(); F[F.length - 1].focus() } else if (!k.shiftKey && k.target === F[F.length - 1]) { k.preventDefault(); F[0].focus() } } }
-    /* Arrossegar amb el ratolí; amb el dit ja es desplaça sol */
-    let d = null; ll.onpointerdown = p => { if (p.pointerType === 'mouse' && !p.target.closest('a,button,input,summary')) d = [p.clientX, p.clientY, ll.scrollLeft, ll.scrollTop] }
-    ll.onpointermove = p => { if (d) { ll.scrollLeft = d[2] - p.clientX + d[0]; ll.scrollTop = d[3] - p.clientY + d[1] } }; ll.onpointerup = ll.onpointerleave = () => d = null
+  const buida = () => { ara = null; gran(false); out.innerHTML = `<p class="pista-a">${c.fletxa('b')} Clica una cosa de la llista i la veuràs aquí.</p>` }
+  function gran(v) { dreta.classList.toggle('gran', v); document.documentElement.classList.toggle('atles-obert', v); const b = $('[data-gran]'); if (b) { b.textContent = v ? 'Tanca ✕' : 'Veure en gran'; b.setAttribute('aria-pressed', v) } }
+  function obre(r) { ara = r
+    out.innerHTML = `<article class="full-a k-${r.k}"><a class="amunt-a" href="#atles/tema/${temaDe(t).id}">← Torna a la llista</a><button type="button" class="gran-a" data-gran aria-pressed="false">Veure en gran</button><h2 tabindex="-1">${r.tit}</h2>${r.data ? `<p class="data-r">${r.data}</p>` : ''}${D[r.k](r, S)}
+      <footer>${r.v ? `<p class="on"><b>On ho hem treballat?</b> ${nets(r)}</p>` : ''}${r.fonts ? `<p class="fonts">${r.fonts}</p>` : ''}</footer></article>`
+    c.titol(r.tit); connecta(out.firstElementChild, r) }
+  function connecta(e, r) { const q = s => e.querySelector(s), qq = s => [...e.querySelectorAll(s)]
+    q('[data-gran]').onclick = () => { gran(!dreta.classList.contains('gran')); dreta.scrollTop = 0; q('[data-gran]').focus() }
+    e.onkeydown = k => { if ((k.key === 'Enter' || k.key === ' ') && k.target.matches('.punt,.zona')) { k.preventDefault(); k.target.dispatchEvent(new MouseEvent('click', { bubbles: true })) } }
     qq('[data-v]').forEach(b => b.onclick = () => { const t = b.nextElementSibling, o = t.hidden; qq('.fitxa-v').forEach(x => x.hidden = true); qq('[data-v]').forEach(x => x.setAttribute('aria-expanded', false)); t.hidden = !o; b.setAttribute('aria-expanded', o) })
     if (r.k !== 'mapa') return
-    const info = q('.info'), inici = info.innerHTML, tria = (n, x) => { info.innerHTML = `<h3>${n}</h3><p>${txt(x)}</p>`; if (matchMedia('(max-width:900px)').matches) info.scrollIntoView({ block: 'nearest', behavior: 'smooth' }) }
+    const info = q('.info'), inici = info.innerHTML, tria = (n, x) => { info.innerHTML = `<h3>${n}</h3><p>${txt(x)}</p>` }
     const neta = () => qq('.actiu').forEach(x => x.classList.remove('actiu'))
     qq('.punt').forEach(g => g.onclick = () => { neta(); g.classList.add('actiu'); const p = r.punts[+g.dataset.i]; tria(p.n + (p.a ? ' · ' + (p.q || p.a) : ''), p.x) })
     qq('.zona').forEach(g => g.onclick = () => { if (!g.dataset.x) return; neta(); g.classList.add('actiu'); tria(g.dataset.n, g.dataset.x) })
@@ -97,11 +81,13 @@ Q.apartat('atles', c => { const { S } = c, per = {}; REC.forEach(r => per[r.id] 
     const ara = q('[data-ara]'); if (ara) ara.onclick = () => { const v = q('.ara').toggleAttribute('hidden'); ara.setAttribute('aria-pressed', !v); ara.textContent = v ? 'Mostra les fronteres d’avui' : 'Amaga les fronteres d’avui' }
     const t = q('input[type=range]'); if (t) t.oninput = () => { const a = r.anys[+t.value]; q('.barra-t output').textContent = a; t.setAttribute('aria-valuetext', a); let k = 0; qq('.punt').forEach(x => { const v = +x.dataset.a <= a; x.toggleAttribute('hidden', !v); k += v }); neta(); tria(`Cap al ${a}`, `Al mapa hi ha ${k === 1 ? 'una sola ciutat' : k + ' ciutats'} amb impremta. ${r.textAnys[a] || ''}`) } }
 
-  c.arrel.addEventListener('click', e => { const b = e.target.closest('button'); if (!b || b.closest('.visor-a')) return
-    if (b.dataset.t !== undefined) { est.t = b.dataset.t; const t = S.temes.find(t => t.codi === est.t); window.Apartats.adreca('#atles' + (t ? '/tema/' + t.id : '')); pinta() }
-    else if (b.dataset.k !== undefined) { est.k = est.k === b.dataset.k ? '' : b.dataset.k; pinta(); portaA(out) } })
-  c.omple(); pinta()
-  return { ves: ([x, y]) => { if (per[x]) return obre(per[x]); const t = x === 'tema' && S.temes.find(t => t.id === y); est.t = t ? t.codi : ''; const era = obert; tanca(); pinta(); if (era && tornaFocus && document.contains(tornaFocus)) tornaFocus.focus({ preventScroll: true }) } }
+  const esc = e => { if (e.key === 'Escape' && dreta.classList.contains('gran')) gran(false) }; document.addEventListener('keydown', esc)
+  let vist = false
+  return { ves: ([x, y]) => { const r = per[x]; gran(false)
+    if (r) { if (!r.t.includes(t)) t = [...r.t][0]; obre(r); pinta()
+      if (matchMedia('(max-width:820px)').matches) dreta.scrollIntoView(); else scrollTo(0, 0); if (vist) out.querySelector('h2').focus({ preventScroll: true }) }
+    else { const te = x === 'tema' && S.temes.find(z => z.id === y); t = te ? te.codi : t || S.temes[0].codi; buida(); pinta(); c.titol('Atles del coneixement'); if (vist && matchMedia('(max-width:820px)').matches) c.arrel.scrollIntoView(); if (vist) index.querySelector('[aria-current]')?.focus({ preventScroll: true }) }
+    vist = true } }
 })
 Q.atles.recursos = REC
 })()

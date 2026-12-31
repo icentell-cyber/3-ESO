@@ -1,11 +1,13 @@
 /* Ludoteca històrica · motor comú. Les preguntes de cada tema són a sala-X/taller/ludoteca/.
    #tema            els jocs d'un tema
    #tema/joc/nivell una partida (nivell 1, 2 o 3)
-   Cada partida té 4 preguntes. Primer surten les que l'alumne encara no ha vist en aquest navegador. No es desa cap nom ni s'envia res. */
+   Cada partida té 4 preguntes. Primer surten les que l'alumne encara no ha vist en aquest navegador. 
+   Si «registre.js» té adreça, abans de jugar es demana nom i grup, i en acabar la nota va sola al registre de la professora. */
 (() => {
 'use strict'
+const REG = () => window.Registre && Registre.actiu
 const T = [], NIVELLS = ['Principiant', 'Avançat', 'Expert'], PER = 4
-let IMG = {}, TAU = {}, arrel, P
+let IMG = {}, TAU = {}, arrel, P, SALA = 'Sala I'
 window.Ludoteca = { tema: (m, b) => T.push({ ...m, banc: b }), materials: (i, t) => { IMG = i; TAU = t }, temes: T, obre, genera: (t, n) => carta(t, n) }
 const $ = s => arrel.querySelector(s), $$ = s => [...arrel.querySelectorAll(s)]
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -51,7 +53,7 @@ function nova(t, j, n) {
     if (lliures.length < PER) { const falten = barreja(tot.filter(i => !lliures.includes(i))).slice(0, PER - lliures.length); m.vistes = [...lliures]; lliures = [...lliures, ...falten]; m.vistes = [] }
     q = lliures.slice(0, PER).map(i => ({ ...b[i], id: i }))
   }
-  return { t, j, n, k: 0, q: q.map(x => ({ ...x, op: barreja([x.c, ...x.w]), r: null })) }
+  return { t, j, n, k: 0, id: REG() ? Registre.id() : '', inici: Date.now(), q: q.map(x => ({ ...x, op: barreja([x.c, ...x.w]), r: null })) }
 }
 
 /* ---------- Pantalles ---------- */
@@ -61,9 +63,9 @@ const dib = (n, c = '') => `<img class="dib ${c}" src="imatges/tinta/${n}.webp" 
 const nota = x => x === null ? '' : `<span class="mn">${fmt(x)}</span>`
 function pTema(t) {
   const joc = (j, i) => `<article class="joc-l">${dib(j.dib)}<div><h2>${i + 1}. ${j.nom}</h2><p>${j.que}</p><ul class="nivells">${NIVELLS.map((n, k) => { const m = lloc(t.id, j.id, k + 1).nota; return `<li><a class="n${k + 1}" href="#${t.id}/${j.id}/${k + 1}">${n}${m === null ? '' : `<span class="mn">${fmt(m)}</span>`}<span class="ocult"> de ${j.nom}${m === null ? '' : ', millor nota ' + fmt(m) + ' sobre 10'}</span></a></li>` }).join('')}</ul></div></article>`
-  return pagines(`<header class="cap-l"><div><p class="mida-petita">Ludoteca històrica</p><h1 tabindex="-1"><mark class="s-${t.color}">${t.nom}</mark></h1><p>${t.frase}</p></div>${dib(t.dib)}</header>
+  return pagines(`<header class="cap-l"><div><p class="mida-petita">Ludoteca històrica</p><h1 tabindex="-1"><mark class="s-${t.color}">${t.nom}</mark></h1><p>${t.frase}</p></div>${dib(t.dib)}</header>${REG() && Registre.qui ? `<p class="qui-l">Jugues com a <b>${esc(Registre.qui.nom)} ${esc(Registre.qui.cognoms)}</b>, ${esc(Registre.qui.grup)}. <button type="button" data-canvia>No ets tu? Canvia-ho</button></p>` : ''}
 <div class="guia-l"><h2>Què has de fer?</h2><ol><li>Tria un joc i comença pel nivell <b>Principiant</b>.</li><li>Respon quatre preguntes. Prem <b>Comprova</b> i llegeix l’explicació.</li><li>Mira la nota. Si vas bé, puja de nivell. Si no, torna-hi: les preguntes canvien.</li></ol><p>La llargada de les respostes no és cap pista. Aquí cal llegir i pensar.</p>
-<div class="recorda-l"><p>La millor nota de cada nivell es guarda en aquest navegador. No s’envia enlloc.</p><p>Hi pots jugar tantes vegades com vulguis. Vols molt bona nota? Repassa, torna-hi i millora-la!</p></div></div>
+<div class="recorda-l">${REG() ? '<p>Quan acabes una partida, la nota arriba sola a la professora. Es queda la millor.</p>' : '<p>La millor nota de cada nivell es guarda en aquest navegador. No s’envia enlloc.</p>'}<p>Hi pots jugar tantes vegades com vulguis. Vols molt bona nota? Repassa, torna-hi i millora-la!</p></div></div>
 ${(t.presentacions || []).length ? `<nav class="pres-l" aria-label="Presentacions"><h2>Repassa abans de jugar</h2><ul>${t.presentacions.map(p => `<li><a href="${p[1]}" target="_blank" rel="noopener">${p[0]}<span class="ocult"> (s’obre en una pestanya nova)</span></a></li>`).join('')}</ul></nav>` : ''}${joc(t.jocs[0], 0)}`,
   t.jocs.slice(1).map((j, i) => joc(j, i + 1)).join(''), 'tema-l')
 }
@@ -75,17 +77,36 @@ function pPregunta() {
 <p class="punts" aria-label="Pregunta ${k + 1} de ${PER}">${q.map((y, i) => `<i class="${y.r === null ? i === k ? 'ara' : '' : y.r === y.c ? 'be' : 'mal'}"></i>`).join('')}<span>Pregunta ${k + 1} de ${PER}</span></p>
 ${p}<h1 tabindex="-1" class="enunciat ${p ? '' : 'gran'}">${esc(x.q)}</h1>${p ? '' : dib('ludoteca-passatemps', 'fons-dib')}`,
   `<form class="opcions-l"><fieldset ${fet ? 'disabled' : ''}><legend>Tria una resposta</legend>${x.op.map((o, i) => `<label class="${fet ? o === x.c ? 'bona' : o === x.r ? 'dolenta' : 'altra' : ''}"><input type="radio" name="r" value="${i}" ${o === x.r ? 'checked' : ''}><b aria-hidden="true">${'ABCD'[i]}</b><span>${esc(o)}${fet && o === x.c ? '<em>Resposta correcta</em>' : fet && o === x.r ? '<em>La teva resposta</em>' : ''}</span></label>`).join('')}</fieldset>
-${fet ? `<div class="correccio-l ${be ? 'be' : 'mal'}" role="status" tabindex="-1"><h2>${be ? 'Correcte' : 'No és aquesta'}</h2><p>${esc(x.e)}</p></div><button type="button" class="boto" data-seg>${k + 1 < PER ? 'Pregunta següent' : 'Mira el resultat'}</button>` : '<p class="tria-una" role="status"></p><button class="boto">Comprova</button>'}</form>`, 'partida')
+${fet ? `<div class="correccio-l ${be ? 'be' : 'mal'}" role="status" tabindex="-1"><h2>${be ? 'Correcte' : 'No és aquesta'}</h2><p>${esc(x.e)}</p></div><button type="button" class="boto" data-seg>${k + 1 < PER ? 'Pregunta següent' : REG() ? 'Finalitza i envia' : 'Mira el resultat'}</button>` : '<p class="tria-una" role="status"></p><button class="boto">Comprova</button>'}</form>`, 'partida')
 }
 function pFinal() {
   const { t, j, n, q } = P, be = q.filter(x => x.r === x.c).length, x = be * 10 / PER, seg = n < 3 ? `<a class="boto" href="#${t.id}/${j.id}/${n + 1}">Puja a ${NIVELLS[n]}</a>` : `<a class="boto" href="#${t.id}">Tria un altre joc</a>`
   const torna = `<button type="button" class="boto" data-torna>Torna-hi amb preguntes noves</button>`
   return pagines(`<p class="fil"><a href="#${t.id}">← ${t.nom}</a> <span>${j.nom}</span> <b class="n${n}">${NIVELLS[n - 1]}</b></p><h1 tabindex="-1">Resultat</h1>
 <p class="nota-l"><svg viewBox="0 0 120 90" preserveAspectRatio="none" aria-hidden="true"><path d="M70 7C38 2 9 20 8 47C7 73 38 86 68 82C98 78 115 60 110 37C105 16 78 6 48 12"/></svg><b>${fmt(x)}</b><small>sobre 10</small></p>
+${REG() ? '<p class="envia-l" role="status"></p>' : ''}
 <p>Has encertat ${be} de ${PER} preguntes. La teva millor nota en aquest nivell és un ${fmt(lloc(t.id, j.id, n).nota)}.</p><p>${x >= 7.5 ? n < 3 ? 'Ja pots pujar de nivell.' : 'Domines el nivell més difícil d’aquest joc.' : 'Llegeix les explicacions i torna-hi. Les preguntes canviaran.'}</p>
 <div class="accions">${x >= 7.5 ? seg + torna : torna + `<a class="boto clar" href="#${t.id}">Tria un altre joc</a>`}</div>`,
   `<h2 class="subt">Repassa les respostes</h2><ol class="repas-l">${q.map(y => `<li class="${y.r === y.c ? 'be' : 'mal'}"><p>${esc(y.q)}</p><p class="sol">${esc(y.c)}</p><details ${y.r === y.c ? '' : 'open'}><summary>Per què?</summary><p>${esc(y.e)}</p></details></li>`).join('')}</ol>`, 'final-l')
 }
+/* Qui juga? Només surt si el registre està connectat */
+function pQui(t, j, n) {
+  return pagines(`<p class="fil"><a href="#${t.id}">← ${t.nom}</a> <span>${j.nom}</span> <b class="n${n}">${NIVELLS[n - 1]}</b></p><h1 tabindex="-1">Qui ets?</h1><p>Escriu el teu nom perquè la nota arribi a la professora. Només ho has de fer una vegada.</p>${dib(j.dib, 'fons-dib')}`,
+  `<form class="qui-f"><label>Nom<input name="nom" required maxlength="60" autocomplete="off"></label><label>Cognoms<input name="cognoms" required maxlength="80" autocomplete="off"></label><label>Grup<select name="grup" required><option value="">Carregant els grups…</option></select></label><p class="tria-una" role="status"></p><button class="boto" disabled>Comença a jugar</button><p class="petit">El nom s’esborra d’aquest ordinador quan tanques la pestanya.</p></form>`, 'partida')
+}
+function identifica(t, j, n) {
+  pinta(pQui(t, j, n)); const f = $('form'), g = f.elements.grup, b = f.querySelector('button'), av = $('.tria-una')
+  const carrega = () => Registre.grups().then(l => { if (!f.isConnected) return; g.innerHTML = '<option value="">Tria el teu grup</option>'; l.forEach(x => g.append(new Option(x, x))); b.disabled = false; av.textContent = '' })
+    .catch(() => { if (!f.isConnected) return; g.innerHTML = '<option value="">—</option>'; av.innerHTML = 'No s’han pogut carregar els grups. <button type="button">Torna-ho a provar</button>'; av.querySelector('button').onclick = () => { av.textContent = 'Carregant…'; carrega() } })
+  carrega()
+  f.onsubmit = e => { e.preventDefault(); const v = k => f.elements[k].value.trim().replace(/\s+/g, ' '), q = { nom: v('nom'), cognoms: v('cognoms'), grup: g.value }
+    if (!/^\p{L}/u.test(q.nom) || !/^\p{L}/u.test(q.cognoms)) { av.textContent = 'Revisa el nom i els cognoms.'; return }
+    Registre.qui = q; visita() }
+}
+function envia(p) { const e = $('.envia-l'), q = Registre.qui; if (!e || !q) return; e.className = 'envia-l'; e.textContent = 'Enviant la nota…'
+  Registre.envia({ id: p.id, ...q, sala: SALA, tema: p.t.nom, joc: p.j.nom, nivell: NIVELLS[p.n - 1], encerts: p.q.filter(x => x.r === x.c).length, preguntes: PER, inici: p.inici, final: p.final })
+    .then(() => { e.classList.add('be'); e.textContent = `Nota enviada a la professora · ${q.nom} ${q.cognoms}, ${q.grup}` })
+    .catch(() => { e.classList.add('mal'); e.innerHTML = 'La nota no s’ha pogut enviar. <button type="button">Torna-ho a enviar</button>'; e.querySelector('button').onclick = () => envia(p) }) }
 function pInici() {
   const f = t => `<article class="t-ini">${dib(t.dib)}<div><h2><mark class="s-${t.color}">${t.nom}</mark></h2><p>${t.frase}</p><a class="boto" href="#${t.id}">Obre els jocs ${t.de}</a></div></article>`
   return pagines(`<h1 tabindex="-1">Ludoteca històrica</h1>${T.slice(0, 2).map(f).join('')}`, T.slice(2).map(f).join(''), 'inici-l')
@@ -102,15 +123,15 @@ function pregunta(focus) {
     x.r = x.op[+r.value]; const m = lloc(P.t.id, P.j.id, P.n); if (!m.vistes.includes(x.id)) m.vistes.push(x.id); if (P.j.id === 'cartes') m.vistes = m.vistes.slice(-60); desa(); pregunta('.correccio-l') }
   else $('[data-seg]').onclick = () => { if (++P.k < PER) { pregunta('h1'); scrollTo(0, 0) } else final() }
 }
-function final() { const x = P.q.filter(y => y.r === y.c).length * 10 / PER, m = lloc(P.t.id, P.j.id, P.n); m.nota = Math.max(m.nota ?? 0, x); desa(); P.acabada = true
-  pinta(pFinal(), ''); scrollTo(0, 0); $('[data-torna]').onclick = () => { P = nova(P.t, P.j, P.n); pregunta('h1'); scrollTo(0, 0) } }
+function final() { const x = P.q.filter(y => y.r === y.c).length * 10 / PER, m = lloc(P.t.id, P.j.id, P.n); m.nota = Math.max(m.nota ?? 0, x); desa(); P.acabada = true; P.final = Date.now(); const p = P
+  pinta(pFinal(), ''); scrollTo(0, 0); if (REG()) envia(p); $('[data-torna]').onclick = () => { P = nova(P.t, P.j, P.n); pregunta('h1'); scrollTo(0, 0) } }
 function visita() {
   const [a, b, c] = location.hash.slice(1).split('/'), t = T.find(x => x.id === a), j = t && t.jocs.find(x => x.id === b), n = +c
-  if (j && n >= 1 && n <= 3) { P = nova(t, j, n); document.title = `${j.nom} · ${NIVELLS[n - 1]}`; pregunta('h1') }
-  else if (t) { document.title = `Ludoteca · ${t.nom}`; pinta(pTema(t)) } else { document.title = 'Ludoteca històrica · Sala 1'; pinta(pInici()) }
+  if (j && n >= 1 && n <= 3) { document.title = `${j.nom} · ${NIVELLS[n - 1]}`; if (REG() && !Registre.qui) identifica(t, j, n); else { P = nova(t, j, n); pregunta('h1') } }
+  else if (t) { document.title = `Ludoteca · ${t.nom}`; pinta(pTema(t)); const b = $('[data-canvia]'); if (b) b.onclick = () => { Registre.qui = null; pinta(pTema(t)) } } else { document.title = 'Ludoteca històrica · Sala 1'; pinta(pInici()) }
   scrollTo(0, 0)
 }
-function obre() { arrel = document.getElementById('ludoteca'); llegeix()
+function obre(o) { if (o && o.sala) SALA = o.sala; arrel = document.getElementById('ludoteca'); llegeix()
   try { if (localStorage.getItem('taller:lletra-clara') === '1') document.documentElement.classList.add('lletra-clara') } catch {}
   if (!location.hash) { const v = new URLSearchParams(location.search).get('tema'); if (T.some(t => t.id === v)) history.replaceState(null, '', location.pathname + '#' + v) }
   addEventListener('hashchange', visita); visita() }
