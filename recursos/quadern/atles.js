@@ -84,7 +84,7 @@ Q.apartat('atles', c => { const { S } = c, per = {}; REC.forEach(r => per[r.id] 
   const esc = e => { if (e.key === 'Escape' && dreta.classList.contains('gran')) gran(false) }; document.addEventListener('keydown', esc)
   let vist = false
   return { ves: ([x, y]) => { const r = per[x]; gran(false)
-    if (r) { if (!r.t.includes(t)) t = [...r.t][0]; obre(r); pinta()
+    if (r) { if (!t || !r.t.includes(t)) t = [...r.t][0]; obre(r); pinta()
       if (matchMedia('(max-width:820px)').matches) dreta.scrollIntoView(); else scrollTo(0, 0); if (vist) out.querySelector('h2').focus({ preventScroll: true }) }
     else { const te = x === 'tema' && S.temes.find(z => z.id === y); t = te ? te.codi : t || S.temes[0].codi; buida(); pinta(); c.titol('Atles del coneixement'); if (vist && matchMedia('(max-width:820px)').matches) c.arrel.scrollIntoView(); if (vist) index.querySelector('[aria-current]')?.focus({ preventScroll: true }) }
     vist = true } }
