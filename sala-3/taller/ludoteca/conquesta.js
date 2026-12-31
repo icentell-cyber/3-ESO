@@ -57,8 +57,8 @@ Ludoteca.tema({"id": "conquesta", "nom": "Conquesta i colònia", "de": "de Conqu
   testimonis: [
     [
       {"q": "Quina dona parla en nom de Cortés en aquest dibuix?", "c": "Malintzin", "w": ["La reina Isabel", "Pachamama", "Una noble inca"], "e": "És una còpia del Llenç de Tlaxcala, una font indígena.", "i": "malintzin"},
-      {"q": "Què mostra aquest dibuix del Còdex Florentí?", "c": "Malalts de verola", "w": ["Un banquet mexica", "Un joc de pilota", "Una classe d’escriptura"], "e": "Els mexiques no hi tenien defenses. La malaltia va arribar el 1520.", "i": "verola"},
-      {"q": "Quin moment dibuixa Guaman Poma?", "c": "Atahualpa a Cajamarca", "w": ["Colom a Guanahaní", "Moctezuma a Tenochtitlan", "Magallanes a Mactán"], "e": "És un cronista andí. El va fer cap al 1615.", "i": "cajamarca"},
+      {"q": "Què mostra aquest dibuix del Còdex Florentí?", "c": "Malalts de verola", "w": ["Un banquet mexica", "Un joc de pilota", "Una classe d’escriptura"], "e": "Els mexiques no hi tenien defenses. La malaltia va arribar el 1520.", "a": 1, "i": "verola"},
+      {"q": "Quin moment dibuixa Guaman Poma?", "c": "Atahualpa a Cajamarca", "w": ["Colom a Guanahaní", "Moctezuma a Tenochtitlan", "Magallanes a Mactán"], "e": "És un cronista andí. El va fer cap al 1615.", "a": 1, "i": "cajamarca"},
       {"q": "Compara les dues conquestes. Quina capital corresponia als inques?", "c": "Cusco", "w": ["Tenochtitlan", "Lima", "Veracruz"], "e": "Lima és la capital del virregnat, fundada pels castellans.", "t": "conquestes"},
       {"q": "Què surt en aquest gravat de Potosí?", "c": "Homes que treballen a dins d’una mina", "w": ["Un mercat de cacau", "Una església de Sevilla", "Un joc de pilota maia"], "e": "Les mines de plata eren la base del negoci.", "i": "mina"},
       {"q": "Quin producte de la taula va anar d’Amèrica a Europa?", "c": "La patata", "w": ["El cavall", "El blat", "La canya de sucre"], "e": "Abans de 1492 no hi havia truita de patates.", "t": "intercanvi"}

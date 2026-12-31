@@ -56,8 +56,8 @@ Ludoteca.tema({"id": "cultures", "nom": "Maies, mexiques i inques", "de": "de Ma
   ],
   peces: [
     [
-      {"q": "Què és aquesta peça?", "c": "Un quipu inca", "w": ["Un collaret maia", "Una xarxa de pescar", "Una corona mexica"], "e": "Els nusos guardaven informació: habitants, collites, tributs.", "i": "quipu"},
-      {"q": "Quin edifici és aquest i de qui és?", "c": "El Temple de les Inscripcions, dels maies", "w": ["El Coricancha, dels inques", "El Temple Major, dels mexiques", "Una església colonial"], "e": "És a Palenque. A dins hi havia la tomba del rei Pakal.", "i": "palenque"},
+      {"q": "Què és aquesta peça?", "c": "Un quipu inca", "w": ["Un collaret maia", "Una xarxa de pescar", "Una corona mexica"], "e": "Els nusos guardaven informació: habitants, collites, tributs.", "a": 1, "i": "quipu"},
+      {"q": "Quin edifici és aquest i de qui és?", "c": "El Temple de les Inscripcions, dels maies", "w": ["El Coricancha, dels inques", "El Temple Major, dels mexiques", "Una església colonial"], "e": "És a Palenque. A dins hi havia la tomba del rei Pakal.", "a": 1, "i": "palenque"},
       {"q": "Quin poble va construir aquest lloc?", "c": "Els inques", "w": ["Els maies", "Els mexiques", "Els taïnos"], "e": "És Machu Picchu, al Perú, cap al 1450.", "i": "machu"},
       {"q": "Mira la taula. Quin poble té ciutats estat?", "c": "Els maies", "w": ["Els mexiques", "Els inques", "Tots tres"], "e": "No tenien un emperador comú.", "t": "civilitzacions"},
       {"q": "Què representa la imatge central del Còdex Mendoza?", "c": "Una àguila damunt d’un cactus", "w": ["Un vaixell de Colom", "Una llama amb càrrega", "El déu Inti"], "e": "És la fundació llegendària de Tenochtitlan.", "i": "mendoza"},

@@ -70,7 +70,9 @@ ${(t.presentacions || []).length ? `<nav class="pres-l" aria-label="Presentacion
   t.jocs.slice(1).map((j, i) => joc(j, i + 1)).join(''), 'tema-l')
 }
 const taula = k => { const x = TAU[k]; return `<table><caption>${x.titol}</caption><thead><tr>${x.files[0].map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${x.files.slice(1).map(f => `<tr>${f.map((c, i) => i ? `<td>${c}</td>` : `<th scope="row">${c}</th>`).join('')}</tr>`).join('')}</tbody></table>` }
-const prova = q => q.i ? `<figure class="obra"><button type="button" data-amplia="${q.i}"><img src="ludoteca/img/${q.i}.webp" alt="${IMG[q.i].alt}"><span>Amplia</span></button><figcaption>${IMG[q.i].peu}</figcaption></figure>` : q.t ? taula(q.t) : q.carta ? `<div class="carta">${q.llista ? `<ol>${q.carta.map(x => `<li>${x}</li>`).join('')}</ol>` : q.carta.map(x => `<p>${x}</p>`).join('')}</div>` : ''
+/* a: el peu diria la resposta. No surt fins que han respost */
+const peu = q => q.a && q.r === null ? 'Sabràs què és quan responguis.' : IMG[q.i].peu
+const prova = q => q.i ? `<figure class="obra"><button type="button" data-amplia="${q.i}"><img src="ludoteca/img/${q.i}.webp" alt="${IMG[q.i].alt}"><span>Amplia</span></button><figcaption>${peu(q)}</figcaption></figure>` : q.t ? taula(q.t) : q.carta ? `<div class="carta">${q.llista ? `<ol>${q.carta.map(x => `<li>${x}</li>`).join('')}</ol>` : q.carta.map(x => `<p>${x}</p>`).join('')}</div>` : ''
 function pPregunta() {
   const { t, j, n, k, q } = P, x = q[k], fet = x.r !== null, be = x.r === x.c, p = prova(x)
   return pagines(`<p class="fil"><a href="#${t.id}">← ${t.nom}</a> <span>${j.nom}</span> <b class="n${n}">${NIVELLS[n - 1]}</b></p>
@@ -116,7 +118,7 @@ function pinta(h, extra, focus = 'h1') { arrel.innerHTML = barra(extra) + h
   $('.lletra-b').onclick = e => { const v = document.documentElement.classList.toggle('lletra-clara'); e.currentTarget.setAttribute('aria-pressed', v); try { localStorage.setItem('taller:lletra-clara', v ? '1' : '0') } catch {} }
   $$('[data-amplia]').forEach(b => b.onclick = () => amplia(b.dataset.amplia))
   if (pinta.feta && focus) $(focus)?.focus({ preventScroll: focus === 'h1' }); pinta.feta = true }
-function amplia(k) { const d = document.createElement('dialog'); d.className = 'amplia'; d.innerHTML = `<button type="button">Tanca</button><img src="ludoteca/img/${k}.webp" alt="${IMG[k].alt}"><p>${IMG[k].peu}</p>`; document.body.append(d); d.onclick = e => { if (e.target === d || e.target.tagName === 'BUTTON') d.close() }; d.onclose = () => d.remove(); d.showModal() }
+function amplia(k) { const d = document.createElement('dialog'); d.className = 'amplia'; d.innerHTML = `<button type="button">Tanca</button><img src="ludoteca/img/${k}.webp" alt="${IMG[k].alt}"><p>${peu(P.q[P.k])}</p>`; document.body.append(d); d.onclick = e => { if (e.target === d || e.target.tagName === 'BUTTON') d.close() }; d.onclose = () => d.remove(); d.showModal() }
 function pregunta(focus) {
   pinta(pPregunta(), '', focus); const x = P.q[P.k], f = $('form')
   if (x.r === null) f.onsubmit = e => { e.preventDefault(); const r = f.querySelector(':checked'); if (!r) { $('.tria-una').textContent = 'Primer tria una resposta.'; return }

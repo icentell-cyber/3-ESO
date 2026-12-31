@@ -7,16 +7,16 @@ Ludoteca.tema({"id": "reis", "nom": "Els Reis Catòlics", "de": "dels Reis Catò
       {"q": "Què era Isabel d’Enric IV?", "c": "La seva germanastra", "w": ["La seva filla", "La seva cosina", "La seva esposa"], "e": "Tenien el mateix pare, Joan II de Castella, però mares diferents."},
       {"q": "Qui eren els pares d’Isabel?", "c": "Joan II de Castella i Isabel de Portugal", "w": ["Joan II d’Aragó i Joana Enríquez", "Enric IV i Joana de Portugal", "Joan II de Castella i Maria d’Aragó"], "e": "Maria d’Aragó va ser la primera esposa de Joan II i la mare d’Enric IV."},
       {"q": "Com es deia la filla d’Enric IV?", "c": "Joana de Castella", "w": ["Joana Enríquez", "Isabel de Portugal", "Blanca de Navarra"], "e": "Va néixer el 1462 i les Corts la van jurar com a hereva."},
-      {"q": "Què fan els nobles d’aquesta imatge?", "c": "Destronen un ninot que representa Enric IV", "w": ["Coronen Isabel a Segòvia", "Enterren l’infant Alfons", "Reben Carles de Viana"], "e": "És la Farsa d’Àvila, del 1465, imaginada al segle XIX.", "i": "avila"},
+      {"q": "Què fan els nobles d’aquesta imatge?", "c": "Destronen un ninot que representa Enric IV", "w": ["Coronen Isabel a Segòvia", "Enterren l’infant Alfons", "Reben Carles de Viana"], "e": "És la Farsa d’Àvila, del 1465, imaginada al segle XIX.", "a": 1, "i": "avila"},
       {"q": "Mira la taula. L’any 1462, qui va primer per heretar Castella?", "c": "Joana, la filla del rei", "w": ["Isabel, la germanastra", "Alfons, el germanastre", "Beltrán de la Cueva"], "e": "Els fills del rei passen davant dels germans.", "t": "fila"},
-      {"q": "On va ser reconeguda Isabel com a hereva, el 1468?", "c": "Als Toros de Guisando", "w": ["A Cervera", "A Valladolid", "A Vilafranca"], "e": "El Pacte dels Toros de Guisando es va fer al costat d’aquestes escultures.", "i": "toros"}
+      {"q": "On va ser reconeguda Isabel com a hereva, el 1468?", "c": "Als Toros de Guisando", "w": ["A Cervera", "A Valladolid", "A Vilafranca"], "e": "El Pacte dels Toros de Guisando es va fer al costat d’aquestes escultures.", "a": 1, "i": "toros"}
     ],
     [
       {"q": "Alfons era més petit que Isabel. Per què anava davant seu per heretar?", "c": "A Castella un germà passava davant d’una germana", "w": ["Alfons era fill del primer matrimoni", "Isabel havia renunciat al tron", "Alfons era fill d’Enric IV"], "e": "Isabel va néixer el 1451 i Alfons, el 1453. L’edat no ho decidia tot.", "t": "fila"},
       {"q": "Què va guanyar Enric IV amb el Pacte dels Toros de Guisando?", "c": "La pau i ser l’únic rei", "w": ["La Corona d’Aragó", "Un marit per a la seva filla", "El regne de Navarra"], "e": "Isabel hi va guanyar el títol d’hereva. No es podia casar sense el consentiment del rei."},
       {"q": "Per què anomenaven Joana «la Beltraneja»?", "c": "Els enemics del rei deien que el pare era Beltrán de la Cueva", "w": ["Havia nascut en un poble que es deia Beltrán", "Era el cognom de la seva mare", "S’havia casat amb Beltrán de la Cueva"], "e": "No s’ha demostrat mai. Enric IV la va reconèixer com a filla."},
       {"q": "Mort Alfons, uns nobles volen fer reina Isabel. Què respon ella?", "c": "Que mentre Enric IV sigui viu, el rei és ell", "w": ["Que prefereix ser reina de Portugal", "Que vol governar amb Joana", "Que accepta i comença una guerra"], "e": "Però vol que la reconeguin com a hereva. És prudent i també és estratègia."},
-      {"q": "A qui representa aquesta escultura?", "c": "Alfons, el germà d’Isabel", "w": ["Ferran, el marit d’Isabel", "Enric IV de jove", "Carles de Viana"], "e": "Els nobles rebels el van proclamar rei el 1465. Va morir el 1468, amb catorze anys.", "i": "alfons"},
+      {"q": "A qui representa aquesta escultura?", "c": "Alfons, el germà d’Isabel", "w": ["Ferran, el marit d’Isabel", "Enric IV de jove", "Carles de Viana"], "e": "Els nobles rebels el van proclamar rei el 1465. Va morir el 1468, amb catorze anys.", "a": 1, "i": "alfons"},
       {"q": "Per què Enric IV fa tornar Isabel i Alfons a la cort?", "c": "Per tenir-los controlats", "w": ["Per donar-los el tron", "Per casar-los entre ells", "Per enviar-los a Aragó"], "e": "Un germà del rei podia ser molt útil per als nobles descontents."}
     ],
     [
@@ -32,8 +32,8 @@ Ludoteca.tema({"id": "reis", "nom": "Els Reis Catòlics", "de": "dels Reis Catò
     [
       {"q": "Qui eren els pares de Ferran?", "c": "Joan II d’Aragó i Joana Enríquez", "w": ["Joan II de Castella i Isabel de Portugal", "Joan II d’Aragó i Blanca de Navarra", "Alfons el Magnànim i Maria d’Aragó"], "e": "Joana Enríquez era la segona esposa de Joan II d’Aragó."},
       {"q": "Què era Carles de Viana de Ferran?", "c": "El seu germanastre", "w": ["El seu oncle", "El seu pare", "El seu cosí"], "e": "Tenien el mateix pare. La mare de Carles era Blanca de Navarra."},
-      {"q": "Quina escena imagina aquest quadre?", "c": "Carles de Viana entre els seus llibres", "w": ["Enric IV a la Farsa d’Àvila", "Ferran al setge de Girona", "Joan II signant a Vilafranca"], "e": "José Moreno Carbonero el va pintar el 1881. Carles era un home molt culte.", "i": "viana"},
-      {"q": "Què és aquest objecte de Joana Enríquez?", "c": "Un segell per validar documents", "w": ["Una moneda per pagar soldats", "Una medalla del seu casament", "Un mirall de la reina"], "e": "Joana era lloctinent: governava en nom del rei.", "i": "segell"},
+      {"q": "Quina escena imagina aquest quadre?", "c": "Carles de Viana entre els seus llibres", "w": ["Enric IV a la Farsa d’Àvila", "Ferran al setge de Girona", "Joan II signant a Vilafranca"], "e": "José Moreno Carbonero el va pintar el 1881. Carles era un home molt culte.", "a": 1, "i": "viana"},
+      {"q": "Què és aquest objecte de Joana Enríquez?", "c": "Un segell per validar documents", "w": ["Una moneda per pagar soldats", "Una medalla del seu casament", "Un mirall de la reina"], "e": "Joana era lloctinent: governava en nom del rei.", "a": 1, "i": "segell"},
       {"q": "Per què Ferran es converteix en l’hereu, el 1461?", "c": "Mor Carles de Viana", "w": ["Mor Joan II d’Aragó", "Es casa amb Isabel", "Guanya una batalla a Navarra"], "e": "Carles era el fill gran i anava davant seu."},
       {"q": "De quin territori era rei Ferran quan tenia setze anys?", "c": "De Sicília", "w": ["De Castella", "De Navarra", "De Portugal"], "e": "El seu pare l’hi va fer el 1468. Rei d’Aragó no ho serà fins al 1479."}
     ],
@@ -61,7 +61,7 @@ Ludoteca.tema({"id": "reis", "nom": "Els Reis Catòlics", "de": "dels Reis Catò
       {"q": "Què és una unió dinàstica?", "c": "Dos regnes amb els mateixos reis i lleis diferents", "w": ["Dos regnes que es converteixen en un de sol", "Dues famílies que es fan la guerra", "Dos reis que governen el mateix regne"], "e": "Mateixos reis, però cada regne conserva les seves lleis, Corts, impostos i duanes."},
       {"q": "Quins dos regnes governaven els Reis Catòlics?", "c": "La Corona de Castella i la Corona d’Aragó", "w": ["La Corona de Castella i Portugal", "La Corona d’Aragó i França", "Portugal i Navarra"], "e": "Isabel era la reina de Castella. Ferran, el rei d’Aragó."},
       {"q": "Llegeix la taula. Quin producte venia Castella a Flandes?", "c": "La llana", "w": ["La seda", "El sucre", "Les espècies"], "e": "La llana de l’ovella merina era molt bona. La Mesta era l’organització dels ramaders.", "t": "corones"},
-      {"q": "Què hi ha en aquesta moneda?", "c": "Isabel i Ferran, cara a cara", "w": ["Enric IV i la seva filla Joana", "Joan II i Joana Enríquez", "Alfons V i Carles de Viana"], "e": "Les monedes arribaven a tot arreu. Mostraven uns reis units.", "i": "moneda"}
+      {"q": "Què hi ha en aquesta moneda?", "c": "Isabel i Ferran, cara a cara", "w": ["Enric IV i la seva filla Joana", "Joan II i Joana Enríquez", "Alfons V i Carles de Viana"], "e": "Les monedes arribaven a tot arreu. Mostraven uns reis units.", "a": 1, "i": "moneda"}
     ],
     [
       {"q": "Segons les Capitulacions de Cervera, on ha de viure Ferran?", "c": "A Castella, amb Isabel", "w": ["A Saragossa, amb el pare", "A Sicília, amb els soldats", "Allà on ell vulgui"], "e": "Tampoc no pot treure Isabel de Castella sense el seu consentiment."},
@@ -84,9 +84,9 @@ Ludoteca.tema({"id": "reis", "nom": "Els Reis Catòlics", "de": "dels Reis Catò
     [
       {"q": "Quines dues dones volen la corona de Castella?", "c": "Isabel i Joana", "w": ["Isabel i Joana Enríquez", "Joana i Blanca de Navarra", "Maria d’Aragó i Isabel"], "e": "Isabel era germanastra d’Enric IV. Joana n’era la filla."},
       {"q": "Quin fet fa esclatar el conflicte?", "c": "La mort d’Enric IV, el 1474", "w": ["La mort de Carles de Viana, el 1461", "El casament del 1469", "El setge de Girona, el 1462"], "e": "Isabel es fa proclamar reina a Segòvia de seguida. Joana també reclama el tron."},
-      {"q": "Quin rei entra a Castella per defensar Joana?", "c": "Alfons V de Portugal", "w": ["Joan II d’Aragó", "Ferran d’Aragó", "Enric IV"], "e": "Era l’oncle de Joana. Va entrar a Castella el maig del 1475.", "i": "alfonsv"},
+      {"q": "Quin rei entra a Castella per defensar Joana?", "c": "Alfons V de Portugal", "w": ["Joan II d’Aragó", "Ferran d’Aragó", "Enric IV"], "e": "Era l’oncle de Joana. Va entrar a Castella el maig del 1475.", "a": 1, "i": "alfonsv"},
       {"q": "Mira la taula. Qui fa costat a Isabel?", "c": "La Corona d’Aragó", "w": ["Portugal", "El rei de França", "El marquès de Villena"], "e": "Ferran, el seu marit, és l’hereu d’Aragó.", "t": "bandols"},
-      {"q": "Quin tractat acaba la guerra?", "c": "El Tractat d’Alcáçovas, del 1479", "w": ["Les Capitulacions de Cervera, del 1469", "La Concòrdia de Vilafranca, del 1461", "El Pacte dels Toros de Guisando, del 1468"], "e": "El signen Castella i Portugal. Aquesta és la signatura d’Isabel.", "i": "alcacovas"},
+      {"q": "Quin tractat acaba la guerra?", "c": "El Tractat d’Alcáçovas, del 1479", "w": ["Les Capitulacions de Cervera, del 1469", "La Concòrdia de Vilafranca, del 1461", "El Pacte dels Toros de Guisando, del 1468"], "e": "El signen Castella i Portugal. Aquesta és la signatura d’Isabel.", "a": 1, "i": "alcacovas"},
       {"q": "Qui queda com a reina de Castella?", "c": "Isabel", "w": ["Joana", "Joana Enríquez", "Isabel de Portugal"], "e": "Alfons V renuncia al tron de Castella. Joana acaba en un convent, a Portugal."}
     ],
     [

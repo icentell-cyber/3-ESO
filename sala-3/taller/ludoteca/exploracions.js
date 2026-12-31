@@ -58,10 +58,10 @@ Ludoteca.tema({"id": "exploracions", "nom": "Exploracions", "de": "d’Exploraci
     [
       {"q": "Aquest mapa és de cap a 1489. Quin continent hi falta?", "c": "Amèrica", "w": ["Àfrica", "Àsia", "Europa"], "e": "És anterior al viatge de Colom.", "i": "martellus"},
       {"q": "Per a què servia aquest instrument?", "c": "Per mesurar l’altura del Sol o d’un estel", "w": ["Per assenyalar el nord", "Per dibuixar els ports", "Per mesurar el pes de les espècies"], "e": "És un astrolabi. Permetia calcular la latitud.", "i": "astrolabi"},
-      {"q": "Què és aquest dibuix?", "c": "Una carta portolana, amb costes i ports", "w": ["Un plànol d’una església", "Un mapa de carreteres", "Un calendari de pagès"], "e": "Les línies marcaven rumbs per navegar.", "i": "portola"},
+      {"q": "Què és aquest dibuix?", "c": "Una carta portolana, amb costes i ports", "w": ["Un plànol d’una església", "Un mapa de carreteres", "Un calendari de pagès"], "e": "Les línies marcaven rumbs per navegar.", "a": 1, "i": "portola"},
       {"q": "Llegeix la taula. Qui arriba a l’Índia per mar?", "c": "Vasco da Gama", "w": ["Bartolomeu Dias", "Cristòfor Colom", "Pedro Álvares Cabral"], "e": "Va ser el maig de 1498, a Calicut.", "t": "viatges"},
-      {"q": "Quin vaixell és aquest?", "c": "Una rèplica d’una caravel·la", "w": ["Un vaixell de vapor", "Una galera romana", "Una canoa taïna"], "e": "La caravel·la era lleugera i ràpida, amb veles que aprofitaven bé el vent.", "i": "caravella"},
-      {"q": "Qui surt en aquest retrat del segle XVI?", "c": "Vasco da Gama", "w": ["Moctezuma II", "Francisco Pizarro", "Amerigo Vespucci"], "e": "És un retrat atribuït a Gregório Lopes, cap al 1524.", "i": "gama"}
+      {"q": "Quin vaixell és aquest?", "c": "Una rèplica d’una caravel·la", "w": ["Un vaixell de vapor", "Una galera romana", "Una canoa taïna"], "e": "La caravel·la era lleugera i ràpida, amb veles que aprofitaven bé el vent.", "a": 1, "i": "caravella"},
+      {"q": "Qui surt en aquest retrat del segle XVI?", "c": "Vasco da Gama", "w": ["Moctezuma II", "Francisco Pizarro", "Amerigo Vespucci"], "e": "És un retrat atribuït a Gregório Lopes, cap al 1524.", "a": 1, "i": "gama"}
     ],
     [
       {"q": "La paraula «America» apareix en aquest mapa de 1507. On la van escriure?", "c": "A l’actual Amèrica del Sud", "w": ["A l’actual Canadà", "Damunt de l’Índia", "Al mig de l’oceà Pacífic"], "e": "És la primera vegada que surt escrita.", "i": "america"},
@@ -69,7 +69,7 @@ Ludoteca.tema({"id": "exploracions", "nom": "Exploracions", "de": "d’Exploraci
       {"q": "Aquest gravat acompanyava la carta de Colom. Què ens diu de com viatjava la notícia?", "c": "Que s’imprimia amb imatges fetes per gent que no hi era", "w": ["Que Colom era també dibuixant", "Que només circulava per Amèrica", "Que els taïnos feien gravats a Basilea"], "e": "Es va imprimir a Basilea el 1493.", "i": "carta"},
       {"q": "Observa les dates. Quants anys passen entre el pas de Bona Esperança i l’arribada a l’Índia?", "c": "Deu", "w": ["Dos", "Vint", "Trenta-quatre"], "e": "1488 i 1498. Les exploracions portugueses anaven pas a pas.", "t": "viatges"},
       {"q": "Quina informació dona el document de Santa Fe?", "c": "Què guanyaria Colom si trobava terres", "w": ["Quants dies duraria el viatge", "Com vivien els taïnos", "On era exactament l’Àsia"], "e": "Càrrecs, títols i la desena part de les riqueses.", "i": "santafe"},
-      {"q": "La miniatura mostra un setge del 1453. Quina ciutat és?", "c": "Constantinoble", "w": ["Granada", "Tenochtitlan", "Calicut"], "e": "Els otomans de Mehmet II la van conquerir. És la fi de l’Imperi Bizantí.", "i": "constantinoble"}
+      {"q": "La miniatura mostra un setge del 1453. Quina ciutat és?", "c": "Constantinoble", "w": ["Granada", "Tenochtitlan", "Calicut"], "e": "Els otomans de Mehmet II la van conquerir. És la fi de l’Imperi Bizantí.", "a": 1, "i": "constantinoble"}
     ],
     [
       {"q": "Compara la taula dels càlculs. Quina conclusió és correcta?", "c": "La distància real era més de quatre vegades la que deia Colom", "w": ["La distància real era la meitat de la que deia Colom", "Colom i els experts deien el mateix", "Colom es va quedar curt per poc"], "e": "4.500 km davant de 19.600 km.", "t": "calculs"},
