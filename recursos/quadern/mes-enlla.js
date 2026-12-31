@@ -16,20 +16,21 @@ const CAT = [
   ['llibres', '', 'Entre llibres', 'Còmics, novel·les i lectures recomanades.'],
   ['maletes', '', 'Fem les maletes!', 'Llocs que pots visitar presencialment o virtualment.'],
   ['avui', 'avui', 'I això, què té a veure amb mi?', 'El passat que encara forma part del nostre present.']]
-Q.apartat('mes-enlla', c => { const { S } = c, { esc, presentacio, NOVA, adreca, slug, marca } = window.Apartats
+Q.apartat('mes-enlla', c => { const { S } = c, { esc, presentacio, NOVA, slug } = window.Apartats
   const per = {}; for (const k of ['histories', 'ciutats', 'aprop']) D[k].forEach(x => { x.k = k; per[x.id] = x })
   const ple = ([id, k]) => k ? D.histories.some(h => h.c === k) : id === 'maletes' ? D.ciutats.length + D.aprop.length + D.virtuals.length : D[id].length
   const CATS = CAT.filter(ple), cat = id => CATS.find(x => x[0] === id), catDe = h => CATS.find(x => x[1] === (h.c === 'vida' ? 'dia' : h.c)) || cat('maletes')
-  let t = c.t ? c.t.codi : '', ara = null, vistes = []
-  const val = x => !t || x.t === t || x.t === 'T'
+  let ara = null, vistes = []
   const text = s => s.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, a, b) => `<a class="mot" href="#diccionari/paraula/${slug(a)}">${b || a}</a>`)
   const fora = (u, n) => `<a href="${u}" target="_blank" rel="noopener">${n}${NOVA}</a>`
   const mapa = l => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(l)
   const foto = (i, cl = '', gran) => i ? `<figure class="foto-me ${cl}"><img src="${i.src}" width="${i.w}" height="${i.h}" alt="${esc(i.peu)}" ${gran ? '' : 'loading="lazy"'}>${gran ? `<figcaption>${i.peu}<small>${/domini/.test(i.c) ? 'Imatge: ' : 'Foto: '}${i.c}. Wikimedia Commons</small></figcaption>` : ''}</figure>` : ''
-  const filtre = `<div class="tries" role="group" aria-label="Tema">${[['', 'Tots els temes'], ...S.temes.map(x => [x.codi, x.nom])].map(([k, n]) => `<button type="button" data-t="${k}">${n}</button>`).join('')}</div>`
   const sorpresa = `<button type="button" class="postit pi-verd sorpresa" data-s><i>Avui tinc cinc minuts…</i><span>Explica’m alguna cosa que no sàpiga!</span><b>Sorprèn-me!</b></button>`
+  /* Dibuix de cada apartat: surt sol quan el fitxer és a la carpeta de «tinta» */
+  const DIB = { sabies: 'bombeta-idea', escandols: 'taca-tinta', 'un-dia': 'ploma-diari', misteris: 'lupa-documents', quadres: 'marc-museu', cine: 'projector-cine', llibres: 'llibres-punt', maletes: 'passaport-bitllets', avui: 'dues-fotos' }
+  const dib = id => S.tinta ? `<img class="dib-me" src="${S.tinta}${DIB[id]}.webp" alt="" hidden onload="this.hidden=false">` : ''
   const enrere = k => `<p class="enrere"><a href="#mes-enlla${k ? '/' + k[0] : ''}">← ${k ? k[2] : 'Tota la llibreta'}</a></p>`
-  const posa = (e, d, cl = '') => { c.arrel.innerHTML = c.llibreta(e, d, 'me ' + cl); marca(c.arrel, 't', t); c.omple() }
+  const posa = (e, d, cl = '') => { c.arrel.innerHTML = c.llibreta(e, d, 'me ' + cl); c.omple() }
   const parteix = l => { const n = Math.ceil(l.length / 2); return [l.slice(0, n), l.slice(n)] }
 
   /* ---------- Portada ---------- */
@@ -41,14 +42,14 @@ Q.apartat('mes-enlla', c => { const { S } = c, { esc, presentacio, NOVA, adreca,
     posa(`<header class="cap-ap">${c.lloc('mes-enlla.png')}<div><h1 tabindex="-1">Més enllà de l’aula</h1><p>La història que no ens ha donat temps d’explicar a classe.</p></div></header>
       <div class="llarg intro"><p>La història està plena d’assassinats, conspiracions, invents impossibles, decisions absurdes, descobriments extraordinaris i persones que van canviar el món.</p><p>Aquí trobaràs històries que potser no apareixeran a l’examen, però que probablement recordaràs durant molt més temps que algunes dates.</p><p>També hi trobaràs llibres, pel·lícules, documentals, museus i llocs que pots visitar.</p><p class="crit">Remena, tafaneja i deixa’t sorprendre!</p></div>
       <div class="dos-pi"><aside class="postit pi-groc"><h2>Això entra a l’examen?</h2><p>No. Pots continuar llegint tranquil·lament.</p></aside>${sorpresa}</div>
-      <ul class="album">${a.map(retall).join('')}</ul>`, `${filtre}<ul class="album">${b.map(retall).join('')}</ul>`, 'me-portada') }
+      <ul class="album">${a.map(retall).join('')}</ul>`, `<ul class="album">${b.map(retall).join('')}</ul>`, 'me-portada') }
 
   /* ---------- Llistes d'històries ---------- */
   const targeta = h => `<li class="tj tj-${h.c}"><a href="#mes-enlla/${h.id}">${foto(h.img)}<span><strong>${h.h}</strong>${h.ara ? `<em>${h.ara[0]} / ${h.ara[1]}</em>` : `<em>${h.q || ''}</em>`}</span></a></li>`
   const vida = l => l.length ? `<section class="vida"><h2 class="subt">I com ho feien per…?</h2><p class="llarg">Depenia de si eren rics o pobres, homes o dones, del nord o del sud. No hi havia una sola manera de viure.</p>${l.map(v => `<details name="vida" id="v-${v.id}"><summary>${v.h}</summary><p class="llarg">${v.p[0]}</p></details>`).join('')}</section>` : ''
   function llista(k, obre) { const [id, cod, nom, sub] = k; ara = null; c.titol(nom)
-    const l = D.histories.filter(h => h.c === cod && val(h)), v = id === 'un-dia' ? D.histories.filter(h => h.c === 'vida') : []
-    const cap = `${enrere()}<header class="cap-me"><h1 tabindex="-1">${nom}</h1><p>${sub}</p></header>${filtre}`, u = x => `<ul class="tjs">${x.map(targeta).join('')}</ul>`
+    const l = D.histories.filter(h => h.c === cod), v = id === 'un-dia' ? D.histories.filter(h => h.c === 'vida') : []
+    const cap = `${enrere()}<header class="cap-me">${dib(id)}<h1 tabindex="-1">${nom}</h1><p>${sub}</p></header>`, u = x => `<ul class="tjs">${x.map(targeta).join('')}</ul>`
     const nota = { sang: 'Compte: a cada història t’expliquem què és un fet documentat, què és una acusació i què és un rumor.', dia: 'Són recreacions: tu ets inventat, però el món que t’envolta surt de documents i llibres d’història.', mis: 'No tots els misteris ho són igual. A cada cas hi ha el que se sap i el que no.', avui: 'Museu virtual, pregunta de tot el curs: <b>Qui decideix què sabem del món?</b>', quadres: 'Clica els números de cada obra. I amplia-la!' }[cod]
     const [a, b] = v.length ? [l.slice(0, 10), l.slice(10)] : parteix(l)
     posa(cap + (nota ? `<p class="llarg nota-me">${nota}</p>` : '') + u(a), v.length ? vida(v) + (b.length ? `<div class="alt-me">${u(b)}</div>` : '') : `<div class="alt-me">${u(b)}</div>`, 'me-' + id)
@@ -80,26 +81,26 @@ Q.apartat('mes-enlla', c => { const { S } = c, { esc, presentacio, NOVA, adreca,
     posa(`${enrere(k)}${foto(h.img, 'gran-f', 1)}${amplia(h)}${segell}${curio(h)}`, `${tit}<div class="llarg cos-me">${paragrafs(h.p)}</div>${temps}${peu(h)}${altra(h)}`, 'me-' + k[0] + ' me-historia') }
 
   /* ---------- Cine i llibres ---------- */
-  function cine() { ara = null; c.titol('Història de cine'); const l = D.cine.filter(val), G = [...new Set(l.map(x => x.g))]
+  function cine() { ara = null; c.titol('Història de cine'); const l = D.cine, G = [...new Set(l.map(x => x.g))]
     const entrada = x => `<li class="entrada-c"><div class="tall"><b>${x.any}</b><span>${x.dur}</span><span>${x.llengua}</span></div><div><h3>${x.h}</h3><p class="sub-c">${x.s}</p><p class="llarg">${x.p}</p><dl><dt>Què és</dt><dd>${x.tipus}</dd><dt>Edat</dt><dd>${x.edat}</dd><dt>Hi surt</dt><dd>${x.r} ${presentacio(S, x.v)}</dd><dt>És fidel?</dt><dd><span class="punts-f" role="img" aria-label="${x.fid[0]} sobre 5">${'●'.repeat(x.fid[0])}${'○'.repeat(5 - x.fid[0])}</span> ${x.fid[1]}</dd><dt>On</dt><dd>${fora(x.on[1], x.on[0])}</dd></dl></div></li>`
     const bloc = g => `<h2 class="subt">${g}</h2><ul class="cartellera">${l.filter(x => x.g === g).map(entrada).join('')}</ul>`
-    posa(`${enrere()}<header class="cap-me"><h1 tabindex="-1">Història de cine</h1><p>Pel·lícules, documentals i coses per escoltar.</p></header>${filtre}<p class="llarg nota-me">Una pel·lícula no és un llibre d’història. Mira-la, gaudeix i després pregunta’t què s’han inventat.</p>${G.slice(0, 2).map(bloc).join('')}`, G.slice(2).map(bloc).join(''), 'me-cine') }
+    posa(`${enrere()}<header class="cap-me">${dib('cine')}<h1 tabindex="-1">Història de cine</h1><p>Pel·lícules, documentals i coses per escoltar.</p></header><p class="llarg nota-me">Una pel·lícula no és un llibre d’història. Mira-la, gaudeix i després pregunta’t què s’han inventat.</p>${G.slice(0, 2).map(bloc).join('')}`, G.slice(2).map(bloc).join(''), 'me-cine') }
   const NIV = ['', ['Per començar', 'Lectures breus, còmics i llibres visuals.'], ['Si t’agrada llegir', 'Novel·les juvenils.'], ['Per als més aventurers', 'Lectures més llargues o més complexes.']]
-  function llibres() { ara = null; c.titol('Entre llibres'); const l = D.llibres.filter(val)
+  function llibres() { ara = null; c.titol('Entre llibres'); const l = D.llibres
     const llibre = x => `<li class="llibre"><span class="coberta" style="--c:${x.col}" aria-hidden="true"><b>${x.h}</b><i>${x.aut}</i></span><div><h3>${x.h}</h3><p class="sub-c">${[x.aut, x.ed, x.any, x.pag].filter(Boolean).join(' · ')}</p><p class="llarg">${x.p}</p><p class="sub-c"><b>${x.gen}.</b> ${x.llengua}. ${x.r} ${presentacio(S, x.v)}</p></div></li>`
     const niv = n => { const m = l.filter(x => x.g === n); return m.length ? `<h2 class="subt">${NIV[n][0]}</h2><p class="llarg">${NIV[n][1]}</p><ul class="prestatge">${m.map(llibre).join('')}</ul>` : '' }
-    posa(`${enrere()}<header class="cap-me"><h1 tabindex="-1">Entre llibres</h1><p>Còmics, novel·les i lectures recomanades.</p></header>${filtre}${niv(1)}`, `${niv(2)}${niv(3)}${D.online.length ? `<h2 class="subt">Per llegir ara mateix</h2><ul class="llista-o">${D.online.map(o => `<li>${fora(o[2], o[0])}<span>${o[1]}. ${o[3]}.</span></li>`).join('')}</ul>` : ''}<aside class="postit pi-verd"><h2>I si no el tens?</h2><p>Demana’l a la biblioteca de l’institut o a la del teu poble. Amb el carnet de biblioteca també pots mirar si hi és en digital:</p><p>${c.fletxa('a')}${fora('https://biblioteca.ebiblio.cat/', 'Biblio Digital')}</p></aside>`, 'me-llibres') }
+    posa(`${enrere()}<header class="cap-me">${dib('llibres')}<h1 tabindex="-1">Entre llibres</h1><p>Còmics, novel·les i lectures recomanades.</p></header>${niv(1)}`, `${niv(2)}${niv(3)}${D.online.length ? `<h2 class="subt">Per llegir ara mateix</h2><ul class="llista-o">${D.online.map(o => `<li>${fora(o[2], o[0])}<span>${o[1]}. ${o[3]}.</span></li>`).join('')}</ul>` : ''}<aside class="postit pi-verd"><h2>I si no el tens?</h2><p>Demana’l a la biblioteca de l’institut o a la del teu poble. Amb el carnet de biblioteca també pots mirar si hi és en digital:</p><p>${c.fletxa('a')}${fora('https://biblioteca.ebiblio.cat/', 'Biblio Digital')}</p></aside>`, 'me-llibres') }
 
   /* ---------- Fem les maletes! ---------- */
   const SUB = [['a-casa', 'Sense sortir de casa'], ['ciutats', 'Si algun dia vas a…'], ['a-prop', 'Història a prop de casa']], TV = { v: 'Visita virtual', c: 'Col·lecció digital', i: 'Només informació' }
   function maletes(sub, focus) { ara = null; sub = SUB.some(s => s[0] === sub) ? sub : 'a-casa'; const nom = SUB.find(s => s[0] === sub)[1]; c.titol(nom)
-    const cap = `${enrere()}<header class="cap-me"><h1 tabindex="-1">Fem les maletes!</h1><p>Llocs que pots visitar presencialment o virtualment.</p></header><nav class="tries menu-m" aria-label="Fem les maletes!">${SUB.map(s => `<a href="#mes-enlla/maletes/${s[0]}" ${s[0] === sub ? 'aria-current="page"' : ''}>${s[1]}</a>`).join('')}</nav>`
-    if (sub === 'a-casa') { const ent = x => `<li class="tiquet"><small class="tv-${x[1]}">${TV[x[1]]}</small><h3>${x[0]}</h3><p class="llarg">${x[2]}</p><p>${fora(x[3], x[1] === 'v' ? 'Hi entro!' : x[1] === 'c' ? 'Obre la col·lecció' : 'Obre la pàgina')}</p></li>`, [a, b] = parteix(D.virtuals.filter(x => !t || x[4] === t || x[4] === 'T'))
-      return posa(`${cap}${filtre}<p class="llarg nota-me">Tots són webs oficials. La majoria són en anglès o en italià: el navegador te les pot traduir.</p><ul class="tiquets">${a.map(ent).join('')}</ul>`, `<ul class="tiquets">${b.map(ent).join('')}</ul><aside class="postit pi-groc"><h2>Encara en vols més?</h2><p>Milers d’obres de museus de tot el món, amb un zoom que sembla mentida.</p><p>${c.fletxa('a')}${fora('https://artsandculture.google.com/', 'Google Arts &amp; Culture')}</p></aside>`, 'me-maletes') }
-    if (sub === 'ciutats') { const l = D.ciutats.filter(val), [a, b] = parteix(l), post = x => `<li class="postal"><a href="#mes-enlla/${x.id}">${foto(x.img)}<strong>${x.h}</strong><span>${x.z[0][1].split(/(?<=[.!?]) /)[0]}</span></a></li>`
-      return posa(`${cap}${filtre}<ul class="postals">${a.map(post).join('')}</ul>`, `<ul class="postals alt-me">${b.map(post).join('')}</ul>`, 'me-maletes') }
-    const lloc = x => `<li class="lloc-prop" id="p-${x.id}">${foto(x.img, '', 1)}<div><h3>${x.h}</h3><p class="etq"><span>${x.on}</span><span>${x.epoca}</span></p><p class="llarg">${x.p}</p><p class="llarg que-es"><b>Què és de cada època?</b> ${x.i}</p><p class="sub-c">${fora(mapa(x.mapa), 'Google Maps')}${x.l ? ' · ' + fora(x.l[1], x.l[0]) : ''}${x.o ? ` · <a href="#mes-enlla/${x.o}">El misteri</a>` : ''}</p></div></li>`, [a, b] = parteix(D.aprop.filter(val))
-    posa(`${cap}${filtre}<p class="llarg nota-me">Surts de Coma-ruga i… comença la història. Els temps són aproximats, en cotxe. Mira els horaris abans d’anar-hi.</p><ul class="llocs">${a.map(lloc).join('')}</ul>`, `<ul class="llocs">${b.map(lloc).join('')}</ul>`, 'me-maletes')
+    const cap = `${enrere()}<header class="cap-me">${dib('maletes')}<h1 tabindex="-1">Fem les maletes!</h1><p>Llocs que pots visitar presencialment o virtualment.</p></header><nav class="tries menu-m" aria-label="Fem les maletes!">${SUB.map(s => `<a href="#mes-enlla/maletes/${s[0]}" ${s[0] === sub ? 'aria-current="page"' : ''}>${s[1]}</a>`).join('')}</nav>`
+    if (sub === 'a-casa') { const ent = x => `<li class="tiquet"><small class="tv-${x[1]}">${TV[x[1]]}</small><h3>${x[0]}</h3><p class="llarg">${x[2]}</p><p>${fora(x[3], x[1] === 'v' ? 'Hi entro!' : x[1] === 'c' ? 'Obre la col·lecció' : 'Obre la pàgina')}</p></li>`, [a, b] = parteix(D.virtuals)
+      return posa(`${cap}<p class="llarg nota-me">Tots són webs oficials. La majoria són en anglès o en italià: el navegador te les pot traduir.</p><ul class="tiquets">${a.map(ent).join('')}</ul>`, `<ul class="tiquets">${b.map(ent).join('')}</ul><aside class="postit pi-groc"><h2>Encara en vols més?</h2><p>Milers d’obres de museus de tot el món, amb un zoom que sembla mentida.</p><p>${c.fletxa('a')}${fora('https://artsandculture.google.com/', 'Google Arts &amp; Culture')}</p></aside>`, 'me-maletes') }
+    if (sub === 'ciutats') { const l = D.ciutats, [a, b] = parteix(l), post = x => `<li class="postal"><a href="#mes-enlla/${x.id}">${foto(x.img)}<strong>${x.h}</strong><span>${x.z[0][1].split(/(?<=[.!?]) /)[0]}</span></a></li>`
+      return posa(`${cap}<ul class="postals">${a.map(post).join('')}</ul>`, `<ul class="postals alt-me">${b.map(post).join('')}</ul>`, 'me-maletes') }
+    const lloc = x => `<li class="lloc-prop" id="p-${x.id}">${foto(x.img, '', 1)}<div><h3>${x.h}</h3><p class="etq"><span>${x.on}</span><span>${x.epoca}</span></p><p class="llarg">${x.p}</p><p class="llarg que-es"><b>Què és de cada època?</b> ${x.i}</p><p class="sub-c">${fora(mapa(x.mapa), 'Google Maps')}${x.l ? ' · ' + fora(x.l[1], x.l[0]) : ''}${x.o ? ` · <a href="#mes-enlla/${x.o}">El misteri</a>` : ''}</p></div></li>`, [a, b] = parteix(D.aprop)
+    posa(`${cap}<p class="llarg nota-me">Surts de Coma-ruga i… comença la història. Els temps són aproximats, en cotxe. Mira els horaris abans d’anar-hi.</p><ul class="llocs">${a.map(lloc).join('')}</ul>`, `<ul class="llocs">${b.map(lloc).join('')}</ul>`, 'me-maletes')
     const e = focus && document.getElementById('p-' + focus); if (e) e.scrollIntoView({ block: 'center' }) }
 
   /* ---------- Obra en gran: zoom, arrossegar i punts ---------- */
@@ -118,10 +119,8 @@ Q.apartat('mes-enlla', c => { const { S } = c, { esc, presentacio, NOVA, adreca,
   function detall(i) { const b = c.arrel.querySelectorAll('.detalls button'); b.forEach((x, k) => { const v = k === i && x.getAttribute('aria-expanded') !== 'true'; x.setAttribute('aria-expanded', v); x.nextElementSibling.hidden = !v }); c.arrel.querySelectorAll('.num').forEach((x, k) => x.setAttribute('aria-pressed', k === i && b[i].getAttribute('aria-expanded') === 'true')) }
 
   /* Sorprèn-me!: no repeteix cap de les últimes que has llegit */
-  const atzar = () => { const tots = D.histories.filter(val), l = tots.filter(h => !vistes.includes(h.id)), p = l.length ? l : tots.filter(h => h !== ara); const h = p[Math.floor(Math.random() * p.length)]; vistes = [h.id, ...vistes].slice(0, 25); location.hash = '#mes-enlla/' + h.id }
-  let ult = []
-  const ves = p => { ult = p; const [x, y] = p, k = cat(x)
-    if (x === 'tema') { const te = S.temes.find(z => z.id === y); t = te ? te.codi : ''; return portada() }
+  const atzar = () => { const tots = D.histories, l = tots.filter(h => !vistes.includes(h.id)), p = l.length ? l : tots.filter(h => h !== ara); const h = p[Math.floor(Math.random() * p.length)]; vistes = [h.id, ...vistes].slice(0, 25); location.hash = '#mes-enlla/' + h.id }
+  const ves = p => { const [x, y] = p, k = cat(x)
     if (k) return x === 'maletes' ? maletes(y) : x === 'cine' ? cine() : x === 'llibres' ? llibres() : llista(k)
     const h = per[x]; if (!h) return portada()
     if (h.k === 'aprop') return maletes('a-prop', h.id)
@@ -129,7 +128,6 @@ Q.apartat('mes-enlla', c => { const { S } = c, { esc, presentacio, NOVA, adreca,
     historia(h) }
   c.arrel.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const d = b.dataset
     if ('s' in d) atzar()
-    else if (d.t !== undefined) { const y = scrollY; t = d.t; if (!ult[0] || ult[0] === 'tema') { const te = S.temes.find(z => z.codi === t); adreca('#mes-enlla' + (te ? '/tema/' + te.id : '')) } ult[0] === 'tema' ? portada() : ves(ult); scrollTo(0, y); c.arrel.querySelector(`[data-t="${t}"]`)?.focus({ preventScroll: true }) }
     else if (d.gran) gran(per[d.gran])
     else if (d.p) detall(+d.p) })
   let primer = true

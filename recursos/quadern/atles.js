@@ -14,6 +14,7 @@ const AVALL = '<svg class="trac fl-a" viewBox="0 0 40 50" aria-hidden="true"><pa
 
 /* ---------- Dibuixar cada mena de recurs ---------- */
 const D = {
+  lamina(r, S) { return `<p class="intro-r">${txt(r.intro)}</p><img class="img-a lam-a" src="${S.tinta}${r.id}.webp" alt="${r.tit}"><dl class="pt-a">${r.pt.map(x => `<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl>` },
   imatge(r) { return `<p class="intro-r">${txt(r.intro)}</p><img class="img-a" src="${r.img}" alt="${r.tit}">` },
   mapa(r) { const m = MAP[r.base], X = p => (m.ax * p[0] + m.bx).toFixed(1), Y = p => (m.ay * p[1] + m.by).toFixed(1), vb = r.vista ? [+X(r.vista), +Y([0, r.vista[1]]), X([r.vista[2], 0]) - X(r.vista), Y([0, r.vista[3]]) - Y([0, r.vista[1]])] : [0, 0, m.w, m.h], u = vb[2] / 960
     const km = [100, 200, 500, 1000, 5000].filter(k => k * m.km < vb[2] / 4).pop(), sx = vb[0] + 26 * u, sy = vb[1] + vb[3] - 26 * u
@@ -43,11 +44,12 @@ const mes = x => x ? `<p class="mes">${txt(x)}</p>` : ''
 const notes = r => (r.nota || []).length ? `<div class="notes-r">${r.nota.map((n, i) => `<p class="avis postit ${['pi-groc', 'pi-rosa', 'pi-verd'][i % 3]}">${txt(n)}</p>`).join('')}</div>` : ''
 
 /* L'índex és a l'esquerra i no canvia mai. Un clic, i el recurs surt a la pàgina de la dreta. No s'obre res més. */
-const GRUPS = [['Resums', 'Tot el tema en un full', ['resum']], ['Mapes', 'On va passar?', ['his', 'geo']], ['Línies del temps', 'Quan va passar?', ['temps']], ['Esquemes', 'Per què va passar i com es relaciona tot?', ['causes', 'esquema', 'lamina']], ['Taules', 'En què s’assemblen i en què són diferents?', ['taula']]]
-Q.apartat('atles', c => { const { S } = c, per = {}; REC.forEach(r => per[r.id] = r)
+const GRUPS = [['Resums', 'Tot el tema en un full', ['resum']], ['Mapes', 'On va passar?', ['his', 'geo']], ['Línies del temps', 'Quan va passar?', ['temps']], ['Esquemes', 'Per què va passar i com es relaciona tot?', ['causes', 'esquema']], ['Làmines', 'Com ho puc reconèixer?', ['lamina']], ['Taules', 'En què s’assemblen i en què són diferents?', ['taula']]]
+Q.apartat('atles', c => { const { S } = c, per = {}; REC.forEach(r => { if (r.k !== 'lamina') per[r.id] = r })
   /* Els mapes muts de les presentacions surten com un recurs més, amb la imatge i l'enllaç */
   const muts = (S.mapesPresentacions || []).filter(m => m.mut).map(m => ({ id: m.mut, k: 'imatge', tip: 'his', t: m.t, tit: m.n, intro: m.x, img: m.img, v: m.v })); muts.forEach(m => per[m.id] = m)
-  const TOT = [...REC, ...muts], temaDe = k => S.temes.find(t => t.codi === k)
+  /* Les làmines esperen el seu dibuix: només entren a la llista quan el fitxer ja hi és */
+  const TOT = [...REC.filter(r => r.k !== 'lamina'), ...muts], temaDe = k => S.temes.find(t => t.codi === k)
   let t = '', ara = null
   c.arrel.innerHTML = c.llibreta('<div class="index-a"></div>', '<div class="mostra-a" aria-live="polite"></div>', 'atl')
   const $ = s => c.arrel.querySelector(s), index = $('.index-a'), out = $('.mostra-a'), dreta = $('.dreta')
@@ -82,6 +84,7 @@ Q.apartat('atles', c => { const { S } = c, per = {}; REC.forEach(r => per[r.id] 
     const t = q('input[type=range]'); if (t) t.oninput = () => { const a = r.anys[+t.value]; q('.barra-t output').textContent = a; t.setAttribute('aria-valuetext', a); let k = 0; qq('.punt').forEach(x => { const v = +x.dataset.a <= a; x.toggleAttribute('hidden', !v); k += v }); neta(); tria(`Cap al ${a}`, `Al mapa hi ha ${k === 1 ? 'una sola ciutat' : k + ' ciutats'} amb impremta. ${r.textAnys[a] || ''}`) } }
 
   const esc = e => { if (e.key === 'Escape' && dreta.classList.contains('gran')) gran(false) }; document.addEventListener('keydown', esc)
+  REC.filter(r => r.k === 'lamina').forEach(r => { const i = new Image(); i.onload = () => { per[r.id] = r; TOT.push(r); TOT.sort((a, b) => (a.k === 'lamina') - (b.k === 'lamina') || (a.k === 'lamina' ? REC.indexOf(a) - REC.indexOf(b) : 0)); if (location.hash === '#atles/' + r.id) { t = r.t[0]; obre(r) } pinta() }; i.src = S.tinta + r.id + '.webp' })
   let vist = false
   return { ves: ([x, y]) => { const r = per[x]; gran(false)
     if (r) { if (!t || !r.t.includes(t)) t = [...r.t][0]; obre(r); pinta()

@@ -37,3 +37,10 @@ Puja cada fitxer a la seva carpeta amb **exactament** aquest nom. Surt sol a la 
 ## Reproduccions d’obres d’art reals
 
 Ara no en cal cap. Quan un examen o una làmina n’hagi de mostrar una, ha de ser una reproducció autèntica, no una imatge generada. N’hi ha que ja són a `sala-1/taller/imatges/`.
+
+## Dibuixos pendents (23)
+
+Van a `sala-1/taller/imatges/tinta/`, en WebP. Surten sols quan hi són.
+
+- Làmines de l’Atles: els noms són els `id` de `sala-1/taller/atles/recursos-lamines.js`.
+- Dibuixos de Més enllà de l’aula: els noms són a `DIB`, dins de `recursos/quadern/mes-enlla.js`.
