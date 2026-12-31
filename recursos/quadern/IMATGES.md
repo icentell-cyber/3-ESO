@@ -44,3 +44,10 @@ Van a `sala-1/taller/imatges/tinta/`, en WebP. Surten sols quan hi són.
 
 - Làmines de l’Atles: els noms són els `id` de `sala-1/taller/atles/recursos-lamines.js`.
 - Dibuixos de Més enllà de l’aula: els noms són a `DIB`, dins de `recursos/quadern/mes-enlla.js`.
+
+## Prepara't per a la prova (pendents)
+Carpeta: `sala-1/taller/imatges/tinta/` (són comuns a totes les sales). Format webp, fons transparent, dibuix a tinta amb una mica de color, sense cap text. Mentre no hi són, no es veu res.
+
+| Fitxer | Mida | Què s'hi veu | Per a què |
+|---|---|---|---|
+| `preparat-agenda.webp` | 900 × 700 (9:7) | Agenda escolar oberta amb caselles, clips i un post-it en blanc | «Com m'organitzo?» |

@@ -93,5 +93,5 @@ Q.apartat('sos', c => { const { S } = c, tot = [], per = {}, blocs = {}
     if (obert) document.getElementById('q-' + obert.s).scrollIntoView({ block: 'center' }); else if (vist && ara) { portaA(out); out.querySelector('h2').focus({ preventScroll: true }) }
     vist = true } }
 })
-window.Apartats = { norm, slug, esc, presentacio, NOVA, adreca, marca, portaA }
+window.Apartats = { verbs: VERBS, paraules: PAR, norm, slug, esc, presentacio, NOVA, adreca, marca, portaA }
 })()

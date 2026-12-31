@@ -22,6 +22,7 @@ Quadern.sala({
   // Què carrega cada apartat quan s'obre. Els fitxers de «recursos/quadern» són comuns a totes les sales.
   pagines: { prova: 'prova.html' },   // apartats que tenen pàgina pròpia
   dades: {
+    preparat: ['prova/configuracio.js?v=1', 'diccionari/paraules.js?v=1', 'diccionari/verbs.js?v=1', 'preparat/guia.js?v=1'],
     atles: ['../../recursos/quadern/atles.js?v=4', 'atles/mapes.js?v=3', 'atles/recursos-mapes.js?v=3', 'atles/recursos-renaixement.js?v=3', 'atles/recursos-reforma.js?v=2', 'atles/recursos-lamines.js?v=4'],
     'mes-enlla': ['../../recursos/quadern/mes-enlla.js?v=3', 'mes-enlla/curiositats.js?v=1', 'mes-enlla/escandols.js?v=1', 'mes-enlla/un-dia.js?v=1', 'mes-enlla/vida.js?v=1', 'mes-enlla/misteris.js?v=1', 'mes-enlla/quadres.js?v=1', 'mes-enlla/avui.js?v=1', 'mes-enlla/cine.js?v=1', 'mes-enlla/llibres.js?v=1', 'mes-enlla/maletes.js?v=1'],
     diccionari: ['../../recursos/quadern/diccionari-general.js?v=1', 'diccionari/paraules.js?v=1', 'diccionari/verbs.js?v=1'],

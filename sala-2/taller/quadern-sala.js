@@ -19,7 +19,9 @@ Quadern.sala({
   blocs: [["Comença per aquí", "El tema sencer"], ["1. Isabel i la seva família", "Castella"], ["2. Ferran i la seva família", "Corona d’Aragó"], ["3. La unió dinàstica", "El casament i com es governen les dues corones"], ["4. La Guerra Civil Castellana", "Isabel contra Joana"]],
   inici: "qui-son",
   pagines: { prova: 'prova.html' },   // apartats que tenen pàgina pròpia
-  dades: {"atles": ["../../recursos/quadern/atles.js?v=4", "atles/mapes.js?v=1", "atles/recursos.js?v=4"], "mes-enlla": ["../../recursos/quadern/mes-enlla.js?v=3", "mes-enlla/histories.js?v=3", "../../sala-1/taller/mes-enlla/vida.js?v=1", "mes-enlla/cine-llibres.js?v=3", "mes-enlla/maletes.js?v=3"], "diccionari": ["../../recursos/quadern/diccionari-general.js?v=1", "diccionari/paraules.js?v=3", "diccionari/verbs.js?v=3"], "sos": ["sos/preguntes.js?v=3", "sos/errors.js?v=3"]},
+  dades: {
+    preparat: ['prova/configuracio.js?v=1', 'diccionari/paraules.js?v=3', 'diccionari/verbs.js?v=3', 'preparat/guia.js?v=1'],
+    "atles": ["../../recursos/quadern/atles.js?v=4", "atles/mapes.js?v=1", "atles/recursos.js?v=4"], "mes-enlla": ["../../recursos/quadern/mes-enlla.js?v=3", "mes-enlla/histories.js?v=3", "../../sala-1/taller/mes-enlla/vida.js?v=1", "mes-enlla/cine-llibres.js?v=3", "mes-enlla/maletes.js?v=3"], "diccionari": ["../../recursos/quadern/diccionari-general.js?v=1", "diccionari/paraules.js?v=3", "diccionari/verbs.js?v=3"], "sos": ["sos/preguntes.js?v=3", "sos/errors.js?v=3"]},
   dibuixosParaules: {"Reis Catòlics": "jou-fletxes", "Emblema": "jou-fletxes", "Capitulacions": "contracte-segells", "Capitulacions de Cervera": "contracte-segells", "Guerra Civil Castellana": "corones-tauler", "Successió": "hereus-cadira", "Hereu": "hereus-cadira", "Ovella merina": "ovella-llana", "Transhumància": "ovella-llana", "Mesta": "ovella-llana", "Llotja": "llotja-columnes"},
   ludoteca: [
     {"id": "reis", "nom": "Els Reis Catòlics", "de": "dels Reis Catòlics", "bloc": "reis-catolics", "color": "#aae2e2", "dib": "jou-fletxes", "jocs": ["Isabel i la seva família", "Ferran i la seva família", "La unió dinàstica", "La Guerra Civil Castellana"]}
