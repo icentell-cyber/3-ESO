@@ -34,27 +34,64 @@ label{display:block;margin:10px 0}summary{cursor:pointer}
 .riddle label{color:var(--ink)}.riddle input{max-width:275px}.letters{font:18px monospace;letter-spacing:3px;display:inline-block;margin:4px 12px 4px 0}
 .score{color:var(--red);font:32px Titol,cursive;border:2px solid;border-radius:52% 47%;padding:5px 16px;rotate:-5deg}
 @media(max-width:720px){.list{grid-template-columns:1fr;gap:10px}.game img{height:78px}body{font-size:17px}main{padding:24px 6%}.row{flex-wrap:wrap}.row>span{min-width:55%}.row select{width:100%}.grid button{font-size:17px;padding:7px}.pick small{font-size:15px}header{grid-template-columns:1fr}header img{display:none}.paper{margin:14px 0}}
+.level{padding:10px 0;border-top:1px dashed #7e7463}.level h2{margin-bottom:3px}.level h2 span{background:linear-gradient(transparent 45%,var(--hl,#bce6c2) 45% 92%,transparent 92%)}
+.level:nth-of-type(2){--hl:#ffe39a}.level:nth-of-type(3){--hl:#ffbdb2}.level .list{margin:5px 0 12px}.level .game{border-bottom:0}.level h2 small{font-family:Lletra,cursive}
+.case{margin:22px 0;padding:0 12px 12px;background:#fff9;border-bottom:1px dashed #756c55}
+.case .row img{width:18%}.case fieldset{margin:14px 0;padding:0;border:0;min-width:0}.case legend{color:var(--ink);font-weight:bold}.case label{display:flex;align-items:center;gap:12px;padding:7px;cursor:pointer;margin:1px 0}
+.case label:has(:checked){background:#ffed9a}.case input{width:20px;height:20px;min-height:0;flex:none;cursor:pointer;accent-color:var(--ink)}
+.case label:hover{outline:1px dashed var(--ink)}.case:focus-within{box-shadow:inset 3px 0 #e7ae56}
+@media(max-width:520px){.case .row img{width:27%}.case .row{align-items:flex-start}.case{padding:0 6px}.case label{font-size:17px}.letters{overflow-wrap:anywhere;letter-spacing:2px}}
 </style></head>
 <body><nav><a href="./#ludoteca/tema/humanisme-renaixement">← Taller de repàs</a><button id="clear" aria-pressed="false">Lletra més clara</button></nav>
 <main id="app"></main><noscript>Activa el JavaScript per jugar.</noscript>
 <script>
-const games=[
+const reforma=new URLSearchParams(location.search).get('tema')==='reforma'
+const title=reforma?'Reforma i Contrareforma':'Humanisme i Renaixement'
+document.title='Ludoteca · '+title
+if(reforma)document.querySelector('nav a').href='./#ludoteca/tema/reforma-contrareforma'
+const games=reforma?[
+['Qui defensa què?','marti-luter','Relaciona quatre protagonistes amb les seves decisions.','Toca un nom i després la pista que li correspon. Quan hagis fet les quatre parelles, corregeix-les.'],
+['Europa es trenca','noranta-cinc-tesis','Reconstrueix quatre moments de la divisió religiosa.','Toca els fets del més antic al més recent. Per retirar un fet de la teva línia del temps, torna a tocar-lo.'],
+['Paraules sota sospita','biblia','Reconstrueix quatre termes de la crisi religiosa.','Llegeix la pista. Ordena mentalment les lletres i escriu la paraula sencera. Pots ometre els accents.'],
+['L’aprenent despistat','impremta-pamflets','Revisa un pamflet abans que arribi a la impremta.','Hi ha un fragment equivocat a cada frase. Toca’l per marcar-lo. Si canvies d’opinió, marca’n un altre.'],
+['El consell de la ciutat','concili-trento','Distingeix què creu, què reforma o què vol aconseguir cada grup.','Llegeix els quatre casos recreats. A cada cas, tria una conclusió i la prova que la justifica. Necessites totes dues per sumar 0,5 punts.']
+]:
+[
 ['Qui mana aquí?','cupula-florencia','Uneix cada ciutat amb la pista sobre qui hi tenia el poder.','Toca una ciutat i després la seva pista. Pots canviar les parelles abans de corregir.'],
 ['Tinta fresca','impremta-gutenberg','Posa en marxa la impremta de Gutenberg.','Ordena la feina del taller. Toca cada tira per afegir-la a la seqüència. Si t’equivoques, toca el pas que vols retirar.'],
 ['Lletres fugides','diccionari','Desxifra quatre paraules a partir de les pistes.','Les lletres estan barrejades. Escriu el concepte de cada definició. Els accents no resten punts.'],
 ['El falsificador','erasme','Localitza els errors amagats als apunts.','Algú ha retocat quatre apunts. Toca el fragment que cal substituir en cada línia. Només n’hi ha un de fals per línia.'],
-['El museu a les fosques','david','Retorna les cartel·les a les peces del museu.','Observa cada dibuix. Tria la cartel·la que millor explica què ens ensenya sobre el Renaixement. Cada peça té una cartel·la diferent.']]
-const pairs=[
+['El museu a les fosques','david','Resol quatre casos a partir de peces i documents.','Llegeix els quatre casos recreats. A cada cas, tria una conclusió i la pista que la justifica. Necessites totes dues per sumar 0,5 punts.']]
+const pairs=reforma?[
+['Martí Luter','Qüestiona la predicació de les indulgències i defensa la salvació per la fe.','El 1517 va fer públiques les 95 tesis sobre les indulgències.'],
+['Joan Calví','Organitza la Reforma a Ginebra i defensa la predestinació.','Calví defensava que Déu ja havia decidit qui se salvaria.'],
+['Enric VIII','Trenca amb Roma i es posa al capdavant de l’Església del seu regne.','L’Acta de Supremacia de 1534 va reconèixer el rei com a cap de l’Església d’Anglaterra.'],
+['Ignasi de Loiola','Impulsa un orde que crea col·legis i envia missioners al servei del papa.','La Companyia de Jesús va rebre l’aprovació papal el 1540.']]:
+[
 ['Florència','Una família de banquers influeix en la república i finança artistes.','Els Mèdici van convertir part de la riquesa bancària en influència política.'],
 ['Milà','Un cap de mercenaris es converteix en duc i funda una dinastia.','Francesco Sforza va passar de dirigir soldats a governar el ducat.'],
 ['Roma','Un dirigent religiós governa territoris i encarrega grans obres.','El papa exercia poder espiritual i també polític als Estats Pontificis.'],
 ['Venècia','El comerç marítim enriqueix les famílies que escullen el dux.','A la república veneciana, les grans famílies controlaven les institucions.']]
-const seq=[
+const seq=reforma?[
+['Luter qüestiona les indulgències a les 95 tesis.','1517. La impremta ajuda a difondre el debat.'],
+['El Parlament anglès reconeix Enric VIII com a cap de l’Església d’Anglaterra.','1534. La monarquia anglesa trenca amb Roma.'],
+['S’obre el concili de Trento.','1545. Els catòlics debaten com respondre a la Reforma i corregir abusos.'],
+['La pau d’Augsburg reconeix el luteranisme dins l’Imperi.','1555. Els prínceps poden optar pel catolicisme o pel luteranisme. El concili encara no s’ha acabat.']]:
+[
 ['Compondre les línies amb lletres metàl·liques.','Els tipus mòbils es poden combinar i reutilitzar.'],
 ['Entintar la forma i treure’n una primera prova.','La prova permet comprovar com queda el text imprès.'],
 ['Corregir els tipus equivocats detectats a la prova.','Un sol error es repetiria en tots els exemplars.'],
 ['Imprimir la tirada corregida i enviar-la als llibreters.','Els mateixos tipus permeten produir moltes còpies més de pressa.']]
-const words=[
+const words=reforma?[
+['indulgència','Reducció de la pena temporal d’un pecat ja perdonat. La seva venda va provocar moltes crítiques.'],
+['concili','Reunió de bisbes per prendre decisions sobre la fe o l’organització de l’Església.'],
+['predestinació','Doctrina segons la qual Déu ja ha decidit qui se salvarà. És central en el calvinisme.'],
+['anglicanisme','Branca del cristianisme sorgida de la ruptura de la monarquia anglesa amb Roma.'],
+['jesuïtes','Nom dels membres de la Companyia de Jesús. Van crear escoles i missions.'],
+['heretgia','Creença que una Església considera contrària a la seva doctrina.'],
+['seminari','Centre on es formen els futurs sacerdots catòlics.'],
+['pamflet','Escrit breu i combatiu que intenta convèncer el lector o atacar un adversari.']]:
+[
 ['mecenes','Pago una obra i hi guanyo prestigi, però qui la pinta és un altre.'],
 ['humanisme','Recupero els textos grecs i llatins, en comparo versions i estudio l’ésser humà.'],
 ['perspectiva','Sobre un full pla faig que un passadís sembli endinsar-se en el quadre.'],
@@ -63,7 +100,16 @@ const words=[
 ['heliocentrisme','Model que explica el moviment de la Terra i dels altres planetes al voltant del Sol.'],
 ['antropocentrisme','Poso l’ésser humà al centre de la reflexió sense haver de negar la religió.'],
 ['mecenatge','Soc la pràctica de donar suport econòmic a artistes i estudiosos.']]
-const errors=[
+const errors=reforma?[
+[['Per a Luter,','la salvació','s’obtenia','comprant indulgències'],3,'per la fe','Luter criticava que es vinculessin els diners amb la salvació.'],
+[['A Trento,','els bisbes catòlics','van mantenir','dos sagraments'],3,'set sagraments','El baptisme i el sopar del Senyor són els dos que habitualment reconeixen els luterans.'],
+[['El rei anglès','va trencar','amb Ginebra','durant el segle XVI'],2,'amb Roma','Enric VIII va rebutjar l’autoritat del papa sobre l’Església anglesa.'],
+[['Els jesuïtes','van fundar col·legis','per difondre','el calvinisme'],3,'el catolicisme','La Companyia de Jesús tenia un vincle especial amb el papa.'],
+[['La pau d’Augsburg','va permetre','a cada habitant','triar entre catolicisme i luteranisme'],2,'als prínceps de l’Imperi','La religió del territori depenia del príncep.'],
+[['La impremta','va frenar','la circulació','dels pamflets de Luter'],1,'va accelerar','Un mateix text es podia reproduir en molts exemplars.'],
+[['Els seminaris','havien de millorar','la formació','dels impressors'],3,'del clergat','Es volia que els sacerdots estiguessin més ben preparats.'],
+[['Joan Calví','va impulsar','la Reforma','a Wittenberg'],3,'a Ginebra','Wittenberg està vinculada a Luter.']]:
+[
 [['Els humanistes','comparaven manuscrits','per recuperar','els textos feudals'],3,'els textos clàssics','Els referents principals eren Grècia i Roma.'],
 [['Al segle XV,','Florència i Milà','formaven part','del mateix estat'],3,'d’estats diferents','La península estava dividida en estats rivals.'],
 [['Els mecenes','encarregaven obres','per perdre prestigi','davant dels rivals'],2,'per guanyar prestigi','Finançar art era també una demostració de poder.'],
@@ -72,13 +118,22 @@ const errors=[
 [['El punt de fuga','és el lloc on','les línies de profunditat','semblen separar-se'],3,'semblen trobar-se','La convergència crea una il·lusió de profunditat.'],
 [['Un taller d’escultura','va difondre','molts exemplars impresos','d’una obra d’Erasme'],0,'Una impremta','Els tallers d’impressió ajudaven a difondre les idees humanistes.'],
 [['Els Sforza','van governar','el ducat de Milà','com a duxs'],3,'com a ducs','El dux era el dirigent de Venècia.']]
-const works=[
-['cupula-florencia','Enginyeria al servei d’una catedral','Brunelleschi va resoldre el repte de cobrir el gran espai de la catedral de Florència.','Cúpula amb nervis i llanterna'],
-['ornitopter','Observació de la natura aplicada al vol','Leonardo va estudiar les ales per idear una màquina voladora. El dibuix no demostra que volés.','Mecanisme amb dues ales'],
-['david','Ideal clàssic en un heroi bíblic','Miquel Àngel va representar David amb proporcions i anatomia inspirades en l’art antic.','Cap esculpit en marbre'],
-['arquitectura-renaixentista','Simetria i frontó en un edifici civil','Les columnes i el frontó triangular recuperen formes de l’arquitectura clàssica.','Vil·la amb columnes i frontó'],
-['erasme','Estudi i revisió dels textos antics','Erasme va comparar versions de textos i va publicar una edició del Nou Testament en grec.','Estudiós escrivint amb ploma'],
-['impremta-gutenberg','Difusió d’idees en múltiples exemplars','Amb els tipus mòbils es podia repetir la composició d’una pàgina.','Premsa de fusta amb fulls impresos']]
+// Cada cas inclou una situació fictícia, dues tries independents i una explicació.
+const cases=reforma?[
+['concili-trento','Uns bisbes mantenen els set sagraments. També ordenen que cada diòcesi tingui un seminari. Què canvia amb la segona mesura?', ['La preparació dels sacerdots','El nombre de sagraments','La manera d’obtenir el perdó'],['S’obren centres per formar el clergat.','Els bisbes mantenen els set sagraments.','La decisió es pren en un concili.'],'Els seminaris milloren la formació del clergat. Mantenir els set sagraments és una decisió sobre la doctrina.'],
+['impremta-pamflets','Dos pamflets, un catòlic i un de luterà, porten el segell del mateix taller. Què pots afirmar sobre l’impressor?', ['Va imprimir idees rivals.','Va abandonar el catolicisme.','Va escriure tots dos textos.'],['El segell identifica el taller de tots dos impresos.','Un dels autors critica el papa amb duresa.','Tots dos textos van circular per la ciutat.'],'El segell indica on es van imprimir els textos. La fe i l’autoria de l’impressor queden obertes.'],
+['biblia','En una ciutat de l’Imperi, un príncep tria el luteranisme el 1555. Una família catòlica vol continuar practicant la seva fe públicament. Què garanteix la pau d’Augsburg?', ['El príncep pot triar la confessió del territori.','Cada família pot escollir la seva confessió.','El consell local pot adoptar el calvinisme.'],['L’acord dona la decisió als governants territorials.','A la ciutat conviuen famílies de creences diferents.','L’acord arriba després d’un conflicte religiós.'],'La pau reconeixia dues opcions als prínceps. No garantia la llibertat de culte individual.'],
+['vatica','Un rei rebutja l’autoritat del papa. Manté bona part de la litúrgia anterior i el Parlament el reconeix com a cap de l’Església. Quina ruptura descriu?', ['L’anglicana','La calvinista','La luterana'],['El rei assumeix la direcció de l’Església.','El governant rebutja l’autoritat del papa.','Es conserven alguns rituals anteriors.'],'La pista decisiva és la supremacia del monarca anglès. Altres reformadors també rebutjaven l’autoritat papal.'],
+['marti-luter','Un predicador afirma que qui paga una indulgència pot estar segur de salvar-se. Quina objecció hi faria Luter?', ['Els diners no asseguren la salvació.','Només un bisbe en pot fixar el preu.','Els diners han de finançar seminaris.'],['Per a Luter, la salvació depèn de la fe.','Molts fidels tenien por del purgatori.','Les almoines podien finançar obres.'],'Luter qüestiona la promesa de salvació a canvi de diners, independentment de la quantitat.'],
+['noranta-cinc-tesis','Un gravat fet cent anys després de 1517 mostra Luter clavant les tesis. No en coneixes cap testimoni directe. Què permet estudiar aquest gravat?', ['Com es recordava l’episodi un segle després.','Com eren exactament els claus que va fer servir.','Quantes persones van presenciar l’escena.'],['L’autor representa un episodi anterior a la seva època.','L’escena mostra una porta i un paper amb text.','La imatge representa Luter en primer pla.'],'Una imatge posterior documenta una manera de recordar el passat. Calen altres fonts per comprovar com va succeir.']
+]:[
+['cupula-florencia','Un llibre de comptes de Florència registra pagaments a paletes per aixecar la cúpula. No hi ha cap plànol. Quina cartel·la pots justificar?', ['El document mostra com es pagava l’obra.','El document identifica qui va idear la cúpula.','El document explica el càlcul de les càrregues.'],['Hi consten salaris i oficis dels treballadors.','La cúpula té una llanterna a la part superior.','L’edifici destaca sobre la resta de la ciutat.'],'El llibre acredita pagaments. Per estudiar el disseny de Brunelleschi caldria consultar altres fonts.'],
+['ornitopter','Un quadern de Leonardo mostra unes ales articulades i l’estudi del vol dels ocells. No hi ha informes de proves. Què podem afirmar?', ['Va dissenyar una màquina inspirada en la natura.','Va demostrar que la màquina podia enlairar-se.','Va construir una màquina a mida real.'],['Els esbossos relacionen les ales amb el mecanisme.','El dibuix inclou diverses peces mòbils.','La pàgina pertany a un quadern de Leonardo.'],'El dibuix acredita un projecte. Per afirmar que va volar ens caldrien proves del vol.'],
+['david','Un guia diu que el David de Miquel Àngel demostra que l’art renaixentista va abandonar la religió. Què li respondries?', ['L’obra combina un tema bíblic i formes clàssiques.','L’obra representa una divinitat de l’antiga Roma.','L’obra reprodueix una escena de la mitologia grega.'],['L’heroi bíblic es representa amb una anatomia idealitzada.','L’escultura és de marbre i té una mida monumental.','L’artista va treballar a Florència i també a Roma.'],'La recuperació dels models antics podia conviure amb els temes religiosos.'],
+['arquitectura-renaixentista','Una vil·la del segle XVI té columnes, frontó triangular i una façana simètrica. Quina explicació encaixa millor?', ['Reinterpreta models de l’antiguitat.','Es conserva intacta des de l’època romana.','Va ser construïda com a temple grec.'],['Un edifici modern recupera elements clàssics.','La façana té finestres als dos costats.','La casa es va construir en una zona rural.'],'L’estil s’inspira en l’antiguitat. La data de construcció permet descartar que sigui una obra romana original.'],
+['erasme','Erasme compara tres manuscrits d’un mateix text religiós. Quan hi troba diferències, en justifica la lectura. Què exemplifica?', ['La crítica humanista de les fonts.','El rebuig de qualsevol text religiós.','La còpia literal d’un únic manuscrit.'],['Contrasta diverses versions abans de decidir.','Els manuscrits tracten una qüestió religiosa.','Treballa amb tinta i ploma en un escriptori.'],'El procediment humanista és comparar i interpretar les versions. També es podia aplicar a textos cristians.'],
+['impremta-gutenberg','Quatre exemplars d’una mateixa tirada acusen un banquer de frau. Tots reprodueixen la mateixa errada. Quantes versions independents de l’acusació tens?', ['Una sola versió.','Quatre testimonis independents.','Dues versions diferents.'],['Els quatre fulls reprodueixen una mateixa composició.','Els llibres s’han trobat en ciutats diferents.','Els compradors dels exemplars eren diferents.'],'La impremta multiplica les còpies. Per contrastar l’acusació cal buscar una altra font independent.']
+]
 const $=s=>document.querySelector(s),app=$('#app')
 const img=(n,a='')=>'<img alt="'+a+'" src="imatges/tinta/'+n+'.webp">'
 function shuffle(list){
@@ -92,68 +147,81 @@ const fmt=n=>n.toLocaleString('ca-ES')
 const four=[0,1,2,3]
 function mixed(a){let b=shuffle(a);if(b.join('')===a.join(''))b.push(b.shift());return b}
 function newRound(){
- let q=[ids(pairs),[...four],ids(words),ids(errors),ids(works)]
- return {q,opts:q.map(a=>mixed(a)),letters:q[2].map(i=>mixed([...words[i][0]]).join('').toUpperCase()),ans:q.map(()=>[null,null,null,null]),done:[false,false,false,false,false]}
+ let q=[ids(pairs),[...four],ids(words),ids(errors),ids(cases)]
+ return {q,opts:q.map(a=>mixed(a)),letters:q[2].map(i=>mixed([...words[i][0]]).join('').toUpperCase()),choices:four.map(()=>[shuffle([0,1,2]),shuffle([0,1,2])]),ans:q.map((_,g)=>four.map(()=>g===4?[null,null]:null)),done:[false,false,false,false,false]}
 }
 function key(g,i,r){
  let k=r.q[g][i]
- if(g===2)return words[k][0]
+ if(g===2)return norm(words[k][0])
  if(g===3)return errors[k][1]
  return k
 }
-function right(g,i,r){return (g===2?norm(r.ans[g][i]):r.ans[g][i])===key(g,i,r)}
+function right(g,i,r){if(g===4)return r.ans[g][i].every(v=>v===0);return (g===2?norm(r.ans[g][i]):r.ans[g][i])===key(g,i,r)}
 function score(g,r){return four.filter(i=>right(g,i,r)).length}
 function total(r){return games.reduce((n,_,g)=>n+(r.done[g]?score(g,r):0),0)/2}
 let r=newRound(),active=-1,sel=-1
 function view(s){app.innerHTML=s;scrollTo(0,0);let h=$('h1');h.tabIndex=-1;h.focus({preventScroll:true})}
+const levels=[
+ ['Principiant','Reconeix persones i paraules.',[0,2]],
+ ['Avançat',reforma?'Ordena els fets i detecta errors en un pamflet.':'Ordena la feina d’una impremta i detecta errors als apunts.',[1,3]],
+ ['Expert','Decideix què demostra cada pista i què queda per comprovar.',[4]]
+]
+const order=levels.flatMap(l=>l[2])
+const level=g=>levels.find(l=>l[2].includes(g))[0]
+const pending=()=>order.find(g=>!r.done[g])
 function home(){
  active=-1
  let done=r.done.filter(Boolean).length
- view('<header><div><small>Ludoteca històrica · Sala 1</small><h1>Humanisme i Renaixement</h1><p>Tria per on vols començar. Cada joc val 2 punts. Pots tornar aquí entre jocs sense perdre les respostes.</p></div>'+img('ludoteca-passatemps')+'</header>'+
- '<div class="line"><strong>'+done+' de 5 jocs corregits</strong><span class="score">'+fmt(total(r))+' / 10</span></div>'+
- '<div class="list">'+games.map(([name,pic,desc],g)=>'<button class="game" data-open="'+g+'">'+img(pic)+'<span><b>'+(g+1)+'. '+name+'</b>'+desc+'<i>'+(r.done[g]?score(g,r)+' de 4 encerts · Revisa →':r.ans[g].some(x=>x!=null)?'Continua →':'Juga →')+'</i></span></button>').join('')+
- '<section class="paper" id="status">'+statusHTML(done)+'</section></div>')
- afterHome(done)
+ const tile=g=>{
+ const [name,pic,desc]=games[g]
+ return '<button class="game" data-open="'+g+'">'+img(pic)+'<span><b>'+ (order.indexOf(g)+1)+'. '+name+'</b>'+desc+'<i>'+(r.done[g]?score(g,r)+' de 4 encerts · Revisa →':r.ans[g].some(x=>g===4?x.some(v=>v!==null):x!=null)?'Continua →':'Juga →')+'</i></span></button>'
+ }
+ view('<header><div><small>Ludoteca històrica · Sala 1</small><h1>'+title+'</h1><p>Comença pel joc 1 i fes els cinc jocs en ordre. A cada joc, resol quatre reptes, prem <b>Corregeix el joc</b> i llegeix les solucions abans de continuar.</p></div>'+img(reforma?'impremta-pamflets':'ludoteca-passatemps')+'</header>'+
+ '<div class="line"><strong>'+done+' de 5 jocs corregits</strong>'+(done===5?'<span class="score">Nota final · '+fmt(total(r))+' / 10</span>':'<small>Pràctica · La nota no s’envia.</small>')+'</div>'+
+ levels.map(([name,desc,gs],j)=>'<section class="level"><h2><span>'+name+'</span> <small>'+gs.filter(g=>r.done[g]).length+' de '+gs.length+'</small></h2><p class="hint">'+desc+'</p><div class="list">'+gs.map(tile).join('')+(j===2?'<section class="paper" id="status">'+statusHTML(done)+'</section>':'')+'</div></section>').join(''))
 }
-function statusHTML(done){return '<b>Partida de pràctica</b><p>La nota no s’envia. Si tanques o recarregues la pàgina, començaràs de nou.</p>'+(done===5?'<button data-reset>Nova partida</button>':'')}
-function afterHome(done){}
+function statusHTML(done){return done===5?'<b>Has acabat!</b><p>Pots revisar cada joc o tornar a començar. La nota no s’envia.</p><button data-reset>Nova partida</button>':'<b>Com puntua?</b><p>Cada encert suma 0,5 punts. Quan acabis els cinc jocs, veuràs la nota sobre 10. Si recarregues la pàgina, començaràs de nou.</p>'}
 function openGame(g){
  active=g;sel=-1
  let t=games[g]
- view('<div class="line"><button data-home>← Els cinc jocs</button><small>Joc '+(g+1)+' de 5 · 2 punts</small></div><h1>'+t[0]+'</h1><p class="hint">'+(r.done[g]?'Comprova la correcció i repassa les pistes.':t[3])+'</p><section id="play"></section><div id="msg" role="status"></div><div class="line" id="foot"></div>')
+ view('<div class="line"><button data-home>← Els cinc jocs</button><small>'+level(g)+' · Joc '+(order.indexOf(g)+1)+' de 5 · 2 punts</small></div><h1>'+t[0]+'</h1><p class="hint">'+(r.done[g]?'Comprova la correcció i repassa les pistes.':t[3])+'</p><section id="play"></section><div id="msg" role="status"></div><div class="line" id="foot"></div>')
  if(r.done[g])review(g);else{paint();$('#foot').innerHTML='<small>Cada encert suma 0,5 punts.</small><button class="primary" data-check>Corregeix el joc</button>'}
 }
 function paint(){
  const g=active,a=r.ans[g],q=r.q[g],o=r.opts[g]
  let html=''
  if(g===0){
- html='<div class="grid">'+q.map((k,i)=>'<button class="pick" data-city="'+i+'" aria-pressed="'+(i===sel)+'">'+pairs[k][0]+'<small>'+(a[i]===null?'Sense pista':'Pista '+(o.indexOf(a[i])+1))+'</small></button><button data-clue="'+o[i]+'" aria-pressed="'+a.includes(o[i])+'">'+(i+1)+'. '+pairs[o[i]][1]+'</button>').join('')+'</div><p class="hint" role="status">'+(sel<0?'Tria una ciutat.':'Quina pista correspon a '+pairs[q[sel]][0]+'?')+'</p>'
+ html='<div class="grid">'+q.map((k,i)=>'<button class="pick" data-city="'+i+'" aria-pressed="'+(i===sel)+'">'+pairs[k][0]+'<small>'+(a[i]===null?'Sense pista':'Pista '+(o.indexOf(a[i])+1))+'</small></button><button data-clue="'+o[i]+'" aria-pressed="'+a.includes(o[i])+'">'+(i+1)+'. '+pairs[o[i]][1]+'</button>').join('')+'</div><p class="hint" role="status">'+(sel<0?(reforma?'Tria un nom.':'Tria una ciutat.'):'Quina pista correspon a '+pairs[q[sel]][0]+'?')+'</p>'
  }
  if(g===1){
  html='<h2>Tires disponibles</h2><div class="answers">'+o.filter(k=>!a.includes(k)).map(k=>'<button data-add="'+k+'">'+seq[k][0]+'</button>').join('')+'</div><h2>La teva seqüència</h2>'+a.map((k,i)=>'<div class="row">'+(i+1)+'. '+(k===null?'…':'<button data-remove="'+i+'">'+seq[k][0]+' ×</button>')+'</div>').join('')
  }
  if(g===2)html=q.map((k,i)=>'<div class="riddle"><label for="w'+i+'">'+(i+1)+'. '+words[k][1]+'</label><span class="letters">'+r.letters[i]+'</span><input id="w'+i+'" data-word="'+i+'" autocomplete="off" spellcheck="false" maxlength="35"></div>').join('')
  if(g===3)html=q.map((k,i)=>'<div class="answers" role="group" aria-label="Frase '+(i+1)+'">'+errors[k][0].map((s,j)=>'<button data-error="'+i+'" data-pos="'+j+'" aria-pressed="'+(a[i]===j)+'">'+s+'</button>').join('')+'</div>').join('')
- if(g===4)html=q.map((k,i)=>'<div class="row">'+img(works[k][0],works[k][3])+'<span><label for="c'+i+'">Peça '+(i+1)+'</label><select data-work="'+i+'" id="c'+i+'"><option value="">Tria una cartel·la</option>'+o.map(j=>'<option value="'+j+'" '+(a[i]===j?'selected':'')+'>'+works[j][1]+'</option>').join('')+'</select></span></div>').join('')
+ if(g===4)html=q.map((k,i)=>{
+ const [pic,story,claims,reasons]=cases[k]
+ return '<article class="case"><div class="row">'+img(pic)+'<span><b>Cas '+(i+1)+'</b> · '+story+'</span></div>'+[claims,reasons].map((options,z)=>'<fieldset><legend>'+(z?'Quina pista ho justifica?':'Quina conclusió tries?')+'</legend>'+r.choices[i][z].map(j=>'<label><input type="radio" name="case'+i+'-'+z+'" data-case="'+i+'" data-part="'+z+'" value="'+j+'" '+(a[i][z]===j?'checked':'')+'> '+options[j]+'</label>').join('')+'</fieldset>').join('')+'</article>'
+ }).join('')
  $('#play').innerHTML=html
  if(g===2)a.forEach((v,i)=>$('#w'+i).value=v||'')
 }
-function explain(g,k){
+function explain(g,k,i){
  if(g===0)return pairs[k][0]+' · '+pairs[k][2]
  if(g===1)return seq[k].join(' ')
- if(g===2)return words[k][0].toUpperCase()+' · '+words[k][1]
+ if(g===2)return norm(words[k][0]).toUpperCase()+' · '+words[k][1]
  if(g===3){let [s,j,repl,why]=errors[k];return s.map((x,i)=>i===j?'<mark>'+repl+'</mark>':x).join(' ')+'. '+why}
- return img(works[k][0],works[k][3])+'<span>'+works[k][1]+'. '+works[k][2]+'</span>'
+ const c=cases[k],answer=r.ans[4][i]
+ return '<span><b>'+c[2][0]+'</b> '+c[3][0]+'<br><small>'+c[4]+'</small><br>'+(answer[0]===0?'✓':'✗')+' Conclusió · '+(answer[1]===0?'✓':'✗')+' Pista</span>'
 }
 function review(g){
- let next=r.done.indexOf(false)
- $('#play').innerHTML='<h2>'+score(g,r)+' de 4 encerts · '+fmt(score(g,r)/2)+' / 2</h2>'+r.q[g].map((k,i)=>'<div class="row"><b class="'+(right(g,i,r)?'ok">✓':'bad">✗')+' '+(i+1)+'</b>'+explain(g,k)+'</div>').join('')
- $('#foot').innerHTML='<button data-home>Els cinc jocs</button>'+(next<0?'<button class="primary" data-home>Resultat final →</button>':'<button class="primary" data-open="'+next+'">Següent joc →</button>')
+ let next=pending()
+ $('#play').innerHTML='<h2>'+score(g,r)+' de 4 encerts · '+fmt(score(g,r)/2)+' / 2</h2>'+r.q[g].map((k,i)=>'<div class="row"><b class="'+(right(g,i,r)?'ok">✓':'bad">✗')+' '+(i+1)+'</b>'+explain(g,k,i)+'</div>').join('')
+ $('#foot').innerHTML='<button data-home>Els cinc jocs</button>'+(next===undefined?'<button class="primary" data-home>Resultat final →</button>':'<button class="primary" data-open="'+next+'">Següent joc →</button>')
 }
 app.addEventListener('input',e=>{
  const d=e.target.dataset
  if('word' in d)r.ans[2][d.word]=e.target.value.trim()||null
- if('work' in d)r.ans[4][d.work]=e.target.value===''?null:Number(e.target.value)
+ if('case' in d)r.ans[4][d.case][d.part]=Number(e.target.value)
  if($('#msg'))$('#msg').textContent=''
 })
 app.addEventListener('click',e=>{
@@ -167,12 +235,12 @@ app.addEventListener('click',e=>{
  warn('')
  if('check' in d){
  if(a.includes(null))return warn('Et falten '+a.filter(x=>x===null).length+' respostes. Completa-les abans de corregir.')
- if(g===4&&new Set(a).size<4)return warn('Has repetit una cartel·la. Cada peça en té una de diferent.')
+ if(g===4&&a.flat().includes(null)){const m=a.findIndex(v=>v.includes(null));warn('Al cas '+(m+1)+' et falta triar '+(a[m][0]===null?'la conclusió.':'la pista.'));document.querySelectorAll('.case')[m].scrollIntoView({block:'start'});document.querySelectorAll('.case')[m].querySelectorAll('fieldset')[a[m][0]===null?0:1].querySelector('input').focus();return}
  r.done[g]=true;return openGame(g)
  }
  if('city' in d)sel=+d.city
  if('clue' in d){
- if(sel<0)return warn('Primer toca una ciutat.')
+ if(sel<0)return warn(reforma?'Primer toca un nom.':'Primer toca una ciutat.')
  let prev=a.indexOf(+d.clue);if(prev>=0)a[prev]=null
  a[sel]=+d.clue;sel=-1
  }

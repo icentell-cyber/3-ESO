@@ -69,3 +69,11 @@ body:before{background:repeating-linear-gradient(3deg,#61422106 0 1px,transparen
 @media(prefers-reduced-motion:reduce){.portada a:hover .lloc{transform:none}}
 .lloc.vinyeta{width:min(70%,275px);aspect-ratio:1.2;margin:20px auto 0;rotate:-3deg}
 
+
+/* Guia de joc */
+.guia-inici h3,.guia-joc h3{font-size:25px;width:fit-content;background:linear-gradient(transparent 53%,#ffe793 53% 96%,transparent 96%)}
+.guia-inici p{margin:8px 0 12px}.guia-inici b{color:#254878}
+.guia-joc{padding:18px 0 8px;border-top:1px dashed #716a63}
+.guia-joc ol{padding-left:23px;margin:12px 0 0}.guia-joc li{margin:8px 0}
+.guia-joc li b{background:#c9eac8}.guia-joc li:nth-child(2) b{background:#ffe9a7}.guia-joc li:last-child b{background:#ffc9c1}
+.lletra-clara :is(.guia-joc li,.guia-inici p){font:18px/1.5 Clara,sans-serif}
