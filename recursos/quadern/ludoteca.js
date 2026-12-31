@@ -91,8 +91,8 @@ ${REG() ? '<p class="envia-l" role="status"></p>' : ''}
 }
 /* Qui juga? Només surt si el registre està connectat */
 function pQui(t, j, n) {
-  return pagines(`<p class="fil"><a href="#${t.id}">← ${t.nom}</a> <span>${j.nom}</span> <b class="n${n}">${NIVELLS[n - 1]}</b></p><h1 tabindex="-1">Qui ets?</h1><p>Escriu el teu nom perquè la nota arribi a la professora. Només ho has de fer una vegada.</p>${dib(j.dib, 'fons-dib')}`,
-  `<form class="qui-f"><label>Nom<input name="nom" required maxlength="60" autocomplete="off"></label><label>Cognoms<input name="cognoms" required maxlength="80" autocomplete="off"></label><label>Grup<select name="grup" required><option value="">Carregant els grups…</option></select></label><p class="tria-una" role="status"></p><button class="boto" disabled>Comença a jugar</button><p class="petit">El nom s’esborra d’aquest ordinador quan tanques la pestanya.</p></form>`, 'partida')
+  return pagines(`<p class="fil"><a href="#${t.id}">← ${t.nom}</a> <span>${j.nom}</span> <b class="n${n}">${NIVELLS[n - 1]}</b></p><h1 tabindex="-1">Qui ets?</h1><p>Escriu el nom tal com surt a la llista de classe i només el primer cognom. Si el nom és compost, escriu-lo sencer. Tria el teu grup.</p>${dib(j.dib, 'fons-dib')}`,
+  `<form class="qui-f"><label>Nom<input name="nom" required maxlength="60" autocomplete="off"></label><label>Primer cognom<input name="cognoms" required maxlength="80" autocomplete="off"></label><label>Grup<select name="grup" required><option value="">Carregant els grups…</option></select></label><p class="tria-una" role="status"></p><button class="boto" disabled>Comença a jugar</button><p class="petit">El nom s’esborra d’aquest ordinador quan tanques la pestanya.</p></form>`, 'partida')
 }
 function identifica(t, j, n) {
   pinta(pQui(t, j, n)); const f = $('form'), g = f.elements.grup, b = f.querySelector('button'), av = $('.tria-una')
@@ -100,7 +100,7 @@ function identifica(t, j, n) {
     .catch(() => { if (!f.isConnected) return; g.innerHTML = '<option value="">—</option>'; av.innerHTML = 'No s’han pogut carregar els grups. <button type="button">Torna-ho a provar</button>'; av.querySelector('button').onclick = () => { av.textContent = 'Carregant…'; carrega() } })
   carrega()
   f.onsubmit = e => { e.preventDefault(); const v = k => f.elements[k].value.trim().replace(/\s+/g, ' '), q = { nom: v('nom'), cognoms: v('cognoms'), grup: g.value }
-    if (!/^\p{L}/u.test(q.nom) || !/^\p{L}/u.test(q.cognoms)) { av.textContent = 'Revisa el nom i els cognoms.'; return }
+    if (!/^\p{L}/u.test(q.nom) || !/^\p{L}/u.test(q.cognoms)) { av.textContent = 'Revisa el nom i el primer cognom.'; return }
     Registre.qui = q; visita() }
 }
 function envia(p) { const e = $('.envia-l'), q = Registre.qui; if (!e || !q) return; e.className = 'envia-l'; e.textContent = 'Enviant la nota…'
