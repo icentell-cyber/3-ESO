@@ -16,10 +16,11 @@
 section{margin:6px auto 26px}section h1,section h2,section h3{font-weight:bold;display:block;text-wrap:wrap;word-spacing:normal;letter-spacing:normal}section h3{font-size:13pt}section{word-spacing:normal}section .line{height:16px}
 section .screenhint{margin-top:20px;font-size:14px;color:#754631}
 @media(max-width:760px){#wall .frames{grid-template-columns:1fr;max-width:370px;margin:30px auto;gap:36px}#bar{font-size:14px}#wall .label{margin-top:5px}.portraits a{width:80%;margin:auto}section{margin:0 12px 18px;padding:20px}section h1{font-size:27px}section h2{font-size:21px}}
-/* Les quatre portes de la sala */
+/* Les portes de la sala */
 #wall .portes{grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 3vw}
 #wall .portes strong{font-size:clamp(20px,1.65vw,26px)}
 #wall .portes .sala{display:none}#wall .portes strong{margin-top:22px}
+#wall .dues{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px;margin-inline:auto}#wall .dues strong{font-size:clamp(23px,2vw,32px)}
 @media(max-width:1000px){#wall .portes{grid-template-columns:1fr 1fr;gap:52px 44px}}
 @media(max-width:760px){#wall .portes{grid-template-columns:1fr}}
 /* temes com un llibre digital: coberta, botó de la presentació i activitats */
@@ -91,9 +92,12 @@ body:has(.premsa){overflow-x:clip}#wall:has(.premsa){padding-bottom:0}
 .recorregut .segueix{color:#fae3c9;font:italic 500 clamp(18px,1.5vw,22px)/1.35 Playfair,Georgia,serif}
 .recorregut a:focus-visible{outline:2px solid #f0cc8a;outline-offset:6px;border-radius:2px}
 @media(max-width:600px){.recorregut{flex-direction:column;align-items:flex-start}}
-</style></head><body><div id="bar"></div><div id="wall"></div><template id="tpl-ritme">
-<!-- La mateixa sala que «Crims del Renaixement». Les sessions són a sala-1/ritme/ (dades.js). -->
-<article class="tema-llibre"><a class="coberta" href="ritme/#01/0" tabindex="-1" aria-hidden="true"><span class="marc"><img src="crims/portada-01.jpg" alt=""></span></a><div><h2><span class="num">01</span>El naixement d’una nova època</h2><p class="de-que">La Itàlia del Renaixement: banquers, mercenaris, papes i mecenes.</p><a class="obre" href="ritme/#01/0"><span>Obre la presentació<small>11 diapositives</small></span><b aria-hidden="true">→</b></a><div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Fes les activitats i, després, enganxa el full a la llibreta.</p></div><ul class="materials"><li><a class="activitat" href="ritme/#01/a1"><img src="../recursos/imatges/ploma.svg" alt=""><span>El mapa d’Itàlia<small>Activitat 1</small></span></a></li><li><a class="activitat" href="ritme/#01/a2"><img src="../recursos/imatges/ploma.svg" alt=""><span>L’eix cronològic<small>Activitat 2</small></span></a></li><li><a class="activitat" href="ritme/#01/a3"><img src="../recursos/imatges/ploma.svg" alt=""><span>Compara les tres potències<small>Activitat 3</small></span></a></li><li><a class="activitat" href="ritme/#01/a4"><img src="../recursos/imatges/ploma.svg" alt=""><span>Comprova que ho has entès<small>Activitat 4</small></span></a></li></ul></div></article>
+</style></head><body><div id="bar"></div><div id="wall"></div><!-- «Al teu ritme»: dues sales iguals que «Crims del Renaixement». Les sessions són a sala-1/ritme/ (dades.js). -->
+<template id="tpl-pas">
+<article class="tema-llibre"><a class="coberta" href="ritme/#p01/0" tabindex="-1" aria-hidden="true"><span class="marc"><img src="crims/portada-01.jpg" alt=""></span></a><div><h2><span class="num">01</span>El naixement d’una nova època</h2><p class="de-que">La Itàlia del Renaixement: banquers, mercenaris, papes i mecenes.</p><a class="obre" href="ritme/#p01/0"><span>Obre la presentació<small>35 diapositives</small></span><b aria-hidden="true">→</b></a><div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Fes les activitats a la pantalla. Després, escriu a la llibreta.</p></div><ul class="materials"><li><a class="activitat" href="ritme/#p01/a1"><img src="../recursos/imatges/ploma.svg" alt=""><span>El mapa d’Itàlia<small>Activitat 1</small></span></a></li><li><a class="activitat" href="ritme/#p01/a2"><img src="../recursos/imatges/ploma.svg" alt=""><span>L’eix cronològic<small>Activitat 2</small></span></a></li><li><a class="activitat" href="ritme/#p01/a3"><img src="../recursos/imatges/ploma.svg" alt=""><span>Compara les tres potències<small>Activitat 3</small></span></a></li><li><a class="activitat" href="ritme/#p01/a4"><img src="../recursos/imatges/ploma.svg" alt=""><span>Comprova que ho has entès<small>Activitat 4</small></span></a></li></ul></div></article>
+</template>
+<template id="tpl-acollida">
+<article class="tema-llibre"><a class="coberta" href="ritme/#a01/0" tabindex="-1" aria-hidden="true"><span class="marc"><img src="crims/portada-01.jpg" alt=""></span></a><div><h2><span class="num">01</span>El naixement d’una nova època</h2><p class="de-que">La Itàlia del Renaixement: banquers, mercenaris, papes i mecenes.</p><a class="obre" href="ritme/#a01/0"><span>Obre la presentació<small>37 diapositives</small></span><b aria-hidden="true">→</b></a><div class="cap-act"><h3>Activitats per a la llibreta</h3><p>Fes les activitats a la pantalla. Després, escriu a la llibreta.</p></div><ul class="materials"><li><a class="activitat" href="ritme/#a01/a1"><img src="../recursos/imatges/ploma.svg" alt=""><span>El mapa d’Itàlia<small>Activitat 1</small></span></a></li><li><a class="activitat" href="ritme/#a01/a2"><img src="../recursos/imatges/ploma.svg" alt=""><span>L’eix cronològic<small>Activitat 2</small></span></a></li><li><a class="activitat" href="ritme/#a01/a3"><img src="../recursos/imatges/ploma.svg" alt=""><span>Compara les tres potències<small>Activitat 3</small></span></a></li><li><a class="activitat" href="ritme/#a01/a4"><img src="../recursos/imatges/ploma.svg" alt=""><span>Comprova que ho has entès<small>Activitat 4</small></span></a></li></ul></div></article>
 </template>
 <template id="tpl-crims">
 <!-- Per afegir un tema, copia un bloc <article> sencer i canvia-hi el títol i els noms dels fitxers. Els PDF van a la carpeta sala-1/crims/ -->
@@ -118,7 +122,11 @@ top:['Sala 1','Qui fa circular les idees?','Qui té poder per decidir què es pi
 ['pamflets',6,'&nbsp;','La guerra dels pamflets','<i>Passional de Crist i de l’Anticrist</i>, Lucas Cranach el Vell, 1521. New York Public Library, Nova York.<span class="mira">A l’esquerra, Crist fa fora els mercaders. A la dreta, el papa cobra. Quin missatge volien enviar?</span>','center'],
 ['taller',5,'&nbsp;','Taller de repàs','<i>L’escola d’Atenes</i>, Rafael, <span class="anys">1509-1511</span>. Museus Vaticans, Ciutat del Vaticà.<span class="mira">Rafael va reunir en un mateix espai pensadors de l’antiguitat que mai no van arribar a coincidir.</span>','center'],
 ['ritme',12,'&nbsp;','Al teu ritme','<i>Ala de gaig blau</i>, Albrecht Dürer, cap al 1500. Albertina, Viena.<span class="mira">Dürer va pintar l’ala ploma a ploma. Quants colors hi veus?</span>','center']]],
-ritme:['Sala 1','Crims del Renaixement','',[]],
+ritme:['Sala 1','Al teu ritme','',[
+['pas',13,'&nbsp;','Pas a pas','<i>Les molt riques hores del duc de Berry</i>, germans Limbourg, <span class="anys">1411-1416</span>. Museu Condé, Chantilly.<span class="mira">Un pagès llaura amb dos bous. Quantes persones més hi trobes?</span>','center'],
+['acollida',14,'&nbsp;','Aula d’Acollida','<i>Maqamat d’al-Hariri</i>, Yahya al-Wasiti, 1237. Biblioteca Nacional de França, París.<span class="mira">Una caravana viatja amb banderes i trompetes. Cap a on deu anar?</span>','center']]],
+pas:['Sala 1','Crims del Renaixement','',[]],
+acollida:['Sala 1','Crims del Renaixement','',[]],
 crims:['Sala 1','Crims del Renaixement','',[]],
 pamflets:['Sala 1','La guerra dels pamflets','',[]],
 taller:['Sala 1','Taller de repàs','',[]]}
@@ -132,7 +140,7 @@ document.title=(id==='top'?rooms.top[1]:titles[id])+' · Sala 1'
 const back=id==='top'?'<a href="../">Torna al museu</a>':'<a href="#'+parent+'">Torna a '+(parent==='top'?'la sala 1':titles[parent])+'</a>'
 el('bar').innerHTML=back+(id==='top'?'<span>Idees, imperis i fronteres</span>':parent!=='top'?'<a href="#top">Sala 1</a>':'<a href="../">Museu</a>')
 
-wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(r[2]?'<p class="intro">'+r[2]+'</p>':'')+'<div class="frames '+(id==='casos'?'portraits':id==='top'?'portes':'')+'">'+r[3].map(([key,img,num,title,note,pos])=>'<a href="'+(key==='taller'?'taller/':'#'+key)+'"'+'><span class="marc marc-'+(id==='casos'?'carles':'venus')+'"><img alt="" style="object-position:'+(pos||'center')+'" src="pic'+img+(img>10?'.jpg':'.png')+'"></span><span class="sala">'+num+'</span><strong>'+title+'</strong><span class="note">'+note+'</span></a>').join('')+'</div>'
+wall.innerHTML='<p class="label">'+r[0]+'</p><h1>'+r[1]+'</h1>'+(r[2]?'<p class="intro">'+r[2]+'</p>':'')+'<div class="frames '+(id==='casos'?'portraits':id==='top'?'portes':id==='ritme'?'portes dues':'')+'">'+r[3].map(([key,img,num,title,note,pos])=>'<a href="'+(key==='taller'?'taller/':'#'+key)+'"'+'><span class="marc marc-'+(id==='casos'?'carles':'venus')+'"><img alt="" style="object-position:'+(pos||'center')+'" src="pic'+img+(img>10?'.jpg':'.png')+'"></span><span class="sala">'+num+'</span><strong>'+title+'</strong><span class="note">'+note+'</span></a>').join('')+'</div>'
 const tpl=el('tpl-'+id);if(tpl)wall.querySelector('.frames').replaceWith(tpl.content.cloneNode(true))
 // final de bloc: d'aquí es passa a l'altre bloc de la sala o es torna a la galeria
 const recorregut={crims:'<a href="#top">Torna a la sala 1</a><a class="segueix" href="#pamflets">Continua el recorregut · La guerra dels pamflets →</a>',
