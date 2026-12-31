@@ -21,7 +21,7 @@ Quadern.sala({
   ],
   // Què carrega cada apartat quan s'obre. Els fitxers de «recursos/quadern» són comuns a totes les sales.
   dades: {
-    atles: ['../../recursos/quadern/atles.js?v=3', 'atles/mapes.js?v=2', 'atles/recursos-mapes.js?v=2', 'atles/recursos-renaixement.js?v=2', 'atles/recursos-reforma.js?v=2', 'atles/recursos-lamines.js?v=1'],
+    atles: ['../../recursos/quadern/atles.js?v=3', 'atles/mapes.js?v=3', 'atles/recursos-mapes.js?v=3', 'atles/recursos-renaixement.js?v=2', 'atles/recursos-reforma.js?v=2', 'atles/recursos-lamines.js?v=1'],
     'mes-enlla': ['../../recursos/quadern/mes-enlla.js?v=2', 'mes-enlla/curiositats.js?v=1', 'mes-enlla/escandols.js?v=1', 'mes-enlla/un-dia.js?v=1', 'mes-enlla/vida.js?v=1', 'mes-enlla/misteris.js?v=1', 'mes-enlla/quadres.js?v=1', 'mes-enlla/avui.js?v=1', 'mes-enlla/cine.js?v=1', 'mes-enlla/llibres.js?v=1', 'mes-enlla/maletes.js?v=1'],
     diccionari: ['../../recursos/quadern/diccionari-general.js?v=1', 'diccionari/paraules.js?v=1', 'diccionari/verbs.js?v=1'],
     sos: ['sos/preguntes.js?v=2', 'sos/errors.js?v=1']
