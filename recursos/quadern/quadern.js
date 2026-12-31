@@ -16,7 +16,11 @@ const APARTATS = [
 const PREPARANT = 'Estic preparant aquests apunts. Aviat els trobaràs aquí!'
 const IMG = {}
 let S, arrel, base, MOSTRA
+/* Apartats amb motor propi (diccionari, sos, atles, mes-enlla): són a «apartats.js». Cada un diu quines dades necessita i es carreguen quan s'obre. */
+const EXT = {}; let viu = null, tanda = 0
+const carrega = l => l.reduce((p, u) => p.then(() => carrega[u] ||= new Promise(ok => { const e = document.createElement('script'); e.src = u; e.onload = e.onerror = ok; document.head.append(e) })), Promise.resolve())
 window.Quadern = {
+  apartat: (id, f) => EXT[id] = f,
   imatges: (carpeta, l) => { for (const [n, d] of Object.entries(l)) IMG[n] = { ...d, nom: n, carpeta } },
   sala: s => { S = s },
   cataleg: () => Object.values(IMG),
@@ -154,8 +158,20 @@ const separadors = (a, t) => `<nav class="separadors" aria-label="Apartats"><ul>
 const triaTema = (a, t) => `<nav class="tria-tema" aria-label="Tema"><span>Tema:</span><a href="#${a ? a.id : ''}" ${t ? '' : 'aria-current="page"'}>${a ? 'Tots' : 'Tots els temes'}</a>${S.temes.map(x => `<a href="#${a ? a.id + '/' : ''}tema/${x.id}" ${x === t ? 'aria-current="page"' : ''}>${x.nom}</a>`).join('')}</nav>`
 
 function visita() {
+  document.documentElement.classList.remove('atles-obert')
   const [x, y, z] = decodeURIComponent(location.hash.slice(1)).split('/')
+  if (x && !ap(x) && x !== 'tema' && S.dades && S.dades.atles) return location.replace('#atles/' + x)   // adreces curtes, com #italia-1494
   const a = ap(x), t = tema(x === 'tema' ? y : y === 'tema' ? z : ''); let titol, cos, menu = ''
+  if (a && S.dades && S.dades[a.id]) {
+    const peces = decodeURIComponent(location.hash.slice(1)).split('/').slice(1), n = ++tanda
+    if (viu && viu.id === a.id && document.contains(viu.arrel)) return viu.ves(peces)
+    return carrega(S.dades[a.id]).then(() => { if (n !== tanda) return
+      document.body.className = 'dins'
+      arrel.innerHTML = barra(a, t) + `<main>${separadors(a, t)}<div class="ext ext-${a.id}"></div></main>`; connecta(a)
+      viu = EXT[a.id]({ S, a, t, arrel: $('.ext'), llibreta, lloc, fletxa, dibuix, material, materials, omple, titol: x => document.title = x + ' · ' + S.nom }); viu.id = a.id; viu.arrel = $('.ext')
+      viu.ves(peces); scrollTo(0, 0); if (visita.feta) $('h1').focus({ preventScroll: true }); visita.feta = true })
+  }
+  tanda++; viu = null
   if (a && (t || !MOSTRA)) {      // un apartat, sencer o d'un tema: només el que hi ha de veritat
     const r = materials(a.id, t && t.id); titol = a.nom + (t ? ' · ' + t.nom : '')
     menu = separadors(a, t) + triaTema(a, t)

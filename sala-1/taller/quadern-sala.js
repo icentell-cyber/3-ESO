@@ -3,21 +3,37 @@
 Quadern.sala({
   id: 'sala-1', tinta: 'imatges/tinta/', nom: 'Sala 1', titol: 'Qui fa circular les idees?', tornar: '../#top', museu: '../../',
   temes: [
-    { id: 'humanisme-renaixement', nom: 'Humanisme i Renaixement', color: 'rosa', bloc: '../#crims',
+    { id: 'humanisme-renaixement', codi: 'H', nom: 'Humanisme i Renaixement', color: 'rosa', bloc: '../#crims',
       paraules: ['mecenes', 'llibres', 'impremta', 'ciència', 'cúpules', 'estàtues'],
       dibuixos: ['cupula-florencia.png', 'ornitopter.png', 'david.png', 'impremta-gutenberg.png', 'erasme.png', 'arquitectura-renaixentista.png'],
       presentacions: [
-        { nom: 'El naixement d’una nova època', pdf: '../crims/01-presentacio-naixement-nova-epoca.pdf' },
-        { nom: 'L’humanisme', pdf: '../crims/02-presentacio-humanisme.pdf' },
-        { nom: 'L’art del Renaixement', pdf: '../crims/03-presentacio-art-renaixement.pdf' } ] },
-    { id: 'reforma-contrareforma', nom: 'Reforma i Contrareforma', color: 'blau', bloc: '../#pamflets',
+        { codi: 'c1', nom: 'El naixement d’una nova època', pdf: '../crims/01-presentacio-naixement-nova-epoca.pdf' },
+        { codi: 'c2', nom: 'L’humanisme', pdf: '../crims/02-presentacio-humanisme.pdf' },
+        { codi: 'c3', nom: 'L’art del Renaixement', pdf: '../crims/03-presentacio-art-renaixement.pdf' } ] },
+    { id: 'reforma-contrareforma', codi: 'R', nom: 'Reforma i Contrareforma', color: 'blau', bloc: '../#pamflets',
       paraules: ['indulgències', 'Martí Luter', 'calvinistes', 'anglicans', 'concili de Trento', 'jesuïtes'],
       dibuixos: ['marti-luter.png', 'biblia.png', 'noranta-cinc-tesis.png', 'impremta-pamflets.png', 'vatica.png', 'concili-trento.png'],
       presentacions: [
-        { nom: 'La crisi de l’Església i la Reforma', pdf: '../pamflets/01-presentacio-crisi-esglesia-reforma.pdf' },
-        { nom: 'Una Europa dividida', pdf: '../pamflets/02-presentacio-europa-dividida.pdf' },
-        { nom: 'La Contrareforma i els conflictes religiosos', pdf: '../pamflets/03-presentacio-contrareforma.pdf' } ] }
+        { codi: 'p1', nom: 'La crisi de l’Església i la Reforma', pdf: '../pamflets/01-presentacio-crisi-esglesia-reforma.pdf' },
+        { codi: 'p2', nom: 'Una Europa dividida', pdf: '../pamflets/02-presentacio-europa-dividida.pdf' },
+        { codi: 'p3', nom: 'La Contrareforma i els conflictes religiosos', pdf: '../pamflets/03-presentacio-contrareforma.pdf' } ] }
   ],
+  // Què carrega cada apartat quan s'obre. Els fitxers de «recursos/quadern» són comuns a totes les sales.
+  dades: {
+    atles: ['../../recursos/quadern/atles.js?v=1', 'atles/mapes.js?v=1', 'atles/recursos-mapes.js?v=1', 'atles/recursos-renaixement.js?v=1', 'atles/recursos-reforma.js?v=1'],
+    diccionari: ['../../recursos/quadern/diccionari-general.js?v=1', 'diccionari/paraules.js?v=1', 'diccionari/verbs.js?v=1'],
+    sos: ['sos/preguntes.js?v=1', '../../recursos/quadern/sos-general.js?v=1', 'sos/errors.js?v=1']
+  },
+  // Mapes que ja hi ha a les presentacions. L'Atles els enllaça.
+  mapesPresentacions: [
+    { t: 'H', v: 'c1 9', n: 'Les rutes comercials de la Mediterrània', img: 'atles/img/pres-rutes.webp' },
+    { t: 'H', v: 'c1 11', n: 'Els estats italians', img: 'atles/img/pres-italia.webp' },
+    { t: 'H', v: 'c1 13', n: 'Mapa mut d’Itàlia', img: 'atles/img/pres-italia-mut.webp' },
+    { t: 'R', v: 'p2 24', n: 'Europa cap al 1600', img: 'atles/img/pres-europa.webp' },
+    { t: 'R', v: 'p2 26', n: 'Mapa mut d’Europa', img: 'atles/img/pres-europa-mut.webp' }
+  ],
+  // Dibuix de cada paraula del Diccionari (fitxers de «tinta»). Si no n'hi ha, no surt res.
+  dibuixosParaules: { 'Mecenes': 'cupula-florencia', 'Mecenatge': 'cupula-florencia', 'Cúpula': 'cupula-florencia', 'Catedral': 'cupula-florencia', 'Contrapposto': 'david', 'Escultura': 'david', 'Escultura exempta': 'david', 'Anatomia': 'david', 'Impremta': 'impremta-gutenberg', 'Tipus mòbils': 'impremta-gutenberg', 'Gutenberg': 'impremta-gutenberg', 'Humanista': 'erasme', 'Humanisme': 'erasme', 'Esperit crític': 'erasme', 'Arquitectura': 'arquitectura-renaixentista', 'Frontó': 'arquitectura-renaixentista', 'Ordre clàssic': 'arquitectura-renaixentista', 'Columna': 'arquitectura-renaixentista', 'Arc de mig punt': 'arquitectura-renaixentista', 'Observació': 'ornitopter', 'Experimentació': 'ornitopter', 'Luteranisme': 'marti-luter', 'Reforma protestant': 'marti-luter', 'Protestant': 'marti-luter', 'Bíblia': 'biblia', 'Nou Testament': 'biblia', 'Evangeli': 'biblia', 'Noranta-cinc tesis': 'noranta-cinc-tesis', 'Tesi': 'noranta-cinc-tesis', 'Pamflet': 'impremta-pamflets', 'Propaganda': 'impremta-pamflets', 'Difusió': 'impremta-pamflets', 'Papa': 'vatica', 'Pontífex': 'vatica', 'Estats Pontificis': 'vatica', 'Basílica': 'vatica', 'Concili': 'concili-trento', 'Concili de Trento': 'concili-trento', 'Contrareforma': 'concili-trento' },
   // Temes de la Ludoteca. Les preguntes són a la carpeta «ludoteca».
   ludoteca: [
     { id: 'humanisme', nom: 'Humanisme', de: 'd’Humanisme', bloc: 'humanisme-renaixement', color: '#ffc1bf', dib: 'erasme', jocs: ['Qui ho signaria?', 'Apunts enverinats', 'La lupa del filòleg', 'Cartes sense data'] },
