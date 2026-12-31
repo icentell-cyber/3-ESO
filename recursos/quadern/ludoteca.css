@@ -5,7 +5,7 @@
 .n1{--n:#c3e6bd}.n2{--n:#ffe39a}.n3{--n:#ffc3b8}
 /* un tema */
 .cap-l{display:grid;grid-template-columns:1fr 150px;gap:16px;align-items:center}.cap-l .dib{height:150px}.cap-l h1{font-size:clamp(38px,4.3vw,58px);margin:2px 0 8px}
-.guia-l{margin:12px 0 16px;padding:12px 0;border-block:1.4px dashed #1d1c1b70}.guia-l h2{font-size:24px;margin-bottom:4px}.guia-l ol{counter-reset:g}.guia-l li{counter-increment:g;padding:2px 0 2px 26px;position:relative;line-height:1.32}.guia-l li::before{content:counter(g) ".";position:absolute;left:0;font-family:Titol}.guia-l b{font-weight:400;color:#234879;border-bottom:1.5px solid}.guia-l p{color:var(--vermell);margin-top:6px}
+.guia-l{margin:12px 0 16px;padding:12px 0;border-block:1.4px dashed #1d1c1b70}.guia-l h2{font-size:24px;margin-bottom:4px}.guia-l ol{counter-reset:g}.guia-l li{counter-increment:g;padding:2px 0 2px 26px;position:relative;line-height:1.32}.guia-l li::before{content:counter(g) ".";position:absolute;left:0;font-family:Titol}.guia-l b{font-weight:400;color:#234879;border-bottom:1.5px solid}.guia-l>p{color:var(--vermell);margin-top:6px}.recorda-l{background:#fff0a6;box-shadow:1px 3px 4px #45270926;padding:10px 16px 12px;margin-top:12px;rotate:-.4deg}.recorda-l p{line-height:1.35}.recorda-l p+p{margin-top:5px;color:#234879}.pres-l{margin-bottom:8px}.pres-l h2{font-size:24px;margin-bottom:3px}.pres-l li{padding:3px 0;line-height:1.3}
 .joc-l{display:grid;grid-template-columns:104px 1fr;gap:18px;align-items:center;padding:12px 0}.dreta .joc-l+.joc-l{border-top:1.4px dashed #1d1c1b70}.joc-l .dib{height:104px}.joc-l h2{font-size:27px}.joc-l p{line-height:1.3;margin:4px 0 9px}
 .nivells{display:flex;flex-wrap:wrap;gap:8px 10px}.nivells a{display:flex;gap:9px;align-items:center;text-decoration:none;background:var(--n);padding:6px 13px 7px;border:1.6px solid var(--tinta);border-radius:3px 6px 4px 8px/7px 3px 8px 4px;font:400 19px/1.1 Titol,cursive;min-height:40px}.nivells a:hover{box-shadow:2.5px 2.5px 0 var(--ombra);text-decoration:underline}.mn{color:var(--vermell);background:#fff;border-radius:50%;padding:3px 7px;font-size:17px}
 .avis{color:var(--gris);font-size:16.5px;margin-top:14px}.tema-l .dreta{display:flex;flex-direction:column;justify-content:space-evenly}
@@ -30,3 +30,5 @@ table{border-collapse:collapse;width:100%;font-size:17.5px;line-height:1.28;back
 @media(max-width:480px){.cap-l{grid-template-columns:1fr 92px}.cap-l .dib{height:92px}.joc-l{grid-template-columns:62px 1fr;gap:12px;align-items:start}.joc-l .dib{height:66px}.t-ini{grid-template-columns:84px 1fr;gap:14px}.t-ini .dib{height:110px}#ludoteca .enunciat.gran{font-size:23px}table{font-size:16px}th,td{padding:5px 6px}}
 .final-l h1{margin-top:18px}
 @media(max-width:480px){.joc-l .dib{margin-top:6px}.nivells a{padding-inline:9px;font-size:18px;gap:6px}}
+
+@media(max-width:480px){.cap-l{grid-template-columns:minmax(0,1fr) 70px}.cap-l h1{font-size:32px}.cap-l .dib{height:80px}}

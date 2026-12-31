@@ -65,24 +65,15 @@ const mostra = t => `<p class="mostra">Mostra de l’estructura${t ? '. ' + t : 
 /* ---------- Portada ---------- */
 const entrada = (a, i) => `<li class="ap ap-${a.id}"><a href="#${a.id}">${lloc(a.id + '.png')}<span class="ap-text"><strong>${a.nom}</strong><span>${a.frase}</span>${vermell(a)}</span></a></li>`
 const paraules = t => `<ul class="paraules" aria-label="Paraules clau">${t.paraules.map((p, k) => `<li class="p${k}">${p}</li>`).join('')}</ul>`
+/* Portada: cada tema ensenya els seus dibuixos i porta directament a les presentacions */
 const temaPortada = (t, i) => `<article class="tema tema-${i % 2 ? 'b' : 'a'}">
-<h3><a href="#tema/${t.id}">${ratlla(t.nom, t.color)}</a></h3>
-${t.dibuixos.slice(0, 3).map((d, k) => `<a class="d d${k}" href="#tema/${t.id}" tabindex="-1" aria-hidden="true">${lloc(d)}</a>`).join('')}
+<h3>${ratlla(t.nom, t.color)}</h3>
+${t.dibuixos.slice(0, 3).map((d, k) => `<span class="d d${k}">${lloc(d)}</span>`).join('')}
 <div class="notes">${fletxa(i % 2 ? 'a' : 'd')}${paraules(t)}</div>
-<p class="mes-tema"><a href="#tema/${t.id}">Obre els apunts del tema</a></p>
-<nav aria-label="Apartats de ${t.nom}">${S.tinta ? '<details><summary>Dreceres del tema</summary>' : ''}<ul class="dreceres">${APARTATS.map(a => `<li><a href="#${a.id}/tema/${t.id}">${a.nom}</a></li>`).join('')}</ul>${S.tinta ? '</details>' : ''}</nav></article>`
+<ol class="presentacions pres-portada" aria-label="Presentacions de ${t.nom}">${t.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener">${p.nom}<span class="ocult"> (s’obre en una pestanya nova)</span></a></li>`).join('')}</ol></article>`
 const portada = () => [`Taller de repàs`, llibreta(
   `<header class="titol"><h1 tabindex="-1">Taller de repàs</h1><p>${S.nom} · ${S.titol}</p></header><h2 class="subt">Què necessites?${fletxa('c')}</h2><ul class="apartats">${[0, 1, 2, 3, 4, 6, 5].map(i => entrada(APARTATS[i])).join('')}</ul>`,
   `<h2 class="subt">Què estàs estudiant?${fletxa('c')}</h2>${S.temes.map(temaPortada).join('')}`, 'portada') + `<div class="escriptori" aria-hidden="true">${lloc('boligrafs.png')}</div>`]
-
-/* ---------- Un tema ---------- */
-const paginaTema = t => { const D = t.dibuixos
-  return [t.nom, llibreta(
-  `<h1 tabindex="-1">${ratlla(t.nom, t.color)}</h1>
-  <div class="apunts">${dibuix(D[0], 'g0')}<div class="notes g-notes">${fletxa('d')}${paraules(t)}</div>${dibuix(D[1], 'g1')}${dibuix(D[3], 'g3')}${dibuix(D[2], 'g2')}</div>`,
-  `<h2 class="subt">Presentacions de classe</h2><div class="amb-dibuix"><ol class="presentacions">${t.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener">${p.nom}</a></li>`).join('')}<li class="solt"><a href="${t.bloc}">Activitats de classe</a></li></ol>${dibuix(D[4])}</div>
-  <h2 class="subt">Què necessites d’aquest tema?${fletxa('c')}</h2><ul class="llista-ap">${APARTATS.map(a => { const n = materials(a.id, t.id)
-    return `<li><a href="#${a.id}/tema/${t.id}"><strong>${a.nom}</strong><span>${a.frase}</span>${vermell(a)}</a>${n.length ? `<p class="ja-hi-es">Ja hi tens: ${n.map(r => r.titol).join(', ')}</p>` : ''}</li>` }).join('')}<li class="amb-img">${dibuix(D[5])}</li></ul>${materials(null, t.id).length ? '' : `<p class="marge">${PREPARANT}</p>`}`, 'un-tema')] }
 
 /* ---------- Interior dels set apartats ---------- */
 const camp = (n, c) => `<label>${n}<input type="text" autocomplete="off" class="${c || ''}"></label>`
@@ -161,7 +152,8 @@ function visita() {
   document.documentElement.classList.remove('atles-obert')
   const [x, y, z] = decodeURIComponent(location.hash.slice(1)).split('/')
   if (x && !ap(x) && x !== 'tema' && S.dades && S.dades.atles) return location.replace('#atles/' + x)   // adreces curtes, com #italia-1494
-  const a = ap(x), t = tema(x === 'tema' ? y : y === 'tema' ? z : ''); let titol, cos, menu = ''
+  if (x === 'tema') return location.replace('#')   // els temes ja no tenen pàgina pròpia: tot és a la portada
+  const a = ap(x), t = tema(y === 'tema' ? z : ''); let titol, cos, menu = ''
   if (a && S.dades && S.dades[a.id]) {
     const peces = decodeURIComponent(location.hash.slice(1)).split('/').slice(1), n = ++tanda
     if (viu && viu.id === a.id && document.contains(viu.arrel)) return viu.ves(peces)
@@ -182,15 +174,16 @@ function visita() {
     if (jocs && jocs.length) {   // la Ludoteca té temes propis i cada tema, els seus jocs
       const fitxa = x => `<article class="tema-joc"><img src="${S.tinta}${x.dib}.webp" alt=""><div><h2><mark style="--s:${x.color}">${x.nom}</mark></h2><ul>${x.jocs.map(n => `<li>${n}</li>`).join('')}</ul><a class="boto" href="ludoteca.html#${x.id}">Obre els jocs ${x.de}</a></div></article>`
       cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div><h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${vermell(a)}</div></header>${fitxa(jocs[0])}${jocs.length > 2 ? fitxa(jocs[1]) : ''}`,
-        `<div class="com-joc"><p>Cada tema té quatre jocs. Cada joc té tres nivells: <b>Principiant</b>, <b>Avançat</b> i <b>Expert</b>. Les preguntes canvien cada vegada.</p></div>${jocs.slice(jocs.length > 2 ? 2 : 1).map(fitxa).join('')}`, 'ludo')
+        `${jocs.slice(jocs.length > 2 ? 2 : 1).map(fitxa).join('')}<aside class="postit pi-groc com-joc"><p>Cada tema té quatre jocs. Cada joc té tres nivells: <b>Principiant</b>, <b>Avançat</b> i <b>Expert</b>. Les preguntes canvien cada vegada.</p><p class="obl">${vermell(a)}</p>
+        <p><u>Quant val?</u> Cada partida té quatre preguntes i val 10 punts: 2,5 per cada encert. Es queda la millor nota.</p><p><u>Per què els has de fer?</u> Perquè et diuen què saps i què has de repassar abans de l’examen. Si falles, aquí ho pots tornar a provar. A l’examen, no.</p></aside>`, 'ludo')
     } else
     cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div>${t ? `<p class="mida-petita">${t.nom}</p>` : ''}<h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${r.length || !a.obligatori || !t ? vermell(a) : ''}</div></header>${r.map(material).join('')}${nota || (r.length ? '' : `<p class="preparant">${PREPARANT}</p>`)}${extra ? lloc(extra + ".png", "vinyeta") : ""}${MOSTRA ? `<p class="marge">${fletxa()}<a href="#${a.id}">Mira com serà aquest apartat per dins</a></p>` : ''}`,
       `${t ? `<div class="amb-dibuix parella">${dibuix(t.dibuixos[0])}${dibuix(t.dibuixos[1])}</div>` : ''}<h2 class="subt">Repassa amb les presentacions</h2>${pres}`)
   } else if (a) { titol = a.nom; menu = separadors(a) + triaTema(a)
     if (a.id === 'prova') cos = examen(a, false); else { const [e, d, c] = INT[a.id](a); cos = llibreta(e, d, 'int int-' + a.id + ' ' + (c || 'ratllat-full')) }
-  } else if (t) { [titol, cos] = paginaTema(t); menu = triaTema(null, t) } else [titol, cos] = portada()
+  } else [titol, cos] = portada()
   document.title = titol + ' · ' + S.nom
-  document.body.className = a ? 'dins' : t ? 'dins' : 'a-portada'
+  document.body.className = a ? 'dins' : 'a-portada'
   arrel.innerHTML = barra(a, t) + `<main>${menu}${cos}</main>`
   omple(); connecta(a)
   scrollTo(0, 0); if (visita.feta) $('h1').focus({ preventScroll: true }); visita.feta = true
