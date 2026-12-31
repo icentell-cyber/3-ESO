@@ -9,7 +9,7 @@ Quadern.sala({
   titol: "Qui explica la conquesta?",
   tornar: "../#top",
   museu: "../../",
-  pesRepas: "5 %",
+  pesRepas: "15 %",
   exemples: ["encomienda", "Tordesillas"],
   notaWebs: "La majoria són webs oficials de museus i arxius. Gairebé tots són en castellà.",
   portadaMesEnlla: {"sabies": "cacau-moneda", "escandols": "rescat-or", "un-dia": "dia-chasqui", "misteris": "quipus-secret", "quadres": "q-pedrasol", "maletes": "cusco", "avui": "nom-america"},

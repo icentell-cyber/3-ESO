@@ -1,7 +1,7 @@
 /* SALA 1 · temes, presentacions i imatges del Taller de repàs.
    Per fer una altra sala, copia aquest fitxer i canvia'n les dades. Un tema és un bloc complet i pot tenir les presentacions que calgui. */
 Quadern.sala({
-  id: 'sala-1', tinta: 'imatges/tinta/', nom: 'Sala 1', titol: 'Qui fa circular les idees?', tornar: '../#top', museu: '../../', pesRepas: '5 %',   // el mateix pes que surt a la Guia del visitant
+  id: 'sala-1', tinta: 'imatges/tinta/', nom: 'Sala 1', titol: 'Qui fa circular les idees?', tornar: '../#top', museu: '../../', pesRepas: '15 %',   // el mateix pes que surt a la Guia del visitant
  
   temes: [
     { id: 'humanisme-renaixement', codi: 'H', nom: 'Humanisme i Renaixement', explica: 'Europa surt de l’edat mitjana: ciutats riques, llibres impresos i un art nou.', color: 'rosa', bloc: '../#crims',
@@ -21,7 +21,7 @@ Quadern.sala({
   ],
   // Què carrega cada apartat quan s'obre. Els fitxers de «recursos/quadern» són comuns a totes les sales.
   dades: {
-    atles: ['../../recursos/quadern/atles.js?v=4', 'atles/mapes.js?v=3', 'atles/recursos-mapes.js?v=3', 'atles/recursos-renaixement.js?v=3', 'atles/recursos-reforma.js?v=2', 'atles/recursos-lamines.js?v=2'],
+    atles: ['../../recursos/quadern/atles.js?v=4', 'atles/mapes.js?v=3', 'atles/recursos-mapes.js?v=3', 'atles/recursos-renaixement.js?v=3', 'atles/recursos-reforma.js?v=2', 'atles/recursos-lamines.js?v=3'],
     'mes-enlla': ['../../recursos/quadern/mes-enlla.js?v=3', 'mes-enlla/curiositats.js?v=1', 'mes-enlla/escandols.js?v=1', 'mes-enlla/un-dia.js?v=1', 'mes-enlla/vida.js?v=1', 'mes-enlla/misteris.js?v=1', 'mes-enlla/quadres.js?v=1', 'mes-enlla/avui.js?v=1', 'mes-enlla/cine.js?v=1', 'mes-enlla/llibres.js?v=1', 'mes-enlla/maletes.js?v=1'],
     diccionari: ['../../recursos/quadern/diccionari-general.js?v=1', 'diccionari/paraules.js?v=1', 'diccionari/verbs.js?v=1'],
     sos: ['sos/preguntes.js?v=2', 'sos/errors.js?v=1']
