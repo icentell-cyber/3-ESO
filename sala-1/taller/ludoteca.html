@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ludoteca · Humanisme i Renaixement</title>
+<link rel="stylesheet" href="../../recursos/quadern/quadern.css?v=3">
+<style>
+body{--ink:#243c65;--red:#992e23;color:#22201e;background:#c9bba7;padding:0 12px 32px;min-height:100vh}
+main,body>nav{width:min(1060px,100%);margin:auto}
+body>nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 0}
+main{background:linear-gradient(90deg,transparent 3.2%,#d9686444 3.2% 3.34%,transparent 3.34%),repeating-linear-gradient(transparent 0 30px,#6990b425 30px 31px),var(--full),#fdfaf0;box-shadow:2px 3px #eeeae2,4px 6px #fff9eb,7px 11px 22px #36230044;padding:clamp(20px,4vw,47px) 6%;min-height:630px}
+h1,h2,h3{letter-spacing:0;text-transform:none;text-shadow:none}h1{font-size:clamp(32px,5vw,52px);width:fit-content;background:linear-gradient(transparent 65%,#ffe47a 65% 94%,transparent 94%);rotate:-1deg;margin:5px 0 14px}
+h2{font-size:28px;margin:12px 0}p{margin:6px 0}small,.hint,summary{color:var(--ink)}small{font-size:17px}
+button,input,select{cursor:pointer;background:#fffdf6;border:1.6px solid #343331;border-radius:4px 8px 3px 6px;padding:8px 13px;line-height:1.2;min-height:44px;max-width:100%}
+button:not(:disabled):hover,button[aria-pressed=true]{background:#ffeb9e;box-shadow:2px 3px #352a1f44}button:disabled{opacity:.55;cursor:default}
+.primary{background:#213e56;color:white;box-shadow:3px 3px #b1c8cc}.primary:not(:disabled):hover{background:#325568}
+header{display:grid;grid-template-columns:1fr 22%;align-items:center;gap:12px}
+img{object-fit:contain;display:block;width:100%;height:100%;mix-blend-mode:multiply}
+header img{height:140px;rotate:4deg}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;margin:20px 0}
+.game{display:grid;grid-template-columns:27% 1fr;align-items:center;text-align:left;gap:14px;background:none;border:0;border-bottom:1px dashed #7e7463;padding:10px 4px;line-height:1.25}
+.game img{height:95px}
+.game b{display:block;font:23px Titol,cursive;margin-bottom:3px}
+.game i{display:block;color:var(--ink);font-style:normal;margin-top:3px}
+.paper{background:#fff0aa;rotate:-1deg;box-shadow:2px 4px 5px #54341230;padding:15px 20px;align-self:center;position:relative}
+.paper:before{content:'';position:absolute;top:-8px;left:40%;width:70px;height:18px;background:#d9c9ae99;rotate:4deg}
+#play{margin:18px auto}.grid{display:grid;grid-template-columns:1fr 1.7fr;gap:10px}
+.row{display:flex;align-items:center;gap:13px;border-bottom:1px dashed #998e77;padding:12px 0}
+.row>span{flex:1}.row img{height:104px;width:25%}
+.bad,#msg{color:var(--red)}.ok{color:#215731}
+input{cursor:text;width:100%;font-family:Clara,sans-serif}
+label{display:block;margin:10px 0}summary{cursor:pointer}
+.clear :is(p,button,small,label,select,.row,summary,i){font-family:Clara,sans-serif;line-height:1.35;-webkit-text-stroke:0}
+.pick{font:22px Titol,cursive;text-align:left}.pick small{display:block;font:17px Lletra,cursive}
+.answers{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.riddle label{color:var(--ink)}.riddle input{max-width:275px}.letters{font:18px monospace;letter-spacing:3px;display:inline-block;margin:4px 12px 4px 0}
+.score{color:var(--red);font:32px Titol,cursive;border:2px solid;border-radius:52% 47%;padding:5px 16px;rotate:-5deg}
+@media(max-width:720px){.list{grid-template-columns:1fr;gap:10px}.game img{height:78px}body{font-size:17px}main{padding:24px 6%}.row{flex-wrap:wrap}.row>span{min-width:55%}.row select{width:100%}.grid button{font-size:17px;padding:7px}.pick small{font-size:15px}header{grid-template-columns:1fr}header img{display:none}.paper{margin:14px 0}}
+</style></head>
+<body><nav><a href="./#ludoteca/tema/humanisme-renaixement">← Taller de repàs</a><button id="clear" aria-pressed="false">Lletra més clara</button></nav>
+<main id="app"></main><noscript>Activa el JavaScript per jugar.</noscript>
+<script>
+const games=[
+['Qui mana aquí?','cupula-florencia','Uneix cada ciutat amb la pista sobre qui hi tenia el poder.','Toca una ciutat i després la seva pista. Pots canviar les parelles abans de corregir.'],
+['Tinta fresca','impremta-gutenberg','Posa en marxa la impremta de Gutenberg.','Ordena la feina del taller. Toca cada tira per afegir-la a la seqüència. Si t’equivoques, toca el pas que vols retirar.'],
+['Lletres fugides','diccionari','Desxifra quatre paraules a partir de les pistes.','Les lletres estan barrejades. Escriu el concepte de cada definició. Els accents no resten punts.'],
+['El falsificador','erasme','Localitza els errors amagats als apunts.','Algú ha retocat quatre apunts. Toca el fragment que cal substituir en cada línia. Només n’hi ha un de fals per línia.'],
+['El museu a les fosques','david','Retorna les cartel·les a les peces del museu.','Observa cada dibuix. Tria la cartel·la que millor explica què ens ensenya sobre el Renaixement. Cada peça té una cartel·la diferent.']]
+const pairs=[
+['Florència','Una família de banquers influeix en la república i finança artistes.','Els Mèdici van convertir part de la riquesa bancària en influència política.'],
+['Milà','Un cap de mercenaris es converteix en duc i funda una dinastia.','Francesco Sforza va passar de dirigir soldats a governar el ducat.'],
+['Roma','Un dirigent religiós governa territoris i encarrega grans obres.','El papa exercia poder espiritual i també polític als Estats Pontificis.'],
+['Venècia','El comerç marítim enriqueix les famílies que escullen el dux.','A la república veneciana, les grans famílies controlaven les institucions.']]
+const seq=[
+['Compondre les línies amb lletres metàl·liques.','Els tipus mòbils es poden combinar i reutilitzar.'],
+['Entintar la forma i treure’n una primera prova.','La prova permet comprovar com queda el text imprès.'],
+['Corregir els tipus equivocats detectats a la prova.','Un sol error es repetiria en tots els exemplars.'],
+['Imprimir la tirada corregida i enviar-la als llibreters.','Els mateixos tipus permeten produir moltes còpies més de pressa.']]
+const words=[
+['mecenes','Pago una obra i hi guanyo prestigi, però qui la pinta és un altre.'],
+['humanisme','Recupero els textos grecs i llatins, en comparo versions i estudio l’ésser humà.'],
+['perspectiva','Sobre un full pla faig que un passadís sembli endinsar-se en el quadre.'],
+['burgesia','Grup social urbà que es va enriquir amb el comerç, els tallers o la banca.'],
+['impremta','Multiplico les còpies d’un text sense haver de tornar a escriure cada pàgina.'],
+['heliocentrisme','Model que explica el moviment de la Terra i dels altres planetes al voltant del Sol.'],
+['antropocentrisme','Poso l’ésser humà al centre de la reflexió sense haver de negar la religió.'],
+['mecenatge','Soc la pràctica de donar suport econòmic a artistes i estudiosos.']]
+const errors=[
+[['Els humanistes','comparaven manuscrits','per recuperar','els textos feudals'],3,'els textos clàssics','Els referents principals eren Grècia i Roma.'],
+[['Al segle XV,','Florència i Milà','formaven part','del mateix estat'],3,'d’estats diferents','La península estava dividida en estats rivals.'],
+[['Els mecenes','encarregaven obres','per perdre prestigi','davant dels rivals'],2,'per guanyar prestigi','Finançar art era també una demostració de poder.'],
+[['Copèrnic','situava la Terra','al centre del sistema','en el seu model heliocèntric'],1,'situava el Sol','En aquest model la Terra gira al voltant del Sol.'],
+[['La còpia a mà','permetia produir','més exemplars per hora','que la impremta de Gutenberg'],2,'menys exemplars per hora','Els tipus mòbils acceleraven la reproducció.'],
+[['El punt de fuga','és el lloc on','les línies de profunditat','semblen separar-se'],3,'semblen trobar-se','La convergència crea una il·lusió de profunditat.'],
+[['Un taller d’escultura','va difondre','molts exemplars impresos','d’una obra d’Erasme'],0,'Una impremta','Els tallers d’impressió ajudaven a difondre les idees humanistes.'],
+[['Els Sforza','van governar','el ducat de Milà','com a duxs'],3,'com a ducs','El dux era el dirigent de Venècia.']]
+const works=[
+['cupula-florencia','Enginyeria al servei d’una catedral','Brunelleschi va resoldre el repte de cobrir el gran espai de la catedral de Florència.','Cúpula amb nervis i llanterna'],
+['ornitopter','Observació de la natura aplicada al vol','Leonardo va estudiar les ales per idear una màquina voladora. El dibuix no demostra que volés.','Mecanisme amb dues ales'],
+['david','Ideal clàssic en un heroi bíblic','Miquel Àngel va representar David amb proporcions i anatomia inspirades en l’art antic.','Cap esculpit en marbre'],
+['arquitectura-renaixentista','Simetria i frontó en un edifici civil','Les columnes i el frontó triangular recuperen formes de l’arquitectura clàssica.','Vil·la amb columnes i frontó'],
+['erasme','Estudi i revisió dels textos antics','Erasme va comparar versions de textos i va publicar una edició del Nou Testament en grec.','Estudiós escrivint amb ploma'],
+['impremta-gutenberg','Difusió d’idees en múltiples exemplars','Amb els tipus mòbils es podia repetir la composició d’una pàgina.','Premsa de fusta amb fulls impresos']]
+const $=s=>document.querySelector(s),app=$('#app')
+const img=(n,a='')=>'<img alt="'+a+'" src="imatges/tinta/'+n+'.webp">'
+function shuffle(list){
+ const a=[...list]
+ for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+ return a
+}
+const ids=a=>shuffle(a.map((_,i)=>i)).slice(0,4)
+const norm=s=>String(s).trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+const fmt=n=>n.toLocaleString('ca-ES')
+const four=[0,1,2,3]
+function mixed(a){let b=shuffle(a);if(b.join('')===a.join(''))b.push(b.shift());return b}
+function newRound(){
+ let q=[ids(pairs),[...four],ids(words),ids(errors),ids(works)]
+ return {q,opts:q.map(a=>mixed(a)),letters:q[2].map(i=>mixed([...words[i][0]]).join('').toUpperCase()),ans:q.map(()=>[null,null,null,null]),done:[false,false,false,false,false]}
+}
+function key(g,i,r){
+ let k=r.q[g][i]
+ if(g===2)return words[k][0]
+ if(g===3)return errors[k][1]
+ return k
+}
+function right(g,i,r){return (g===2?norm(r.ans[g][i]):r.ans[g][i])===key(g,i,r)}
+function score(g,r){return four.filter(i=>right(g,i,r)).length}
+function total(r){return games.reduce((n,_,g)=>n+(r.done[g]?score(g,r):0),0)/2}
+let r=newRound(),active=-1,sel=-1
+function view(s){app.innerHTML=s;scrollTo(0,0);let h=$('h1');h.tabIndex=-1;h.focus({preventScroll:true})}
+function home(){
+ active=-1
+ let done=r.done.filter(Boolean).length
+ view('<header><div><small>Ludoteca històrica · Sala 1</small><h1>Humanisme i Renaixement</h1><p>Tria per on vols començar. Cada joc val 2 punts. Pots tornar aquí entre jocs sense perdre les respostes.</p></div>'+img('ludoteca-passatemps')+'</header>'+
+ '<div class="line"><strong>'+done+' de 5 jocs corregits</strong><span class="score">'+fmt(total(r))+' / 10</span></div>'+
+ '<div class="list">'+games.map(([name,pic,desc],g)=>'<button class="game" data-open="'+g+'">'+img(pic)+'<span><b>'+(g+1)+'. '+name+'</b>'+desc+'<i>'+(r.done[g]?score(g,r)+' de 4 encerts · Revisa →':r.ans[g].some(x=>x!=null)?'Continua →':'Juga →')+'</i></span></button>').join('')+
+ '<section class="paper" id="status">'+statusHTML(done)+'</section></div>')
+ afterHome(done)
+}
+function statusHTML(done){return '<b>Partida de pràctica</b><p>La nota no s’envia. Si tanques o recarregues la pàgina, començaràs de nou.</p>'+(done===5?'<button data-reset>Nova partida</button>':'')}
+function afterHome(done){}
+function openGame(g){
+ active=g;sel=-1
+ let t=games[g]
+ view('<div class="line"><button data-home>← Els cinc jocs</button><small>Joc '+(g+1)+' de 5 · 2 punts</small></div><h1>'+t[0]+'</h1><p class="hint">'+(r.done[g]?'Comprova la correcció i repassa les pistes.':t[3])+'</p><section id="play"></section><div id="msg" role="status"></div><div class="line" id="foot"></div>')
+ if(r.done[g])review(g);else{paint();$('#foot').innerHTML='<small>Cada encert suma 0,5 punts.</small><button class="primary" data-check>Corregeix el joc</button>'}
+}
+function paint(){
+ const g=active,a=r.ans[g],q=r.q[g],o=r.opts[g]
+ let html=''
+ if(g===0){
+ html='<div class="grid">'+q.map((k,i)=>'<button class="pick" data-city="'+i+'" aria-pressed="'+(i===sel)+'">'+pairs[k][0]+'<small>'+(a[i]===null?'Sense pista':'Pista '+(o.indexOf(a[i])+1))+'</small></button><button data-clue="'+o[i]+'" aria-pressed="'+a.includes(o[i])+'">'+(i+1)+'. '+pairs[o[i]][1]+'</button>').join('')+'</div><p class="hint" role="status">'+(sel<0?'Tria una ciutat.':'Quina pista correspon a '+pairs[q[sel]][0]+'?')+'</p>'
+ }
+ if(g===1){
+ html='<h2>Tires disponibles</h2><div class="answers">'+o.filter(k=>!a.includes(k)).map(k=>'<button data-add="'+k+'">'+seq[k][0]+'</button>').join('')+'</div><h2>La teva seqüència</h2>'+a.map((k,i)=>'<div class="row">'+(i+1)+'. '+(k===null?'…':'<button data-remove="'+i+'">'+seq[k][0]+' ×</button>')+'</div>').join('')
+ }
+ if(g===2)html=q.map((k,i)=>'<div class="riddle"><label for="w'+i+'">'+(i+1)+'. '+words[k][1]+'</label><span class="letters">'+r.letters[i]+'</span><input id="w'+i+'" data-word="'+i+'" autocomplete="off" spellcheck="false" maxlength="35"></div>').join('')
+ if(g===3)html=q.map((k,i)=>'<div class="answers" role="group" aria-label="Frase '+(i+1)+'">'+errors[k][0].map((s,j)=>'<button data-error="'+i+'" data-pos="'+j+'" aria-pressed="'+(a[i]===j)+'">'+s+'</button>').join('')+'</div>').join('')
+ if(g===4)html=q.map((k,i)=>'<div class="row">'+img(works[k][0],works[k][3])+'<span><label for="c'+i+'">Peça '+(i+1)+'</label><select data-work="'+i+'" id="c'+i+'"><option value="">Tria una cartel·la</option>'+o.map(j=>'<option value="'+j+'" '+(a[i]===j?'selected':'')+'>'+works[j][1]+'</option>').join('')+'</select></span></div>').join('')
+ $('#play').innerHTML=html
+ if(g===2)a.forEach((v,i)=>$('#w'+i).value=v||'')
+}
+function explain(g,k){
+ if(g===0)return pairs[k][0]+' · '+pairs[k][2]
+ if(g===1)return seq[k].join(' ')
+ if(g===2)return words[k][0].toUpperCase()+' · '+words[k][1]
+ if(g===3){let [s,j,repl,why]=errors[k];return s.map((x,i)=>i===j?'<mark>'+repl+'</mark>':x).join(' ')+'. '+why}
+ return img(works[k][0],works[k][3])+'<span>'+works[k][1]+'. '+works[k][2]+'</span>'
+}
+function review(g){
+ let next=r.done.indexOf(false)
+ $('#play').innerHTML='<h2>'+score(g,r)+' de 4 encerts · '+fmt(score(g,r)/2)+' / 2</h2>'+r.q[g].map((k,i)=>'<div class="row"><b class="'+(right(g,i,r)?'ok">✓':'bad">✗')+' '+(i+1)+'</b>'+explain(g,k)+'</div>').join('')
+ $('#foot').innerHTML='<button data-home>Els cinc jocs</button>'+(next<0?'<button class="primary" data-home>Resultat final →</button>':'<button class="primary" data-open="'+next+'">Següent joc →</button>')
+}
+app.addEventListener('input',e=>{
+ const d=e.target.dataset
+ if('word' in d)r.ans[2][d.word]=e.target.value.trim()||null
+ if('work' in d)r.ans[4][d.work]=e.target.value===''?null:Number(e.target.value)
+ if($('#msg'))$('#msg').textContent=''
+})
+app.addEventListener('click',e=>{
+ let b=e.target.closest('button');if(!b)return
+ let d=b.dataset,g=active,a=r.ans[g]
+ if('home' in d)return home()
+ if('open' in d)return openGame(+d.open)
+ if('reset' in d){r=newRound();return home()}
+ if(g<0||r.done[g])return
+ const warn=t=>$('#msg').textContent=t
+ warn('')
+ if('check' in d){
+ if(a.includes(null))return warn('Et falten '+a.filter(x=>x===null).length+' respostes. Completa-les abans de corregir.')
+ if(g===4&&new Set(a).size<4)return warn('Has repetit una cartel·la. Cada peça en té una de diferent.')
+ r.done[g]=true;return openGame(g)
+ }
+ if('city' in d)sel=+d.city
+ if('clue' in d){
+ if(sel<0)return warn('Primer toca una ciutat.')
+ let prev=a.indexOf(+d.clue);if(prev>=0)a[prev]=null
+ a[sel]=+d.clue;sel=-1
+ }
+ if('add' in d)a[a.indexOf(null)]=+d.add
+ if('remove' in d){a.splice(+d.remove,1);a.push(null)}
+ if('error' in d)a[d.error]=+d.pos
+ if(g===3){b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));return}
+ paint()
+})
+$('#clear').onclick=e=>e.currentTarget.setAttribute('aria-pressed',document.body.classList.toggle('clear'))
+home()
+</script></body></html>

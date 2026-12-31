@@ -20,6 +20,7 @@ Quadern.sala({
   ],
   // Materials que ja hi ha publicats al taller. Cadascun surt sol al seu apartat i al seu tema.
   recursos: [
+    { id: 'jocs-humanisme', apartat: 'ludoteca', tema: 'humanisme-renaixement', titol: 'Humanisme i Renaixement · Cinc jocs', descripcio: '20 reptes curts. Mode pràctica amb correcció i nota sobre 10. De moment la nota no s’envia.', enllac: 'ludoteca.html', boto: 'Juga als cinc jocs' },
     { id: 'repas-contrareforma', apartat: 'prova', tema: 'reforma-contrareforma', titol: 'Repàs digital: et rendeixes?', descripcio: 'La Contrareforma en tres reptes. Uns 10 minuts.', enllac: '../pamflets/03-repas.html', boto: 'Comença' },
     { id: 'presentacio-edat-mitjana', apartat: 'atles', tema: null, titol: 'Repàs: l’edat mitjana', descripcio: 'Presentació per recordar què va passar abans del Renaixement.', enllac: '../crims/00-presentacio-repas-edat-mitjana.pdf', boto: 'Obre la presentació' }
   ]
@@ -40,5 +41,3 @@ Quadern.imatges('sala-1/taller/imatges/temes/reforma-contrareforma/', {
   'vatica.png': { peu: 'Sant Pere del Vaticà', mida: [1536, 1024], fons: 't', alt: 'Basílica de Sant Pere, al Vaticà', on: 'Pàgina del tema', que: 'Basílica de Sant Pere del Vaticà amb la cúpula, vista de cara. Esbós d’arquitecte a tinta negra, amb línies de construcció. Sense text.' },
   'concili-trento.png': { peu: 'El concili de Trento', mida: [1536, 1024], fons: 't', alt: 'Sessió del concili de Trento', on: 'Pàgina del tema', que: 'Assemblea de bisbes asseguts en semicercle dins d’una església, inspirada en els gravats del segle XVI del concili de Trento. Sense text. Tinta negra.' }
 })
-
-
