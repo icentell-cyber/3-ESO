@@ -55,9 +55,7 @@ const vermell = a => a.obligatori ? '<em class="boli-vermell">Obligatori · Comp
   : a.id === 'preparat' ? '<em class="boli-blau">Voluntari · Pot ajudar-te en l’arrodoniment de la nota</em>' : ''
 const full = (dins, c = '', tag = 'section', x = '') => `<${tag} class="full ${c}" ${x}>${dins}</${tag}>`
 const llibreta = (e, d, c = '') => `<div class="llibreta ${c}">${full(e, 'esquerra')}${full(d, 'dreta')}</div>`
-const material = r => r.passos ? `<article class="fitxa-real guia-joc"><h3>${r.titol}</h3>
-<ol>${r.passos.map((p,i)=>`<li><b>${['Principiant','Avançat','Expert'][i]}</b> · ${p}</li>`).join('')}</ol>
-<a class="boto" href="${r.enllac}">${r.boto} →</a></article>` : `<article class="fitxa-real"><h3>${r.titol}</h3><p class="llarg">${r.descripcio}</p><a class="boto" href="${r.enllac}" target="_blank" rel="noopener">${r.boto}<span class="ocult"> (s’obre en una pestanya nova)</span></a></article>`
+const material = r => `<article class="fitxa-real"><h3>${r.titol}</h3><p class="llarg">${r.descripcio}</p><a class="boto" href="${r.enllac}" target="_blank" rel="noopener">${r.boto}<span class="ocult"> (s’obre en una pestanya nova)</span></a></article>`
 const mostra = t => `<p class="mostra">Mostra de l’estructura${t ? '. ' + t : ''}</p>`
 
 /* ---------- Portada ---------- */
@@ -164,11 +162,13 @@ function visita() {
     const nota = a.id === 'preparat' ? notaD('').replace('<b class="gran-lletra"></b>', '').replace('lletra-sec', 'nota-sola') : ''
     const pres = (t ? [t] : S.temes).map(x => `${t ? '' : `<h3 class="de-tema">${x.nom}</h3>`}<ol class="presentacions">${x.presentacions.map(p => `<li><a href="${p.pdf}" target="_blank" rel="noopener">${p.nom}</a></li>`).join('')}</ol>`).join('')
     const extra = S.tinta && !t && ({ludoteca:"ludoteca-passatemps",atles:"atles-instruments",preparat:"preparat-tecniques","mes-enlla":"mes-enlla-records"})[a.id]
-    const ludic = a.id === 'ludoteca' && r.some(x=>x.passos)
-    const guia = ludic ? `<div class="guia-inici"><h3>Què has de fer?</h3>
-<p>${t?'Comença pel nivell principiant.':'Tria el tema que treballes a classe.'} Fes els cinc jocs en ordre. Al final de cada joc, prem <b>Corregeix el joc</b>, llegeix les solucions i passa al següent.</p>
-<p>Quan acabis el cinquè joc, prem <b>Resultat final</b>. Veuràs la nota sobre 10. En aquesta pràctica, la nota no s’envia.</p></div>` : ''
-    cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div>${t ? `<p class="mida-petita">${t.nom}</p>` : ''}<h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${ludic ? '' : r.length || !a.obligatori || !t ? vermell(a) : ''}</div></header>${guia}${r.map(material).join('')}${nota || (r.length ? '' : `<p class="preparant">${PREPARANT}</p>`)}${extra && !ludic ? lloc(extra + ".png", "vinyeta") : ""}${MOSTRA ? `<p class="marge">${fletxa()}<a href="#${a.id}">Mira com serà aquest apartat per dins</a></p>` : ''}`,
+    const jocs = a.id === 'ludoteca' && S.ludoteca && S.ludoteca.filter(x => !t || x.bloc === t.id)
+    if (jocs && jocs.length) {   // la Ludoteca té temes propis i cada tema, els seus jocs
+      const fitxa = x => `<article class="tema-joc"><img src="${S.tinta}${x.dib}.webp" alt=""><div><h2><mark style="--s:${x.color}">${x.nom}</mark></h2><ul>${x.jocs.map(n => `<li>${n}</li>`).join('')}</ul><a class="boto" href="ludoteca.html#${x.id}">Obre els jocs ${x.de}</a></div></article>`
+      cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div><h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${vermell(a)}</div></header>${fitxa(jocs[0])}${jocs.length > 2 ? fitxa(jocs[1]) : ''}`,
+        `<div class="com-joc"><p>Cada tema té quatre jocs. Cada joc té tres nivells: <b>Principiant</b>, <b>Avançat</b> i <b>Expert</b>. Les preguntes canvien cada vegada.</p></div>${jocs.slice(jocs.length > 2 ? 2 : 1).map(fitxa).join('')}`, 'ludo')
+    } else
+    cos = llibreta(`<header class="cap-ap">${lloc(a.id + '.png')}<div>${t ? `<p class="mida-petita">${t.nom}</p>` : ''}<h1 tabindex="-1">${a.nom}</h1><p>${a.frase}</p>${r.length || !a.obligatori || !t ? vermell(a) : ''}</div></header>${r.map(material).join('')}${nota || (r.length ? '' : `<p class="preparant">${PREPARANT}</p>`)}${extra ? lloc(extra + ".png", "vinyeta") : ""}${MOSTRA ? `<p class="marge">${fletxa()}<a href="#${a.id}">Mira com serà aquest apartat per dins</a></p>` : ''}`,
       `${t ? `<div class="amb-dibuix parella">${dibuix(t.dibuixos[0])}${dibuix(t.dibuixos[1])}</div>` : ''}<h2 class="subt">Repassa amb les presentacions</h2>${pres}`)
   } else if (a) { titol = a.nom; menu = separadors(a) + triaTema(a)
     if (a.id === 'prova') cos = examen(a, false); else { const [e, d, c] = INT[a.id](a); cos = llibreta(e, d, 'int int-' + a.id + ' ' + (c || 'ratllat-full')) }

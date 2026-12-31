@@ -4,7 +4,8 @@
 
 | Vull… | On |
 |---|---|
-| Afegir un material (joc, làmina, prova…) | `quadern-sala.js`, a la llista `recursos` |
+| Afegir o corregir preguntes dels jocs | `ludoteca/humanisme.js`, `renaixement.js`, `reforma.js` i `contrareforma.js` |
+| Afegir un material (làmina, prova…) | `quadern-sala.js`, a la llista `recursos` |
 | Canviar els temes o les presentacions | `quadern-sala.js`, a la llista `temes` |
 | Penjar un dibuix d'un tema | `imatges/temes/…`, amb el nom exacte |
 | Penjar un dibuix dels apartats o la papereria | `recursos/quadern/imatges/…`, amb el nom exacte |

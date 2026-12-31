@@ -18,10 +18,15 @@ Quadern.sala({
         { nom: 'Una Europa dividida', pdf: '../pamflets/02-presentacio-europa-dividida.pdf' },
         { nom: 'La Contrareforma i els conflictes religiosos', pdf: '../pamflets/03-presentacio-contrareforma.pdf' } ] }
   ],
+  // Temes de la Ludoteca. Les preguntes són a la carpeta «ludoteca».
+  ludoteca: [
+    { id: 'humanisme', nom: 'Humanisme', de: 'd’Humanisme', bloc: 'humanisme-renaixement', color: '#ffc1bf', dib: 'erasme', jocs: ['Qui ho signaria?', 'Apunts enverinats', 'La lupa del filòleg', 'Cartes sense data'] },
+    { id: 'renaixement', nom: 'Renaixement', de: 'del Renaixement', bloc: 'humanisme-renaixement', color: '#ffe27a', dib: 'cupula-florencia', jocs: ['Intrigues de palau', 'La guia que s’equivoca', 'Ull de taller', 'Cartes sense data'] },
+    { id: 'reforma', nom: 'Reforma', de: 'de la Reforma', bloc: 'reforma-contrareforma', color: '#aae2e2', dib: 'marti-luter', jocs: ['Veus de la plaça', 'El pamflet trampós', 'Gravats sota la lupa', 'Cartes sense data'] },
+    { id: 'contrareforma', nom: 'Contrareforma', de: 'de la Contrareforma', bloc: 'reforma-contrareforma', color: '#c3e6bd', dib: 'concili-trento', jocs: ['Dins del concili', 'L’expedient manipulat', 'Proves davant del tribunal', 'Cartes sense data'] }
+  ],
   // Materials que ja hi ha publicats al taller. Cadascun surt sol al seu apartat i al seu tema.
   recursos: [
-    { id: 'jocs-humanisme', apartat: 'ludoteca', tema: 'humanisme-renaixement', titol: 'Humanisme i Renaixement', passos: ['Relaciona les ciutats amb qui les governava i desxifra quatre paraules.', 'Ordena els passos de la impremta i troba els errors dels apunts.', 'Resol quatre casos del museu. Tria una conclusió i la pista que la demostra.'], enllac: 'ludoteca.html', boto: 'Obre els jocs d’Humanisme' },
-    { id: 'jocs-reforma', apartat: 'ludoteca', tema: 'reforma-contrareforma', titol: 'Reforma i Contrareforma', passos: ['Relaciona cada personatge amb les seves idees i desxifra quatre paraules.', 'Ordena els fets de la Reforma i corregeix un pamflet abans d’imprimir-lo.', 'Resol quatre casos de conflictes religiosos. Tria una conclusió i la pista que la demostra.'], enllac: 'ludoteca.html?tema=reforma', boto: 'Obre els jocs de la Reforma' },
     { id: 'repas-contrareforma', apartat: 'prova', tema: 'reforma-contrareforma', titol: 'Repàs digital: et rendeixes?', descripcio: 'La Contrareforma en tres reptes. Uns 10 minuts.', enllac: '../pamflets/03-repas.html', boto: 'Comença' },
     { id: 'presentacio-edat-mitjana', apartat: 'atles', tema: null, titol: 'Repàs: l’edat mitjana', descripcio: 'Presentació per recordar què va passar abans del Renaixement.', enllac: '../crims/00-presentacio-repas-edat-mitjana.pdf', boto: 'Obre la presentació' }
   ]
